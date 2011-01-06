@@ -37,18 +37,16 @@ Alternatives and Sources of Inspiration
 * [flotomatic](http://github.com/xdotcommer/flotomatic): Rails gem for the Flot Javascript library, for web data visualization.
 * [Ruby GSL](http://rb-gsl.rubyforge.org/): Ruby interface for the GNU Scientific Library
 
-Directives
+Prime Directive
+====
+All published results obtained using our code must include online publication of any and all source code using our libraries. (This refers not to the constituent parts, but to SciRuby as a whole.)
+
+Components
 ====
 Most of the tools necessary for SciRuby already exist. [NArray](http://narray.rubyforge.org/) handles numeric computation; [Statsample](http://ruby-statsample.rubyforge.org/) is a statistical library; and [Rubyvis](http://rubyvis.rubyforge.org/) is a Ruby interface for [Protovis](ttp://vis.stanford.edu/protovis/), for visualization.
 
 We hope to tie these tools together -- imagine the One Ring, but made of Ruby rather than gold -- and improve them, by providing code, documentation, and a community.
 
-Prime Directive
-----
-All published results obtained using our code must include online publication of any and all source code using our libraries. (This refers not to the constituent parts, but to SciRuby as a whole.)
-
-Components
-====
 Numeric Array and Matrix Library
 ----
 The broad success of Python is due, in large part, to its numerical computing core, [http://numpy.scipy.org/ numpy].  A few examples: [h5py](http://code.google.com/p/h5py/), [pymol](http://www.pymol.org/), [mdanalysis](http://code.google.com/p/mdanalysis/), *etc*.
