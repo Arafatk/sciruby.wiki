@@ -43,7 +43,9 @@ Most of the tools necessary for SciRuby already exist. [NArray](http://narray.ru
 
 We hope to tie these tools together -- imagine the One Ring, but made of Ruby rather than gold -- and improve them, by providing code, documentation, and a community.
 
-**Prime Directive:** All published results obtained using our code must include online publication of any and all source code using our libraries. (This refers not to the constituent parts, but to SciRuby as a whole.)
+Prime Directive
+----
+All published results obtained using our code must include online publication of any and all source code using our libraries. (This refers not to the constituent parts, but to SciRuby as a whole.)
 
 Components
 ====
