@@ -37,7 +37,7 @@ Most of the tools necessary for SciRuby already exist. [http://narray.rubyforge.
 We hope to tie these tools together -- imagine the One Ring, but made of Ruby rather than gold -- and improve them, by providing code, documentation, and a community.
 
 === Prime Directive ===
-All published results obtained using our libraries must include online publication of any and all source code using our libraries.
+All published results obtained using our code must include online publication of any and all source code using our libraries. (This refers not to the constituent parts, but to SciRuby as a whole.)
 
 === Numeric Array and Matrix Library ===
 The broad success of Python is due, in large part, to its numerical computing core, [http://numpy.scipy.org/ numpy].  A few examples: [http://code.google.com/p/h5py/ h5py], [http://www.pymol.org/ pymol], [http://code.google.com/p/mdanalysis/ mdanalysis], etc.
@@ -49,6 +49,5 @@ Goals: Stable, robust, fast, extremely well-documented core numerical library.
 * Consider [http://docs.scipy.org/doc/numpy/reference/ufuncs.html#broadcasting broadcasting]
 * Thoroughly documented, on par with [http://www.yaml.org/YAML_for_ruby.html Yaml Cookbook]
 * Convenience wrappers for GSL, perhaps in a separate module.
-* Eventual inclusion in Ruby core.
 
-NArray is a fantastic library that has served the community for many years, and it meets many of our requirements (below). Its author has stated a desire to include a rewrite in ruby-core, but notes that he is years away from that goal. We want to offer him support in that endeavor.
+NArray is a fantastic library that has served the community for many years, and it meets many of our requirements (below). Its author has stated a desire to include a rewrite in ruby-core, but notes that he is years away from completing the rewrite. We want to offer him support in that endeavor.
