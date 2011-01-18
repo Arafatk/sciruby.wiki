@@ -49,7 +49,7 @@ We hope to tie these tools together -- imagine the One Ring, but made of Ruby ra
 
 Numeric Array and Matrix Library
 ----
-The broad success of Python is due, in large part, to its numerical computing core, [http://numpy.scipy.org/ numpy].  A few examples: [h5py](http://code.google.com/p/h5py/), [pymol](http://www.pymol.org/), [mdanalysis](http://code.google.com/p/mdanalysis/), *etc*.
+The broad success of Python is due, in large part, to its numerical computing core, [numpy](http://numpy.scipy.org/).  A few examples: [h5py](http://code.google.com/p/h5py/), [pymol](http://www.pymol.org/), [mdanalysis](http://code.google.com/p/mdanalysis/), *etc*.
 
 Goals: Stable, robust, fast, extremely well-documented core numerical library.
 
