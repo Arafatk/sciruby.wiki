@@ -1,4 +1,3 @@
-
 Use Case 1
 ----------
 
@@ -27,7 +26,7 @@ Use Case 1
   mtext(display_string, side=3, adj=1)  # top right outside of the margin
 ```
 
-### ruby
+### sciruby try 1
 
 _Other thoughts on how this should/could look are most welcome.  This is just imagine-ware right now_
 
