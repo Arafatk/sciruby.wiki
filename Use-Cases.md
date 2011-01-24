@@ -39,6 +39,19 @@ _Other thoughts on how this should/could look are most welcome.  This is just im
   # fill in with rubyvis-like plotting???
   ... lots of nifty plotting and labeling here ...
 ```
+### statsample
+```ruby
+   require 'statsample'
+   include Statsample::Shorthand
+   a=Statsample.new_scale(1000) {rand}
+   b=Statsample.new_scale(1000) {rand}
+   r=Statsample::Bivariate.Pearson.new(a,b)
+   puts r.summary # Retrieves r, t and p
+   sr=Statsample::Regression::Simple.new_from_vectors(a,b)
+   puts "r:#{sr.r}, r^2:#{sr.r2}, a:#{sr.a}, b:#{sr.b}" # I have to implement summary on simple regression
+   scatterplot(a,b,:show_regression=>true, :label=>"r^2:#{sr.r2}\nslope=#{sr.a}+#{sr.b}b") # :show_regression and label not implemented yet
+```
+  
 
 ### sciruby (take 2)
 
