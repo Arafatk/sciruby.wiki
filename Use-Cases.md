@@ -26,7 +26,7 @@ Use Case 1
   mtext(display_string, side=3, adj=1)  # top right outside of the margin
 ```
 
-### sciruby try 1
+### sciruby (take 1)
 
 _Other thoughts on how this should/could look are most welcome.  This is just imagine-ware right now_
 
@@ -38,4 +38,10 @@ _Other thoughts on how this should/could look are most welcome.  This is just im
   slope, intercept = Stats.slope_intercept(x,y)
   # fill in with rubyvis-like plotting???
   ... lots of nifty plotting and labeling here ...
+```
+
+### sciruby (take 2)
+
+```ruby
+  # other thoughts?
 ```
