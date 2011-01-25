@@ -26,6 +26,32 @@ Use Case 1
   mtext(display_string, side=3, adj=1)  # top right outside of the margin
 ```
 
+### Matlab
+
+```matlab
+%Get two sets of random numbers
+n = 1000;
+x = rand(n,1);
+y = rand(n,1);
+
+pearsons_r = corr(x,y);
+r_squared = pearsons_r^2;
+
+vals = polyfit(x,y,1);
+slope = vals(1);
+intercept = vals(2);
+
+x2=0:.01:1;
+y2=slope*x2+intercept;
+
+clf %clear figure
+hold on
+scatter(x,y);
+plot(x2,y2);
+text(0,.8,sprintf('r^2=%.10f\n%.4f x + %.4f',r_squared,slope,intercept),'FontSize',14,'FontWeight','bold');
+hold off
+```
+
 ### sciruby (take 1)
 
 _Other thoughts on how this should/could look are most welcome.  This is just imagine-ware right now_
