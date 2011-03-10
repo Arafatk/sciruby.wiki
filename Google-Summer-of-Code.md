@@ -47,4 +47,10 @@ We can assign students to a new mentor. With that said, our mentors have a histo
 ### What steps will you take to encourage students to interact with your project's community before, during and after the program?
 Students will be required to keep their code on Github and contribute to listserv discussions. We will also ask them to participate in some outreach work to other Ruby communities on our behalf, and Tweet or blog about their work with us. If geographically feasible, we will invite them to visit their mentor (or any mentor available).
 
+SciRuby is overdue, and useful for nearly anyone who has visualization needs. We expect that people will want to remain involved as long as we're around. There isn't any competition in the Ruby community, and we have no plans to go away anytime soon.
+
 ### If you are a small or new organization applying to GSoC, please list a larger, established GSoC organization or a Googler that can vouch for you here.
+Joel Dudley, PhyloXML
+
+### Anything else you'd like to tell us?
+We are a small project with a great deal of potential and enthusiasm, and we could use the help.
