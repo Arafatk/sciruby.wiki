@@ -5,12 +5,12 @@ This is our [mentorship application](http://www.google-melange.com/gsoc/org_app/
 * **Organization Name**: SciRuby
 * **Homepage**: http://github.com/SciRuby/sciruby/wiki/The-SciRuby-Manifesto
 * **License**: GPLv3
-* **Application**: https://github.com/SciRuby/sciruby/wiki/Google-Summer-of-Code-Application
+* **Application**: http://github.com/SciRuby/sciruby/wiki/Google-Summer-of-Code-Application
 * **If accepted, would this be your first year participating in the GSoC?** Yes.
 * **What is the URL for your ideas page?** http://github.com/SciRuby/sciruby/wiki/Google-Summer-of-Code-Ideas
 * **What is the main development mailing list for your organization?** sciruby-dev@googlegroups.com
 * **What is the main IRC channel for your organization?** #sciruby on Freenode
-* **Does your organization have an application template you would like to see students use?** https://github.com/SciRuby/sciruby/wiki/Google-Summer-of-Code-Application
+* **Does your organization have an application template you would like to see students use?** http://github.com/SciRuby/sciruby/wiki/Google-Summer-of-Code-Application
 
 ### Description
 Ruby has for some time had no equivalent to the beautifully constructed numpy, scipy, and matplotlib libraries for Python. We believe that the time for a Ruby science and visualization package has come and gone. Sometimes when a solution of sugar and water becomes super-saturated, from it precipitates a pure, delicious, and diabetes-inducing crystal of sweetness, induced by no more than the tap of a finger. So it is, we believe, with the need for numeric, statistical, and visualization libraries in Ruby.
@@ -34,9 +34,9 @@ We hope that by participating in Google Summer of Code that we might attract not
 ### What criteria did you use to select the individuals who will act as mentors for your organization? Please be as specific as possible.
 We selected our mentors for their proven experience in scientific computation and/or visualization, keeping an eye out for those who have a track record of advising students successfully. All of our selections are extremely responsive (i.e., they reply to emails quickly and with useful information). Our organization is not large, but we are fortunate to have some excellent contributors from which to draw.
 
-[John Prince](https://github.com/jtprince), as the principal investigator for a [proteomics and systems biology lab at Brigham Young University]((http://prince.openwetware.org/), advises around a dozen graduate students and post-doctoral researchers. He is also an experienced Rubyist, having written a number of mass spectrometry-related tools, an R-language wrapper called [Simple R](https://github.com/jtprince/simpler) for statistics in Ruby, and a [numeric array library](https://github.com/jtprince/numrb). He is also one of the founders of SciRuby, and in that capacity has been working to improve NArray documentation. John is an obvious choice of mentors, with proven experience in science and programming, as well as in advising students.
+[John Prince](http://github.com/jtprince), as the principal investigator for a [proteomics and systems biology lab at Brigham Young University]((http://prince.openwetware.org/), advises around a dozen graduate students and post-doctoral researchers. He is also an experienced Rubyist, having written a number of mass spectrometry-related tools, an R-language wrapper called [Simple R](http://github.com/jtprince/simpler) for statistics in Ruby, and a [numeric array library](http://github.com/jtprince/numrb). He is also one of the founders of SciRuby, and in that capacity has been working to improve NArray documentation. John is an obvious choice of mentors, with proven experience in science and programming, as well as in advising students.
 
-[Claudio Bustos](https://github.com/clbustos) is a psychologist and an experienced Rubyist. He wrote [statsample](http://ruby-statsample.rubyforge.org/) and [rubyvis](http://rubyvis.rubyforge.org/), two of the key dependencies of SciRuby, and has played an active role in the direction of our project. He speaks Spanish and English.
+[Claudio Bustos](http://github.com/clbustos) is a psychologist and an experienced Rubyist. He wrote [statsample](http://ruby-statsample.rubyforge.org/) and [rubyvis](http://rubyvis.rubyforge.org/), two of the key dependencies of SciRuby, and has played an active role in the direction of our project. He speaks Spanish and English.
 
 ### What is your plan for dealing with disappearing students?
 Get them to teach us their magic. In all seriousness, gentle email reminders are our best hope.
