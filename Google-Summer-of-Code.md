@@ -5,7 +5,7 @@ This is our [mentorship application](http://www.google-melange.com/gsoc/org_app/
 * **Organization Name**: SciRuby
 * **Homepage**: http://github.com/SciRuby/sciruby/wiki/The-SciRuby-Manifesto
 * **License**: GPLv3
-* **Application**: [[Google Summer of Code 2011: Application]]
+* **Application**: https://github.com/SciRuby/sciruby/wiki/Google-Summer-of-Code-Application
 * **If accepted, would this be your first year participating in the GSoC?** Yes.
 * **What is the URL for your ideas page?** http://github.com/SciRuby/sciruby/wiki/Google-Summer-of-Code-Ideas
 * **What is the main development mailing list for your organization?** sciruby-dev@googlegroups.com
