@@ -4,8 +4,6 @@ Ruby has no equivalent to the beautifully constructed numpy, scipy, and matplotl
 
 We are not [the first](http://codeforpeople.com/ "Ara Howard") with this idea, but we want to bring it to life.
 
-As a further note, we believe that Ruby scripts are no different from the methods used in a mechanical experiment (e.g., the wetlab), and must be published along with any ''published'' derivative experimental results. The license for SciRuby shall likely reflect this, ultimately.
-
 Who We Are
 ----
 We are [Rubyists](http://www.ruby-lang.org/), lovers of [chunky bacon](http://mislav.uniqpath.com/poignant-guide/ "Why's Poignant Guide"), and [scientists](http://en.wikipedia.org/wiki/Science "Wikipedia: Science"). Driven mad by the glee of our [Python-loving colleagues](http://www.scipy.org/ "SciPy"), we came together [humming Les Mis](http://kids.niehs.nih.gov/lyrics/peopsing.htm).
@@ -13,9 +11,7 @@ We are [Rubyists](http://www.ruby-lang.org/), lovers of [chunky bacon](http://mi
 You should join us! [Sign up by filling out this form.](https://spreadsheets.google.com/viewform?formkey=dG80STQzNjBwbHotTjBDUTNIUUVzOWc6MQ)
 
 Currently, we are:
-
 * [John T. Prince](http://www.chem.byu.edu/users/jtprince), Department of Chemistry & Biochemistry, Brigham Young University
-
 * [John O. Woods](http://github.com/mohawkjohn), Marcotte Lab, The University of Texas at Austin
 
 Why Ruby?
@@ -33,13 +29,9 @@ But more importantly, numerical computation and visualization can be done much b
 
 Alternatives and Sources of Inspiration
 ----
-* [rsruby](http://github.com/alexgutteridge/rsruby), [rinruby](http://rinruby.ddahl.org/), [simpler](http://github.com/jtprince/simpler): gems which connect Ruby to R
+* [rsruby](http://github.com/alexgutteridge/rsruby), [rserve](https://github.com/clbustos/Rserve-Ruby-client): gems which connect Ruby to R
 * [flotomatic](http://github.com/xdotcommer/flotomatic): Rails gem for the Flot Javascript library, for web data visualization.
 * [Ruby GSL](http://rb-gsl.rubyforge.org/): Ruby interface for the GNU Scientific Library
-
-Prime Directive
-====
-All published results obtained using our code must include online publication of any and all source code using our libraries. (This refers not to the constituent parts, but to SciRuby as a whole.)
 
 Components
 ====
