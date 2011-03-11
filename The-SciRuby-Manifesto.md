@@ -14,6 +14,7 @@ Currently, we are:
 
 * [John T. Prince](http://www.chem.byu.edu/users/jtprince), Department of Chemistry & Biochemistry, Brigham Young University
 * [John O. Woods](http://github.com/mohawkjohn), Marcotte Lab, The University of Texas at Austin
+* [Claudio Bustos](http://github.com/clbustos)
 
 Why Ruby?
 ----
