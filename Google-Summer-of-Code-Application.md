@@ -12,20 +12,10 @@ Don't feel that you should limit yourself if you have important things to say; b
 
 2. Describe your **educational background** (school, degree plan, major, past degrees, research area).
 
-2. Tell us your **long-term goals**, educational or professional.
+2. What would you like to work on with SciRuby? You can look at our [[Google Summer of Code Ideas]] or offer your own thoughts.
 
-3. Describe a **course or class** you have had that you think is relevant to SciRuby, and tell us what you got out of it.
+2. What is your **favorite type of science**?
 
-4. Tell us why you would like to work on the SciRuby project.
+2. How do you feel about **chunky bacon**?
 
-5. What would you like to work on with SciRuby? You can look at our [[Google Summer of Code Ideas]] or offer your own thoughts.
-
-6. Have you ever been involved in **research**? (Don't worry if you haven't! We're just curious.) Please describe your responsibilities and the outcome. You can include publications and patents here.
-
-6. Have you gotten any **awards** you want us to know about?
-
-6. Have you worked on any other **large projects** in the past? Which ones? What did you contribute? If you feel you didn't contribute much, what did you learn?
-
-7. What is your **favorite type of science**?
-
-7. How do you feel about **chunky bacon**?
+2. Is there anything else you think we should have asked but didn't?
