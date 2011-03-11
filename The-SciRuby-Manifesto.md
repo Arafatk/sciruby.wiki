@@ -11,6 +11,7 @@ We are [Rubyists](http://www.ruby-lang.org/), lovers of [chunky bacon](http://mi
 You should join us! [Sign up by filling out this form.](https://spreadsheets.google.com/viewform?formkey=dG80STQzNjBwbHotTjBDUTNIUUVzOWc6MQ)
 
 Currently, we are:
+
 * [John T. Prince](http://www.chem.byu.edu/users/jtprince), Department of Chemistry & Biochemistry, Brigham Young University
 * [John O. Woods](http://github.com/mohawkjohn), Marcotte Lab, The University of Texas at Austin
 
