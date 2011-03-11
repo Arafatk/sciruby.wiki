@@ -1,4 +1,4 @@
-SciRuby is available under the GNU General Public License v3.
+SciRuby is available under the [GNU General Public License v3](http://www.gnu.org/licenses/gpl.html).
 
 ***
 SciRuby: A library for scientific computation and visualization for Ruby.
