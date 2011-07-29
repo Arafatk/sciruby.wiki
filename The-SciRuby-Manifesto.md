@@ -22,12 +22,12 @@ First and least, Ruby is a language with a sense of humor.
 
 But more importantly, numerical computation and visualization can be done much better in Ruby, for a number of reasons:
 
-1. ''Everything returns a value.'' Ruby's better object model means better of chaining of computation.
-1. ''Iterators'' are way better than ''for'' loops.
+1. ''Everything returns a value.'' Ruby's better object model means better chaining of computation.
+1. ''Iterators'' are way better than ''for'' loops (each_slice, each_cons, etc.).
 1. ''Readability.'' Ruby is incredibly readable, which makes it uber-maintainable.
 1. ''Metaprogramming.'' Sometimes the simplest solution is to write a [http://github.com/wycats/thor code generator]. Sometimes, [eigenclasses](http://banisterfiend.wordpress.com/2008/10/06/metaprogramming-in-the-ruby-c-api-part-two-dynamic-methods/) are the cleanest.
 1. ''Integration into Rails.'' The influence of Rails on Ruby is undeniable. Web-based visualization for scientific projects is the future.
-1. ''R is nice but clunky.'' The learning curve is enormous. It does some things very well, and others not very well at all.
+1. ''R is nice but clunky.'' The learning curve is enormous. It does some things very well, and others not very well at all (try doing a multi-line plot in R).
 
 Alternatives and Sources of Inspiration
 ----
