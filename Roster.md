@@ -4,5 +4,6 @@
 * [Ara Howard](http://github.com/ahoward)
 * [Anurag Priyam](http://github.com/yeban)
 * [Austin Richardson](http://github.com/audy)
+* [Alpha Chen](http://github.com/kejadlen)
 
 [Others? Ra, David, etc.]
