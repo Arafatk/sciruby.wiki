@@ -84,3 +84,38 @@ _Other thoughts on how this should/could look are most welcome.  This is just im
 ```ruby
   # other thoughts?
 ```
+
+Use Case 2
+----------
+
+## Multiline plot
+
+This use case is here because this should be a *simple* thing, yet it is so incredibly awkward to accomplish in R.
+
+### R
+
+```
+d1x <- c(1,2,3,4,5)
+d1y <- c(4,5,2,3,3)
+
+d2x <- c(1.5,3,7,9,12.5)
+d2y <- c(8,11,8,9,15)
+
+d3x <- c(3,3,5,5,9)
+d3y <- c(-2,3,10,9,-1)
+
+xrange <- range(d1x,d2x,d3x)
+yrange <- range(d1y,d2y,d3y)
+
+plotcolors = c("pink", "orangered", "blue")
+
+plot(d1x, d1y, ylim=yrange, xlim=xrange, type="o", col=plotcolors[1])
+lines(d2x, d2y, type="o", col=plotcolors[2])
+lines(d3x, d3y, type="o", col=plotcolors[3])
+
+# note that you must choose optimal placement
+# or dig into the labcurve (Hmisc package) or emptyspace (plotrix package)
+# for automatic placement
+legend("topleft", c("dataset 1", "dataset 2", "dataset 3"), col=plotcolors)  
+# (not getting the legend to show colors on my machine...any help on this??)
+```
