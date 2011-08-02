@@ -1,0 +1,42 @@
+This document outlines major stops on the way to SciRuby 1.0, and who on the [[Roster]] is responsible for them.
+
+Version 1.0.0 will be the first non-beta release, and version 0.1.0 will be the first beta release. Version numbers of format 0.0.x will indicate alpha releases.
+
+## Website (for 0.0.1)
+* @audy is putting together gh-pages for <sciruby.com>, doing design, etc.
+* @mohawkjohn is working on a logo and working on copy-editing (also, this roadmap).
+* @mohawkjohn has set up a [Twitter account](http://twitter.com/SciRuby) and will be responsible for social media.
+
+## Generic vector and matrix interface (0.0.1)
+Until NArray rewrite is functional, must depend on NArray-0.5 and Ruby/GSL.
+
+* Assume numeric matrices (as needed) that are indexed `[m,n]` (like GSL, but unlike NArray-0.5).
+* Document minimum expectations for the following:
+ * 1D array
+ * 2D array
+ * vector
+ * matrix
+ * data frame
+* Lean toward current GSL syntax.
+
+## Rubyvis (for 0.0.2)
+* @clbustos owns this package: <https://github.com/clbustos/rubyvis>
+* Quick plotting from the console. @yeban knows someone who is working on this.
+* We may want to switch to d3 from the existing protovis standard. @clbustos is looking into this.
+
+## Distribution (for 0.1.0)
+* @clbustos owns this package.
+* A more-or-less "complete" set of basic distributions are needed.
+** Many of these are already done: <http://github.com/clbustos/distribution>
+
+## Statsample (for 0.1.0)
+* @clbustos owns this package: <https://github.com/clbustos/statsample>
+* Integration of statsample and distribution into sciruby.
+
+## NArray Rewrite (for 0.1.0)
+* The Prince Lab is responsible for this, and has already done extensive work: <https://github.com/princelab/narray/wiki>
+* SciRuby will be built on top of numeric arrays, e.g.:
+`array += 3` instead of `array.map! {|v| v+3 }`
+
+## First Beta Release Candidate (0.1.0rc1)
+More here as we get our feet underneath us.
