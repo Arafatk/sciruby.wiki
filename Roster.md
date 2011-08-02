@@ -3,7 +3,7 @@
 * [Claudio Bustos](http://github.com/clbustos)
 * [Ara Howard](http://github.com/ahoward)
 * [Anurag Priyam](http://github.com/yeban) (AKA yeban)
-* [Austin G. Davis-Richardson](http://github.com/audy) (AKA Audy)
-* [Alpha Chen](http://github.com/kejadlen)
+* [Austin G. Davis-Richardson](http://github.com/audy) (AKA audy)
+* [Alpha Chen](http://github.com/kejadlen) (AKA kejadlen)
 
 [Others? Ra, David, etc.]
