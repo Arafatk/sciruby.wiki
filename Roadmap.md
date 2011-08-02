@@ -27,7 +27,11 @@ Until NArray rewrite is functional, must depend on NArray-0.5 and Ruby/GSL.
 ## Distribution (for 0.1.0)
 * @clbustos owns this package.
 * A more-or-less "complete" set of basic distributions are needed.
-** Many of these are already done: <http://github.com/clbustos/distribution>
+ * Many of these are already done: <http://github.com/clbustos/distribution>
+  * Hypergeometric
+  * Normal
+  * Still need:
+   * ?
 
 ## Statsample (for 0.1.0)
 * @clbustos owns this package: <https://github.com/clbustos/statsample>
