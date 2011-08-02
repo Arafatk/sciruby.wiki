@@ -28,10 +28,8 @@ Until NArray rewrite is functional, must depend on NArray-0.5 and Ruby/GSL.
 * @clbustos owns this package.
 * A more-or-less "complete" set of basic distributions are needed.
  * Many of these are already done: <http://github.com/clbustos/distribution>
-  * Hypergeometric
-  * Normal
-  * Still need:
-   * ?
+ * **Implemented:** Normal, Student, Chisquare, Hypergeometric, Multivariate normal, ...
+ * **Needed:** ?
 
 ## Statsample (for 0.1.0)
 * @clbustos owns this package: <https://github.com/clbustos/statsample>
@@ -42,5 +40,9 @@ Until NArray rewrite is functional, must depend on NArray-0.5 and Ruby/GSL.
 * SciRuby will be built on top of numeric arrays, e.g.:
 `array += 3` instead of `array.map! {|v| v+3 }`
 
+## Additional Distributions (for 0.2.0)
+* Lower priority probability distributions: ?
+
 ## First Beta Release Candidate (0.1.0rc1)
-More here as we get our feet underneath us.
+* Clear integration of all projects
+* More here as we get our feet underneath us.
