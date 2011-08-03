@@ -5,5 +5,6 @@
 * [Anurag Priyam](http://github.com/yeban) @yeban
 * [Austin G. Davis-Richardson](http://github.com/audy) @audy
 * [Alpha Chen](http://github.com/kejadlen) @kejadlen
+* [Raoul J.P. Bonnal](http://github.com/helios) @ilpuccio
 
-[Others? Ra, David, etc.]
+[Others? David, etc.]
