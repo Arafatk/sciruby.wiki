@@ -44,5 +44,5 @@ Until NArray rewrite is functional, must depend on NArray-0.5 and Ruby/GSL.
 * Lower priority probability distributions: ?
 
 ## First Beta Release Candidate (0.1.0rc1)
-* Clear integration of all projects
+* Clear integration of all subprojects
 * More here as we get our feet underneath us.
