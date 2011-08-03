@@ -3,7 +3,7 @@ This document outlines major stops on the way to SciRuby 1.0, and who on the [[R
 Version 1.0.0 will be the first non-beta release, and version 0.1.0 will be the first beta release. Version numbers of format 0.0.x will indicate alpha releases.
 
 ## Website (for 0.0.1)
-* @audy is putting together gh-pages for <sciruby.com>, doing design, etc.
+* @audy is putting together gh-pages for <http://www.sciruby.com>, doing design, etc.
 * @mohawkjohn is working on a logo and working on copy-editing (also, this roadmap).
 * @mohawkjohn has set up a [Twitter account](http://twitter.com/SciRuby) and will be responsible for social media.
 * @mohawkjohn is setting up a Pledgie account for accepting donations.
