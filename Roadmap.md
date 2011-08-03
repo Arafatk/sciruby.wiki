@@ -6,6 +6,7 @@ Version 1.0.0 will be the first non-beta release, and version 0.1.0 will be the 
 * @audy is putting together gh-pages for <sciruby.com>, doing design, etc.
 * @mohawkjohn is working on a logo and working on copy-editing (also, this roadmap).
 * @mohawkjohn has set up a [Twitter account](http://twitter.com/SciRuby) and will be responsible for social media.
+* @mohawkjohn is setting up a Pledgie account for accepting donations.
 
 ## Generic vector and matrix interface (0.0.1)
 Until NArray rewrite is functional, must depend on NArray-0.5 and Ruby/GSL.
