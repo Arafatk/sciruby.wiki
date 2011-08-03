@@ -1,5 +1,5 @@
 * [John O. Woods](http://github.com/mohawkjohn) @mohawkjohn
-* [John T. Prince](http://github.com/jtprince)
+* [John T. Prince](http://github.com/jtprince) @jtprince
 * [Claudio Bustos](http://github.com/clbustos)
 * [Ara Howard](http://github.com/ahoward)
 * [Anurag Priyam](http://github.com/yeban) @yeban
