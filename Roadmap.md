@@ -26,11 +26,11 @@ Until NArray rewrite is functional, must depend on NArray-0.5 and Ruby/GSL.
 * We may want to switch to d3 from the existing protovis standard. @clbustos is looking into this.
 
 ## Distribution (for 0.1.0)
-* @clbustos owns this package.
+* @clbustos owns this package: <http://github.com/clbustos/distribution>
 * A more-or-less "complete" set of basic distributions are needed.
- * Many of these are already done: <http://github.com/clbustos/distribution>
- * **Implemented:** Normal, Student, Chisquare, Hypergeometric, Multivariate normal, ...
- * **Needed:** ?
+ * Many of these are [already done](https://github.com/clbustos/distribution/tree/master/lib/distribution).
+ * **Implemented:** Normal/Gaussian, Chisquare, Hypergeometric, Logistic, _F_, Exponential, Binomial, Bivariate Normal, Poisson, Student's _t_,
+ * **Needed:** Multivariate Normal, Log-normal, Beta, Gamma
 
 ## Statsample (for 0.1.0)
 * @clbustos owns this package: <https://github.com/clbustos/statsample>
@@ -46,4 +46,9 @@ Until NArray rewrite is functional, must depend on NArray-0.5 and Ruby/GSL.
 
 ## First Beta Release Candidate (0.1.0rc1)
 * Clear integration of all subprojects
+* More here as we get our feet underneath us.
+
+## Requirements for First Production Release Candidate (1.0.0rc1)
+* Ability to work with or without GSL and [statistics2](https://github.com/abscondment/statistics2)
+* Full compatibility with JRuby and other popular Ruby implementations.
 * More here as we get our feet underneath us.
