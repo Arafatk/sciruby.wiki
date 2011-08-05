@@ -20,29 +20,29 @@ Until NArray rewrite is functional, must depend on NArray-0.5 and Ruby/GSL.
  * data frame
 * Lean toward current GSL syntax.
 
-## Rubyvis (for 0.0.2)
+## Rubyvis (0.0.2)
 * @clbustos owns this package: <https://github.com/clbustos/rubyvis>
 * Quick plotting from the console. @yeban knows someone who is working on this.
 * We may want to switch to d3 from the existing protovis standard. @clbustos is looking into this.
 
-## Distribution (for 0.1.0)
+## Distribution (0.0.3)
 * @clbustos owns this package: <http://github.com/clbustos/distribution>
 * A more-or-less "complete" set of basic distributions are needed.
  * Many of these are [already done](https://github.com/clbustos/distribution/tree/master/lib/distribution).
  * **Implemented:** Normal/Gaussian, Chisquare, Hypergeometric, Logistic, _F_, Exponential, Binomial, Bivariate Normal, Poisson, Student's _t_,
  * **Needed:** Multivariate Normal, Log-normal, Beta, Gamma
 
-## Statsample (for 0.1.0)
+## Statsample (0.0.4)
 * @clbustos owns this package: <https://github.com/clbustos/statsample>
 * Integration of statsample and distribution into sciruby.
 
-## NArray Rewrite (for 0.1.0)
+## Additional Distributions (0.0.5)
+* Lower priority probability distributions: ?
+
+## NArray Rewrite (0.0.6)
 * The Prince Lab is responsible for this, and has already done extensive work: <https://github.com/princelab/narray/wiki>
 * SciRuby will be built on top of numeric arrays, e.g.:
 `array += 3` instead of `array.map! {|v| v+3 }`
-
-## Additional Distributions (for 0.2.0)
-* Lower priority probability distributions: ?
 
 ## First Beta Release Candidate (0.1.0rc1)
 * Clear integration of all subprojects
