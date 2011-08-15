@@ -6,5 +6,3 @@
 * [Austin G. Davis-Richardson](http://github.com/audy) @audy
 * [Alpha Chen](http://github.com/kejadlen) @kejadlen
 * [Raoul J.P. Bonnal](http://github.com/helios) @ilpuccio
-
-[Others? David, etc.]
