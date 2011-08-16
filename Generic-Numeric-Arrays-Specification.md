@@ -1,0 +1,142 @@
+[This is meant to be a starting point.  Please modify, comment on, and critique this page until it achieves the goal we want]
+
+## Motivation & Background
+
+True numeric arrays allow for:
+
+1. Memory efficiency (densely packed data)
+2. Speed (applying numerical operations across the dataset)
+3. Concise code for numerical operations 
+    * **array += 3**   vs.   **array.map! {|v| v + 3}**
+
+By default, Sciruby code should assume that it is working with numeric arrays.
+
+For maximum portability, Sciruby should operate on plain ruby code.  For maximum efficiency, Sciruby should take advantage of numeric array processing (like NArray or GSL) when available.  To achieve this, we need:
+
+1. A minimal interface for how a numeric array should behave
+2. A pure ruby implementation of that interface.
+3. Wrapper code so that true numeric arrays (e.g., NArray) fulfill the implementation.
+
+## A default numeric array package - NArray
+
+A default numeric array package will help us achieve a sensible, functional minimal interface.
+
+I propose we use **NArray-0.5 with an eye towards the NArray-rewrite**.  (Primarily, the _eye towards the NArray rewrite_ is that matrix indexing be done (m,n) like numpy and matlab and unlike NArray-0.5)
+
+NArray rewrite (> 0.7) should be the true numeric array foundation for Sciruby.  There is talk that it will be incorporated into ruby core when complete.  The problem remains: the code and the interface for the rewrite is only partially complete.  In the meantime, we should write our own interface and let the rewrite conform to it (whether natively or through a sciruby wrapper).
+
+We've considered using GSL Vectors and Matrices as the backbone, but this has two downsides:
+
+1. GSL only implements the *double* type (no integers)
+2. GSL is more difficult than NArray to get working on different platforms.
+
+Also, NArray is a dependency of ruby-GSL, so if you have ruby-GSL, you definitely have NArray.
+
+# Specification
+
+A name for the generic interface??
+
+Ideas: Genarray, Numarray, Narr
+
+Until we have concensus, this document will use **Numarray**
+
+## 1-D Numarray
+
+### - is Enumerable
+
+This means that you can do things like *numarray.each_cons(3)*.  The downside is that these will all be roughly as slow (and actually slightly slower since objects must be cast into ruby objects in the loop) as if they were done with a normal array.
+
+Warning: **Numarrays are enumerable, but usage of this feature should be used judiciously**
+
+### - is composed of one of 3 basic Types (:int32, :float64, :complex128)
+
+Under the hood, native Ruby implements 3 basic types: int32, float64, and complex128 (two float64's)
+
+Based on what is possible with a pure ruby implementation, I suggest these be the *minimal types*:
+
+* int32
+* float64
+* complex128
+
+numarray.dtype # => :int32, :float64, :complex128
+
+*What about booleans?*
+
+NOTE: NArray-rewrite has an expanded range of defined types (like Numpy) and other, more complex types can be defined.
+
+### - responds to #dtype
+
+dtype is numpy's way of asking what type of data is being (or can be) stored.
+
+### - is cast to highest type with Numarray#[]
+
+    Numarray[1,2,3]  # creates an :int32 Numarray
+    Numarray[1,2,3.0] # creates a :float64 Numarray
+    Numarray[1,2,Complex(0,2)] # creates a :complex128 Numarray
+
+### - [What rules should govern Numarray#new??]
+
+    Numarray.new(*args) ????????
+
+### - responds to #dim, #rank, #shape, #total
+
+    # for a 1D Numarray:
+    numarray.dim # => 1  (same as rank)
+    numarray.shape # => [1]
+    numarray.total # => same as size for 1D array
+
+### - set/get on single Index #[]
+
+    numarray[3]  # => 22
+    numarray[3] = 77
+
+### - avoid Slicing??
+
+Slicing is problematic for this reason:
+
+NArray 0.5 creates a copy of the data when a slice is performed (like an Array), but NArray-rewrite creates a shallow copy (like numpy).
+
+    a_slice = numarray[0,10]
+    # NArray rewrite (and numpy):
+    a_slice[1] = 99  # changes a_slice and numarray because a_slice is a shallow copy
+    # NArray 0.5 and Ruby Arrays
+    a_slice[1] = 99  # only changes a_slice, numarray is untouched
+
+**How do we generate consistent slicing across a pure ruby implementation, a temporary NArray backend, and NArray-rewrite?**
+
+***Until we solve that issue, slicing should be avoided.***
+
+### - Does basic arithmetic
+
+    new_numarray = numarray + 5
+
+    # any modifications necessary from NArray 0.5 specification??
+    -self
+    self + other
+    self - other
+    self * other
+    self / other
+    self % other
+    self ** other
+    self.abs
+
+    self.add! other
+    self.sbt! other
+    self.mul! other
+    self.div! other
+    self.mod! other
+
+### - Others???
+
+cum, sum ??? etc.
+(#reduce or #inject work, but they rely on slower enumeration)
+
+## 2D-Numeric Array
+
+### - indexed (m,n) like numpy and NArray-rewrite
+
+### - should #each return a row, or each element????
+
+NArray-0.5 returns each element in turn with each, numpy iterates through rows by default.  The question is this: is a 2D array a collection of rows or a grid of elements???
+
+### - other specs???
