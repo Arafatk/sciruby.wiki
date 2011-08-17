@@ -149,10 +149,24 @@ cum, sum ??? etc.
 
 ### - indexed (m,n) like numpy and NArray-rewrite
 
-### - should #each return a row, or each element????
+### - #each_element iterates through each element in the array
 
-NArray-0.5 returns each element in turn with each, numpy iterates through rows by default.  The question is this: is a 2D array a collection of rows or a grid of elements???
+### - #each_row itearates through each row in the 2D array
 
-~Clbustos: To avoid problem, we can have something like each_element |n, m, value| 
+### - should #each alias #each_element or #each_row ????
+
+Case for each_element:
+
+* NArray-0.5 behaves this way
+* Views a 2D array as a shaped collection of elements
+* Most numeric operations tend to act on arrays like this (under the hood they merely walk through each element [in C, of course]).
+
+Case for each_row:
+
+* numpy iterates through rows by default.
+* Ruby Arrays iterate through rows by default.
+* Views a 2D array as a collection of rows
+
+***Until we resolve #each, I suggest we use #each_element or #each_row explicitly.***
 
 ### - other specs???
