@@ -115,7 +115,8 @@ NArray 0.5 creates a copy of the data when a slice is performed (like an Array),
 **How do we generate consistent slicing across a pure ruby implementation, a temporary NArray backend, and NArray-rewrite?**
 
 ***Until we solve that issue, slicing should be avoided.***
-~Clbustos: Slicing is very important!!!! A shallow copy should be created, until user try to change one of the arrays. Then, we make a copy. 
+~Clbustos: Slicing is very important!!!! A shallow copy should be created, until user try to change one of the arrays. Then, we make a copy.
+~mattpeterson: I think we'd definitely want to use slices.  Something I find myself doing a lot in Python.
  
 ### - Does basic arithmetic
 
@@ -141,6 +142,8 @@ NArray 0.5 creates a copy of the data when a slice is performed (like an Array),
 
 cum, sum ??? etc.
 (#reduce or #inject work, but they rely on slower enumeration)
+
+~mattpeterson: Vector/Array norms?
 
 ## 2D-Numeric Array
 
