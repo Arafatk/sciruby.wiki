@@ -40,6 +40,8 @@ Ideas: Genarray, Numarray, Narr
 
 Until we have concensus, this document will use **Numarray**
 
+~Clbustos: I prefer something related to Vector, as GSL and R. Ideas: Nvector or Numvector  
+
 ## 1-D Numarray
 
 ### - is Enumerable
@@ -47,6 +49,7 @@ Until we have concensus, this document will use **Numarray**
 This means that you can do things like *numarray.each_cons(3)*.  The downside is that these will all be roughly as slow (and actually slightly slower since objects must be cast into ruby objects in the loop) as if they were done with a normal array.
 
 Warning: **Numarrays are enumerable, but usage of this feature should be used judiciously**
+~Clbustos: But we could cache the ruby version of the vector to prevent useless castings.
 
 ### - is composed of one of 3 basic Types (:int32, :float64, :complex128)
 
@@ -59,6 +62,9 @@ Based on what is possible with a pure ruby implementation, I suggest these be th
 * complex128
 
 numarray.dtype # => :int32, :float64, :complex128
+
+
+~Clbustos: Don't forget rationals....
 
 *What about booleans?*
 
@@ -77,6 +83,10 @@ dtype is numpy's way of asking what type of data is being (or can be) stored.
 ### - [What rules should govern Numarray#new??]
 
     Numarray.new(*args) ????????
+
+~Clbustos: For me 
+  - An array: send to []
+  - A number: create a float64 array with size n
 
 ### - responds to #dim, #rank, #shape, #total
 
@@ -105,7 +115,8 @@ NArray 0.5 creates a copy of the data when a slice is performed (like an Array),
 **How do we generate consistent slicing across a pure ruby implementation, a temporary NArray backend, and NArray-rewrite?**
 
 ***Until we solve that issue, slicing should be avoided.***
-
+~Clbustos: Slicing is very important!!!! A shallow copy should be created, until user try to change one of the arrays. Then, we make a copy. 
+ 
 ### - Does basic arithmetic
 
     new_numarray = numarray + 5
@@ -138,5 +149,7 @@ cum, sum ??? etc.
 ### - should #each return a row, or each element????
 
 NArray-0.5 returns each element in turn with each, numpy iterates through rows by default.  The question is this: is a 2D array a collection of rows or a grid of elements???
+
+~Clbustos: To avoid problem, we can have something like each_element |n, m, value| 
 
 ### - other specs???
