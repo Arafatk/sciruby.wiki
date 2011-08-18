@@ -41,6 +41,7 @@ Ideas: Genarray, Numarray, Narr
 Until we have concensus, this document will use **Numarray**
 
 ~Clbustos: I prefer something related to Vector, as GSL and R. Ideas: Nvector or Numvector  
+~John P: I also like Nvector, but what about reshaping a 1D array into a higher level array?  Because Vector is associated so strongly with 1D, I'm hesitant to use 'vector' or 'matrix'.  Or, perhaps reshaping is not all that useful (I've never used it) so this isn't an issue?  .... hmmm
 
 ## 1-D Numarray
 
