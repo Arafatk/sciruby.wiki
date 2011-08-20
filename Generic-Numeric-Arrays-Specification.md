@@ -42,7 +42,7 @@ Until we have concensus, this document will use **Numarray**
 
 ~Clbustos: I prefer something related to Vector, as GSL and R. Ideas: Nvector or Numvector  
 ~John P: I also like Nvector, but what about reshaping a 1D array into a higher level array?  Because Vector is associated so strongly with 1D, I'm hesitant to use 'vector' or 'matrix'.  Or, perhaps reshaping is not all that useful (I've never used it) so this isn't an issue?  .... hmmm
-
+~Clbustos: But is very common to talk about n-dimensional vector. On R, matrix and higher dimensional vector are stored as vectors; dims attributes set the user interface to data, really.
 ## 1-D Numarray
 
 ### - is Enumerable
@@ -50,7 +50,8 @@ Until we have concensus, this document will use **Numarray**
 This means that you can do things like *numarray.each_cons(3)*.  The downside is that these will all be roughly as slow (and actually slightly slower since objects must be cast into ruby objects in the loop) as if they were done with a normal array.
 
 Warning: **Numarrays are enumerable, but usage of this feature should be used judiciously**
-~Clbustos: But we could cache the ruby version of the vector to prevent useless castings.
+
+~Clbustos: But we could cache the ruby version of the vector to prevent useless castings. This cache should be accessible to user
 
 ### - is composed of one of 3 basic Types (:int32, :float64, :complex128)
 
@@ -66,14 +67,16 @@ numarray.dtype # => :int32, :float64, :complex128
 
 
 ~Clbustos: Don't forget rationals....
-
 *What about booleans?*
+~Clbustos: Later...
 
 NOTE: NArray-rewrite has an expanded range of defined types (like Numpy) and other, more complex types can be defined.
 
 ### - responds to #dtype
 
 dtype is numpy's way of asking what type of data is being (or can be) stored.
+
+~Clbustos: Should return a symbol, of course :)
 
 ### - is cast to highest type with Numarray#[]
 
@@ -118,7 +121,11 @@ NArray 0.5 creates a copy of the data when a slice is performed (like an Array),
 ***Until we solve that issue, slicing should be avoided.***
 ~Clbustos: Slicing is very important!!!! A shallow copy should be created, until user try to change one of the arrays. Then, we make a copy.
 ~mattpeterson: I think we'd definitely want to use slices.  Something I find myself doing a lot in Python.
- 
+~Clbustos: R uses slicing a lot. Indeed, we should allows thing like a[nil,1..3] or a[[:a,:b],-1], equivalent to R counterparts.
+  - nil: elements of a dimension
+  - numeric Range: elements from first to end value
+  - symbol: if rownames or colnames are set, returns the correct row/column
+  - negative Integer: delete the specific element / row / column / n-dimension vector  
 ### - Does basic arithmetic
 
     new_numarray = numarray + 5
@@ -145,6 +152,7 @@ cum, sum ??? etc.
 (#reduce or #inject work, but they rely on slower enumeration)
 
 ~mattpeterson: Vector/Array norms?
+~Clbustos: What norms?
 
 ## 2D-Numeric Array
 
@@ -171,3 +179,5 @@ Case for each_row:
 ***Until we resolve #each, I suggest we use #each_element or #each_row explicitly.***
 
 ### - other specs???
+
+C API should be very clear. The main problem to work with Ruby/GSL is that C interface is not documented outside the code, so create extensions which interact with Ruby/GSL objects is hard. 
