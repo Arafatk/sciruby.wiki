@@ -3,9 +3,9 @@ This document outlines major stops on the way to SciRuby 1.0, and who on the [[R
 Version 1.0.0 will be the first non-beta release, and version 0.1.0 will be the first beta release. Version numbers of format 0.0.x will indicate alpha releases.
 
 ## Website (for 0.0.1)
-* @audy is putting together gh-pages for <http://www.sciruby.com>, doing design, etc.
-* @mohawkjohn is working on a logo and working on copy-editing (also, this roadmap).
-* @mohawkjohn has set up a [Twitter account](http://twitter.com/SciRuby) and will be responsible for social media.
+* @audy is putting together gh-pages for <http://www.sciruby.com>, doing design, etc. **Completed.**
+* @mohawkjohn is working on a logo and working on copy-editing (also, this roadmap). **Completed.**
+* @mohawkjohn has set up a [Twitter account](http://twitter.com/SciRuby) and will be responsible for social media. **Completed.**
 * @mohawkjohn is setting up a Pledgie account for accepting donations.
 
 ## Generic vector and matrix interface (0.0.1)
@@ -29,12 +29,14 @@ Until NArray rewrite is functional, must depend on NArray-0.5 and Ruby/GSL.
 * @clbustos owns this package: <http://github.com/clbustos/distribution>
 * A more-or-less "complete" set of basic distributions are needed.
  * Many of these are [already done](https://github.com/clbustos/distribution/tree/master/lib/distribution).
- * **Implemented:** Normal/Gaussian, Chisquare, Hypergeometric, Logistic, _F_, Exponential, Binomial, Bivariate Normal, Poisson, Student's _t_,
- * **Needed:** Multivariate Normal, Log-normal, Beta, Gamma
+ * **Implemented:** Normal/Gaussian, Chisquare, Hypergeometric, Logistic, _F_, Exponential, Binomial, Bivariate Normal, Poisson, Student's _t_, Beta, Gamma
+ * **Needed:** Multivariate Normal, Log-normal
+* Numeric integration is useful for various probability distributions. **Completed.**
+ * @clbustos owns this package: <http://github.com/clbustos/integration>
 
 ## Statsample (0.0.4)
 * @clbustos owns this package: <https://github.com/clbustos/statsample>
-* Integration of statsample and distribution into sciruby.
+* Integration of statsample, integration, minimization, and distribution into sciruby.
 
 ## Additional Distributions (0.0.5)
 * Lower priority probability distributions: ?
@@ -43,6 +45,8 @@ Until NArray rewrite is functional, must depend on NArray-0.5 and Ruby/GSL.
 * The Prince Lab is responsible for this, and has already done extensive work: <https://github.com/princelab/narray/wiki>
 * SciRuby will be built on top of numeric arrays, e.g.:
 `array += 3` instead of `array.map! {|v| v+3 }`
+* The new data type will be called Numarray.
+ * The spec can be found in one of the branches of sciruby.
 
 ## First Beta Release Candidate (0.1.0rc1)
 * Clear integration of all subprojects
