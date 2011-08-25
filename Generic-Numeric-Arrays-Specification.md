@@ -153,6 +153,7 @@ cum, sum ??? etc.
 
 ~mattpeterson: Vector/Array norms?
 ~Clbustos: What norms?
+~mattpeterson:  On second thought, we may want to include these in a separate linear algebra class, and not in the base interface.  I was just going through code I've used recently, and I've used the L2 norm in some scripts I've written recently.
 
 ## 2D-Numeric Array
 
