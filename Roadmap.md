@@ -22,7 +22,7 @@ Until NArray rewrite is functional, must depend on NArray-0.5 and Ruby/GSL.
 
 ## Rubyvis (0.0.2)
 * @clbustos owns this package: <https://github.com/clbustos/rubyvis>
-* Quick plotting from the console. @yeban knows someone who is working on this.
+* Quick plotting from the console.
 * We may want to switch to d3 from the existing protovis standard. @clbustos is looking into this.
 
 ## Distribution (0.0.3)
