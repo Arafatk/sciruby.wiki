@@ -1,3 +1,5 @@
+**Want to adopt something in the Roadmap?** Check out the [Issue Tracker](https://github.com/SciRuby/sciruby/issues?sort=created&direction=desc&state=open).
+
 This document outlines major stops on the way to SciRuby 1.0, and who on the [[Roster]] is responsible for them.
 
 Version 1.0.0 will be the first non-beta release, and version 0.1.0 will be the first beta release. Version numbers of format 0.0.x will indicate alpha releases.
