@@ -6,7 +6,7 @@ Version 1.0.0 will be the first non-beta release, and version 0.1.0 will be the 
 * @audy is putting together gh-pages for <http://www.sciruby.com>, doing design, etc. **Completed.**
 * @mohawkjohn is working on a logo and working on copy-editing (also, this roadmap). **Completed.**
 * @mohawkjohn has set up a [Twitter account](http://twitter.com/SciRuby) and will be responsible for social media. **Completed.**
-* @mohawkjohn is setting up a Pledgie account for accepting donations.
+* @mohawkjohn is [setting up a Pledgie account](https://github.com/SciRuby/sciruby/issues/3) for accepting donations.
 
 ## Generic vector and matrix interface (0.0.1)
 Until NArray rewrite is functional, must depend on NArray-0.5 and Ruby/GSL.
@@ -19,6 +19,8 @@ Until NArray rewrite is functional, must depend on NArray-0.5 and Ruby/GSL.
  * matrix
  * data frame
 * Lean toward current GSL syntax.
+
+**See [issue tracker](https://github.com/SciRuby/sciruby/issues/4).**
 
 ## Rubyvis (0.0.2)
 * @clbustos owns this package: <https://github.com/clbustos/rubyvis>
