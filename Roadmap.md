@@ -1,4 +1,4 @@
-**Want to adopt something in the Roadmap?** Check out the [Issue Tracker](https://github.com/SciRuby/sciruby/issues?sort=created&direction=desc&state=open).
+**Want to help with something in this roadmap?** Check out the [Issue Tracker](https://github.com/SciRuby/sciruby/issues?sort=created&direction=desc&state=open).
 
 This document outlines major stops on the way to SciRuby 1.0, and who on the [[Roster]] is responsible for them.
 
