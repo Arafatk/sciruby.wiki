@@ -17,3 +17,4 @@
 2. cd into it. `cd sciruby`
 3. Install bundler if you already don't have it `gem install bundler`
 4. Execute bundle install `bundle install`
+5. Execute the rake task `bundle exec rake newb`
