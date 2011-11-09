@@ -16,7 +16,7 @@
 
 ## Via Fink (Tested on Mac OS X 10.6 "Snow Leopard")
 ### First install all the necessary fink packages
-1. Install [Fink](fink http://www.finkproject.org/download/srcdist.php)
+1. Install [Fink](http://www.finkproject.org/download/srcdist.php)
      * tested fink-0.31.4
 2. Options selected
      * only 64 bit
