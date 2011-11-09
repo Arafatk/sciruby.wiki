@@ -1,3 +1,7 @@
+Please note that we are currently revisiting the licensing of SciRuby.
+
+***
+
 SciRuby is available under the [GNU General Public License v3](http://www.gnu.org/licenses/gpl.html).
 
 ***
