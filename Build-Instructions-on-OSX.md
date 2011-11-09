@@ -12,7 +12,7 @@
 `export LANG="en_US.UTF-8"`
 2. If librsvg fails to install, try to set write permission to the following file(path might change based on current version that you're installing)
 `chmod +w /usr/local/Cellar/gdk-pixbuf/2.23.5/lib/gdk-pixbuf-2.0/2.10.0/loaders.cache`
-3. The gsl (1.14.7) gem can fail to install due to the Homebrew library being on version 1.15. To resolve this, uninstall the library (`brew uninstall gsl`) and edit the formula (`brew edit gsl`) to download version 1.14. The md5 hash will need to be modified to be d55e7b141815412a072a3f0e12442042 to match the 1.14 download.
+3. The gsl (1.14.7) gem can fail to install due to the Homebrew library being on version 1.15. To resolve this, uninstall the library (`brew uninstall gsl`) and edit the formula (`brew edit gsl`) to download version 1.14. The md5 hash will need to be modified to be `d55e7b141815412a072a3f0e12442042` to match the 1.14 download.
 
 ## Via Fink (Tested on Mac OS X 10.6 "Snow Leopard")
 ### First install all the necessary fink packages
