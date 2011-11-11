@@ -1,5 +1,7 @@
 # Build Instructions on OSX
-# Install [XCode](http://itunes.apple.com/us/app/xcode/id448457090) or the [OSX GCC Installer](https://github.com/kennethreitz/osx-gcc-installer)
+## A. Install [XCode](http://itunes.apple.com/us/app/xcode/id448457090) or the [OSX GCC Installer](https://github.com/kennethreitz/osx-gcc-installer)
+
+## B. Installed the necessary libraries either via Homebrew or Fink, as you prefer.
 ## Via Homebrew (Tested on Mac OSX 10.7 "Lion")
 ### First install all the necessary homebrew formulas
 1. Install [Homebrew](http://wiki.github.com/mxcl/homebrew/installation) `/usr/bin/ruby -e "$(curl -fsSL https://raw.github.com/gist/323731)"`
@@ -31,7 +33,7 @@ List of all installed packages for SciRuby https://gist.github.com/1348827
 
 Installation process will require a lot of time, Fink must download, compile and install each package.
 
-# Clone the repository on Github and bundle install
+## C. Clone the repository on Github and bundle install
 1. Clone the [SciRuby repository](https://github.com/SciRuby/sciruby) `git clone https://github.com/SciRuby/sciruby.git`
 2. cd into it. `cd sciruby`
 3. Install bundler if you already don't have it `gem install bundler`
