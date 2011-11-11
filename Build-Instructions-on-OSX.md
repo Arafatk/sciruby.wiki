@@ -1,4 +1,5 @@
-# Install [XCode](http://itunes.apple.com/us/app/xcode/id448457090)
+# Build Instructions on OSX
+# Install [XCode](http://itunes.apple.com/us/app/xcode/id448457090) or the [OSX GCC Installer](https://github.com/kennethreitz/osx-gcc-installer)
 ## Via Homebrew (Tested on Mac OSX 10.7 "Lion")
 ### First install all the necessary homebrew formulas
 1. Install [Homebrew](http://wiki.github.com/mxcl/homebrew/installation) `/usr/bin/ruby -e "$(curl -fsSL https://raw.github.com/gist/323731)"`
