@@ -4,7 +4,7 @@ By submitting code to this project:
 2. If contributor has received "special permission" to include third party code (e.g., code that is licensed under a BSD-*incompatible* agreement), contributor certifies either:
  * that the third party authorizes the Ruby Science Foundation as described in (3), or 
  * that the circumstances or requirements of the special permission has been carefully documented in comments around the code in question **and** in the commit message.
-3. Contributor authorizes the Ruby Science Foundation to modify licensing terms as needed to best fulfill Article II (Purpose) of its Bylaws.
+3. Contributor authorizes the Ruby Science Foundation to modify licensing terms as needed to best fulfill Article II (Purpose) of its [[Proposed Bylaws]].
 
 ***
 
