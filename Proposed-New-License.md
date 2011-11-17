@@ -3,6 +3,7 @@ SciRuby is licensed under a modified 2-clause BSD license.
 ***
 
 Copyright (c) 2011, Ruby Science Foundation
+
 All rights reserved.
 
 SciRuby is copyrighted free software by the Ruby Science Foundation.
