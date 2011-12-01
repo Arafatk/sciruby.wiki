@@ -1,4 +1,4 @@
-Please note that we are currently revisiting the licensing of SciRuby.
+**Please note that the license for SciRuby has changed.**
 
 ***
 
