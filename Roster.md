@@ -1,4 +1,4 @@
-* [John O. Woods](http://github.com/mohawkjohn) @mohawkjohn
+* [John O. Woods](http://github.com/mohawkjohn) @mohawkjohn - Director
 * [John T. Prince](http://github.com/jtprince) @jtprince
 * [Claudio Bustos](http://github.com/clbustos) @clbustos
 * [Ara Howard](http://github.com/ahoward) @drawohara
