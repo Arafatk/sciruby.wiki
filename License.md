@@ -10,7 +10,7 @@ You *must* read the [[Contributor Agreement]] before contributing code to the Sc
 
 ***
 
-Copyright (c) 2010 - 2011, Ruby Science Foundation
+Copyright (c) 2010 - 2012, Ruby Science Foundation
 
 All rights reserved.
 
