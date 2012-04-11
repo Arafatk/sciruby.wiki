@@ -11,15 +11,13 @@ Version 1.0.0 will be the first non-beta release, and version 0.1.0 will be the 
 * @mohawkjohn is [setting up a Pledgie account](https://github.com/SciRuby/sciruby/issues/3) for accepting donations. **Completed.**
 
 ## Generic vector and matrix interface (0.0.1)
-Until NArray rewrite is functional, must depend on NArray-0.5 and Ruby/GSL.
-
 * Assume numeric matrices (as needed) that are indexed `[m,n]` (like GSL, but unlike NArray-0.5).
 * Document minimum expectations for the following:
  * vector
  * matrix
  * data frame
 
-**See [issue tracker](https://github.com/SciRuby/sciruby/issues/4).**
+**See [NMatrix issue tracker](https://github.com/SciRuby/nmatrix/issues/).**
 
 ## Rubyvis (0.0.2)
 * @clbustos owns this package: <https://github.com/clbustos/rubyvis>
