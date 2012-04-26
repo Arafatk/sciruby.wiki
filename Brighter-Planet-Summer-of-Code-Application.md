@@ -1,4 +1,4 @@
-# Brighter Planet Summer of Code 2012: Application
+# [Brighter Planet](http://brighterplanet.com/) Summer of Code 2012: Application
 
 Please answer the following questions to the best of your ability. You may provide long or short answers, as you feel is appropriate.
 
