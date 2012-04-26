@@ -16,6 +16,12 @@ Don't feel that you should limit yourself if you have important things to say; b
 
 2. Do you have an idea for what you might like to work on, if selected? Check out the [NMatrix](http://github.com/SciRuby/nmatrix/issues) and [SciRuby](http://github.com/SciRuby/sciruby/issues) issue trackers for ideas.
 
+2. What other projects and/or jobs are you working on this summer? How will you allocate and manage your time?
+
+2. What is your physical location?
+
 2. How do you feel about **chunky bacon**?
 
 2. Is there anything else you think we should have asked but didn't?
+
+Email your answers to sciruby.project on gmail. Please include a resume or curriculum vitae.
