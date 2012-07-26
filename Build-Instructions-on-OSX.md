@@ -9,6 +9,7 @@
 3. Install gsl `brew install gsl`
 4. Install gtksourceview `brew install gtksourceview`
 5. Install librsvg `brew install librsvg`
+6. Install imagemagick `brew install imagemagick`
 
 ### Errors you might run into during the above process
 1. If gtk+ fails to install, try to set the LANG environment variable to "en_US.UTF-8" and run it again.
