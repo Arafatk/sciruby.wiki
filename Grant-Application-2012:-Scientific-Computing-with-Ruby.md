@@ -5,7 +5,7 @@ Email: john.o.woods@gmail.com
 Biography:
 ----------
 
-[[  TODO  ]]
+TODO
 
 
 Project title: Development of the NMatrix Module
