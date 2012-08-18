@@ -3,16 +3,15 @@ Contact person: John Woods (Director)
 Email: john.o.woods@gmail.com
 
 Biography:
-----------
 
 TODO
 
 
-Project title: Development of the NMatrix Module
+Project title: Developing Ruby into a Scientific Computing Language
 
 Project details:
-----------------
 
+Scientific Computing is an area currently dominated by expensive proprietary scripting languages such as MATLAB.
 
 
 
