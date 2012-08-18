@@ -17,10 +17,9 @@ Scientific Computing is an area currently dominated by proprietary scripting lan
 
 The Ruby Science Foundation has recently started the SciRuby project. It aims to turn Ruby into a strong language for numerical work. This work is long overdue for Ruby, but the Foundation has been making great strides in recent months. We have developed a core array language with the NMatrix module, and we have begun to develop an entire family of modules covering visualization, statistics, integration and minimization. These efforts have led to renewed momentum in the community.
 
-
+At the moment the Foundation is working on a rewrite of NMatrix, and we need help. NMatrix is the core numerical engine behind SciRuby. Its first version was based on the NArray module by Masahiro Tanaka. However, as development proceeded, it became clear that this module could not support some important features such as array slices. Thus, the Foundation embarked on a project to rewrite NMatrix.
 
 
 **Project deliverables:**
 
 **Proposed grant amount:**  $3,000 - $5,000 USD
-
