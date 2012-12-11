@@ -1,4 +1,4 @@
-[This is meant to be a starting point.  Please modify, comment on, and critique this page until it achieves the goal we want]
+Our current implementation of numeric arrays is called [NMatrix](https://github.com/sciruby/nmatrix) and it's also our most active project. Please be aware that most of this document is outdated and refer to NMatrix's repository and documentation.
 
 ## Motivation & Background
 
@@ -181,4 +181,4 @@ Case for each_row:
 
 ### - other specs???
 
-C API should be very clear. The main problem to work with Ruby/GSL is that C interface is not documented outside the code, so create extensions which interact with Ruby/GSL objects is hard. 
+C API should be very clear. The main problem with Ruby/GSL is that its C interface is not documented outside the code, so creating extensions which interact with Ruby/GSL objects is hard. 
