@@ -5,3 +5,4 @@
 * [Austin G. Davis-Richardson](http://github.com/audy) @heyaudy
 * [Alpha Chen](http://github.com/kejadlen) @kejadlen
 * [Raoul J.P. Bonnal](http://github.com/helios) @ilpuccio
+* [Carlos Agarie](http://github.com) @agarie
