@@ -1,16 +1,12 @@
 **Please note that the license for SciRuby has changed.**
 
------
-
 SciRuby was originally licensed under the [GNU General Public License v3](http://www.gnu.org/licenses/gpl.html).
 
 Since then, we have switched to the [BSD 2-clause license](http://www.opensource.org/licenses/bsd-license.php), reproduced below. Note that NMatrix has always been under the BSD 2-clause license.
 
 You *must* read the [[Contributor Agreement]] before contributing code to the SciRuby Project.
 
------
-
-Copyright (c) 2010 - 2012, Ruby Science Foundation
+Copyright (c) 2010 - 2013, Ruby Science Foundation
 
 All rights reserved.
 
