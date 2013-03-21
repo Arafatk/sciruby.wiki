@@ -1,9 +1,11 @@
-# Build Instructions on OSX
 ## A. Install [XCode](http://itunes.apple.com/us/app/xcode/id448457090) or the [OSX GCC Installer](https://github.com/kennethreitz/osx-gcc-installer)
 
-## B. Installed the necessary libraries either via Homebrew or Fink, as you prefer.
-## Via Homebrew (Tested on Mac OSX 10.7 "Lion")
-### First install all the necessary homebrew formulas
+## B. Install the required libraries via Homebrew
+
+### Tested on Mac OSX 10.7 "Lion" and partially in OSX 10.8 "Mountain Lion"
+
+First install all the necessary homebrew formulas:
+
 1. Install [Homebrew](http://wiki.github.com/mxcl/homebrew/installation) `/usr/bin/ruby -e "$(curl -fsSL https://raw.github.com/gist/323731)"`
 2. Install gtk+ `brew install gtk+`
 3. Install gsl `brew install gsl`
@@ -11,7 +13,7 @@
 5. Install librsvg `brew install librsvg`
 6. Install imagemagick `brew install imagemagick`
 
-### Errors you might run into during the above process
+There are some errors you might run into during the above process:
 
 1. If gtk+ fails to install, try to set the LANG environment variable to "en_US.UTF-8" and run it again.
 `export LANG="en_US.UTF-8"`
@@ -29,24 +31,6 @@ sudo ln -s /usr/local/Cellar/libxml2/2.9.0/lib/pkgconfig/libxml-2.0.pc /usr/lib/
 ```
 
 This directs gtksourceview to the libxml version installed via Homebrew rather than the system version, which might cause problems. Please open an issue in [the tracker](https://github.com/SciRuby/sciruby/issues) if you find anything.
-
-## Via Fink (Tested on Mac OS X 10.6 "Snow Leopard")
-### First install all the necessary fink packages
-1. Install [Fink](http://www.finkproject.org/download/srcdist.php)
-     * tested fink-0.31.4
-
-2. Options selected
-     * only 64 bit
-     * sudo
-     * accept changes on groups
-
-3. Install required libraries and software for SciRuby:
-     * `sudo fink install gettext gettext-dev librsvg2 gtksourceview2-dev gtksourceview2-shlibs`
-     * accept all the proposed list of packages
-
-List of all installed packages for SciRuby https://gist.github.com/1348827
-
-Installation process will require a lot of time, Fink must download, compile and install each package.
 
 ## C. Clone the repository on Github and bundle install
 
