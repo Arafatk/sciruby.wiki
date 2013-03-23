@@ -1,10 +1,10 @@
-## A. Install [XCode](http://itunes.apple.com/us/app/xcode/id448457090) or the [OSX GCC Installer](https://github.com/kennethreitz/osx-gcc-installer)
+### Linux (???)
 
-## B. Install the required libraries via Homebrew
+Can someone write installation instructions for Linux? Please specify distro and version, how to install the necessary libs and gems, etc. Thanks!
 
 ### Tested on Mac OSX 10.7 "Lion" and partially in OSX 10.8 "Mountain Lion"
 
-First install all the necessary homebrew formulas:
+You should have GCC 4.3+ to install the packages. Install Xcode from the Mac App Store and the command line applications [need more information here]. Now, install homebrew and the necessary formulas:
 
 1. Install [Homebrew](http://wiki.github.com/mxcl/homebrew/installation) `/usr/bin/ruby -e "$(curl -fsSL https://raw.github.com/gist/323731)"`
 2. Install gtk+ `brew install gtk+`
