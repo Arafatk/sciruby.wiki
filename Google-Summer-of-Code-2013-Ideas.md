@@ -10,11 +10,7 @@ You don't need to know a lot about Ruby before proposing a project: depending on
 
 In any case, if you feel your skills aren't enough for some project, please ask us on our IRC channel (see contact section above) and we can help you.
 
-# Carlos' ideas
-
-These are copies of ideas I got after researching past GSoC organizations' project ideas and what we should focus on from now on.
-
-I'll merge them with the ones above.
+# Projects ideas
 
 ## Create a website for guides on how to use SciRuby and its subprojects, possibly with other Ruby packages.
 - Must be generated with a single rake command
@@ -50,6 +46,19 @@ I'll merge them with the ones above.
 ## NMatrix
 - Shitload of projects possible.
 
+## Create a Ruby wrapper for LEMON
+- From their site: "LEMON stands for Library for Efficient Modeling and Optimization in Networks. It is a C++ template library providing efficient implementations of common data structures and algorithms with focus on combinatorial optimization tasks connected mainly with graphs and networks."
+- http://lemon.cs.elte.hu/pub/doc/1.2.3/annotated.html
+- This would be a great chance to learn more about Ruby's C API.
+- This library would allow us to create probabilistic graphical models with SciRuby (using statsample and distribution).
+- Ruby, C API, wrapping external libraries, C/C++, graph theory
+
+## Ajaila
+- It's a modular DSL (Domain Specific Language) for predictive analysis, i.e. you can use it to build diverse kinds of classifiers and systems based on machine learning. If you want to learn about *Data Science*, this is a very good project to work on.
+- https://github.com/ajaila/ajaila/
+- We must describe what tasks someone could undertake by choosing Ajaila as his/her project.
+- Ruby, data analysis, data science.
+
 ## Statsample
 - Remove support for Ruby version < 1.9.3
 - Create more specs (with current version of RSpec)
@@ -79,9 +88,6 @@ I'll merge them with the ones above.
 - Use a more modular approach to each distribution, i.e. Strategy pattern
 - Improve the documentation based on RDoc and the current style used in NMatrix
 - Related: [issue #5](https://github.com/SciRuby/sciruby/issues/5).
-
-## Ajaila
--
 
 # John's ideas
 
