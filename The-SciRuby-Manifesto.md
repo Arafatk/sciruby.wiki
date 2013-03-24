@@ -37,15 +37,5 @@ Alternatives and Sources of Inspiration
 
 Components
 ====
-Most of the tools necessary for SciRuby already exist. [NArray](http://narray.rubyforge.org/) handles numeric computation; [Statsample](http://ruby-statsample.rubyforge.org/) is a statistical library; and [Rubyvis](http://rubyvis.rubyforge.org/) is a Ruby interface for [Protovis](ttp://vis.stanford.edu/protovis/), for visualization.
 
-We hope to tie these tools together -- imagine the One Ring, but made of Ruby rather than gold -- and improve them, by providing code, documentation, and a community.
-
-Numeric Array and Matrix Library
-----
-The broad success of Python is due, in large part, to its numerical computing core, [numpy](http://numpy.scipy.org/).  A few examples: [h5py](http://code.google.com/p/h5py/), [pymol](http://www.pymol.org/), [mdanalysis](http://code.google.com/p/mdanalysis/), *etc*.
-
-Goals: Stable, robust, fast, extremely well-documented core numerical library.
-
-NArray is a fantastic library that has served the community for many years, and it meets many of our requirements (below). Its author has stated a desire to include a rewrite in ruby-core, but notes that he is years away from completing the rewrite. We want to offer him support in that endeavor.
-
+Please read about our subprojects in [[Home]].
