@@ -22,6 +22,7 @@ I'll merge them with the ones above.
 - Must be "easy to navigate on"
 - Show my own "Create a NMatrix" as a starting point?
 - Web development, Ruby, Jekyll, Rake, user interface, user experience
+- Related: [issue #24](https://github.com/SciRuby/sciruby/issues/24).
 
 ## Create a new RDoc template optimized for our purposes
 - Base it on the Rails one: http://api.rubyonrails.org/
