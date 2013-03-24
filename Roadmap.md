@@ -4,6 +4,16 @@ This document outlines major stops on the way to SciRuby 1.0.0, and who is respo
 
 Version 1.0.0 will be the first non-beta release, and version 0.1.0 will be the first beta release. Version numbers of format 0.0.x will indicate alpha releases.
 
+## First Beta Release Candidate (0.1.0rc1)
+* Clear integration of all subprojects
+* More here as we get our feet underneath us.
+
+## Requirements for First Production Release Candidate (1.0.0rc1)
+* Ability to work with or without GSL and [statistics2](https://github.com/abscondment/statistics2). Must fix rb-gsl incompatibility with NMatrix asap.
+* Compatibility with JRuby as its the most developed Ruby implementation after MRI (and it's multi-threaded).
+
+# Subprojects
+
 ## [NMatrix](https://github.com/sciruby/nmatrix) 0.0.4 (@mohawkjohn)
 * [NMatrix roadmap](https://github.com/SciRuby/nmatrix/wiki/Roadmap).
 * [NMatrix issue tracker](https://github.com/SciRuby/nmatrix/issues/).
@@ -20,11 +30,3 @@ Version 1.0.0 will be the first non-beta release, and version 0.1.0 will be the 
 
 ## [Statsample](http://github.com/sciruby/statsample) 0.0.4 (@clbustos)
 * Integration of statsample, integration, minimization, and distribution into sciruby.
-
-## First Beta Release Candidate (0.1.0rc1)
-* Clear integration of all subprojects
-* More here as we get our feet underneath us.
-
-## Requirements for First Production Release Candidate (1.0.0rc1)
-* Ability to work with or without GSL and [statistics2](https://github.com/abscondment/statistics2). Must fix rb-gsl incompatibility with NMatrix asap.
-* Compatibility with JRuby as its the most developed Ruby implementation after MRI (and it's multi-threaded).
