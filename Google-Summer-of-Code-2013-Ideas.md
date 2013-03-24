@@ -9,3 +9,74 @@
 * **Slicing support.** @flipback began implementing slicing support, but it is incomplete. Slicing needs to be integrated into a major portion of NMatrix methods.
 * **Basic matrix math functionality.** Specifically, exponentials and square roots, matrix decomposition/factorization, calculation of norms, tensor products, principal component analysis (PCA).
 * **Statistical functions for matrices and vectors.** Statsample needs to support NMatrix, accepting/returning matrices and vectors as well as single values.
+
+# Carlos' ideas
+
+These are copies of ideas I got after researching past GSoc organizations' project ideas and what we should focus on from now on.
+
+I'll merge them with the ones above.
+
+## Create a website for guides on how to use SciRuby and its subprojects, possibly with other Ruby packages.
+- Must be generated with a single rake command
+- Use RailsGuides as an inspiration https://github.com/rails/rails/tree/master/guides 
+- Must be "easy to navigate on"
+- Show my own "Create a NMatrix" as a starting point?
+- Web development, Ruby, Jekyll, Rake, user interface, user experience
+
+## Create a new RDoc template optimized for our purposes
+- Base it on the Rails one: http://api.rubyonrails.org/
+- https://github.com/tenderlove/horo 
+- https://github.com/rdoc/hanna-nouveau 
+- Technologies: Ruby, RDoc, parsing, how to package gems, documentation generators, user interface, user experience, webdesign
+- Integrate it into sciruby.com's workflow: Ruby, Rake, automation
+
+## Create a visualization package based on D3
+- What can we learn from BioRuby's project idea?
+- Make it so both us and BioRuby can use the result…
+- http://d3js.org/ 
+
+## JRuby
+- Verify the compatibility between JRuby and SciRuby's subprojects
+- It'd allow us to take advantage of JRuby's multithreaded environment!
+- Research if pure ruby libraries (D3, Rubyvis, minimization) can benefit from using Java "native" extensions and if the extra complexity pays off.
+
+## SciRuby::Dataset
+- It needs to be designed and created
+- Must use NMatrix internally for speed and to use its IO module
+- Based on Pandas: http://pandas.pydata.org/pandas-docs/dev/ 
+- Talk to BioRuby folks about what's necessary in this format.
+
+## NMatrix
+- Shitload of projects possible.
+
+## Statsample
+- Remove support for Ruby version < 1.9.3
+- Create more specs (with current version of RSpec)
+- Improve the documentation based on RDoc and the current style used in NMatrix
+
+## Minimization
+- Remove support for Ruby version < 1.9.3
+- Add more minimization methods to it
+- Create more specs (with current version of RSpec)
+- Maybe 'optimization', as it'd allow more general algorithms or something?
+- http://docs.scipy.org/doc/scipy/reference/optimize.html 
+- Improve the documentation based on RDoc and the current style used in NMatrix
+
+## Integration
+- Improve its API
+- Remove support for Ruby version < 1.9.3
+- Create more specs (with current version of RSpec)
+- Add more integration methods: be more explicit about each method's imprecisions
+- Add support for ODEs
+- http://docs.scipy.org/doc/scipy/reference/integrate.html 
+- Improve the documentation based on RDoc and the current style used in NMatrix
+
+## Distribution
+- Update it to current versions of JRuby and MRI.
+- Remove support for Ruby version < 1.9.3
+- Create more specs (with current version of RSpec)
+- Use a more modular approach to each distribution, i.e. Strategy pattern
+- Improve the documentation based on RDoc and the current style used in NMatrix
+
+## Ajaila
+-
