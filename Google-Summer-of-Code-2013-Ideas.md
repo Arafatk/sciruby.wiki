@@ -1,14 +1,14 @@
-## Visualization
-* **Ruby D3.** Rubyvis, our current visualization tool, is a Ruby port of [Protovis](http://vis.stanford.edu/protovis/). Protovis was recently supplanted by D3. We would like to produce a Ruby port of D3.
-* **Rubyvis/D3 JavaScript helpers for Rails.** Rubyvis is pure Ruby code, but Protovis and D3 are Javascript. It would be nice to be able to write Rubyvis code which can either render SVGs directly or produce Javascript code that can render SVGs in a web browser. The goal is to provide interactive scientific tools for Ruby on Rails.
+Hey! We're still submitting SciRuby as an organization to Google, but it's great that you're checking us out so early. If you're interested in contributing to SciRuby or any of its subprojects and/or want to know more about it, please contact us.
 
-## Numeric / NMatrix
-* **ATLAS Functionality.** NMatrix has many but not all ATLAS (cBLAS) and LAPACK functions exposed. We would like to see a consistent interface which makes sense in Ruby. We also want to be able to design and implement several `NMatrix` methods which depend upon ATLAS, cBLAS, and cLAPACK functions.
-* **Rational Functionality.** NMatrix includes some rational number capability, but support is lacking in areas where ATLAS functions are required, since ATLAS does not have a rational type. Rational-specific equivalents of ATLAS functions are needed. Along the way it may be possible to also implement some integer-specific ATLAS function equivalents.
-* **List matrix element-wise operations.** Element-wise operations work for Yale and dense matrices, but not yet for list matrices.
-* **Slicing support.** @flipback began implementing slicing support, but it is incomplete. Slicing needs to be integrated into a major portion of NMatrix methods.
-* **Basic matrix math functionality.** Specifically, exponentials and square roots, matrix decomposition/factorization, calculation of norms, tensor products, principal component analysis (PCA).
-* **Statistical functions for matrices and vectors.** Statsample needs to support NMatrix, accepting/returning matrices and vectors as well as single values.
+# Contact
+
+Feel free to reach us by joining `#sciruby` on chat.freenode.net or [via our mailing list](https://groups.google.com/forum/?fromgroups#!forum/sciruby-dev).
+
+# Instructions for students
+
+You don't need to know a lot about Ruby before proposing a project: depending on how much you already know, it'll be pretty easy to learn enough to be able to contribute. However, you'll need some familiarity with scientific computation. If you don't have any, take a look at ["Numerical Recipes in C"](http://www.amazon.com/Numerical-Recipes-Scientific-Computing-Edition/dp/0521431085/ref=sr_1_2?ie=UTF8&qid=1364107894&sr=8-2&keywords=numerical+recipes+in+C), which you'll probably find in your universities' library.
+
+In any case, if you feel your skills aren't enough for some project, please ask us on our IRC channel (see contact section above) and we can help you.
 
 # Carlos' ideas
 
@@ -80,3 +80,17 @@ I'll merge them with the ones above.
 
 ## Ajaila
 -
+
+# John's ideas
+
+## Visualization
+* **Ruby D3.** Rubyvis, our current visualization tool, is a Ruby port of [Protovis](http://vis.stanford.edu/protovis/). Protovis was recently supplanted by D3. We would like to produce a Ruby port of D3.
+* **Rubyvis/D3 JavaScript helpers for Rails.** Rubyvis is pure Ruby code, but Protovis and D3 are Javascript. It would be nice to be able to write Rubyvis code which can either render SVGs directly or produce Javascript code that can render SVGs in a web browser. The goal is to provide interactive scientific tools for Ruby on Rails.
+
+## Numeric / NMatrix
+* **ATLAS Functionality.** NMatrix has many but not all ATLAS (cBLAS) and LAPACK functions exposed. We would like to see a consistent interface which makes sense in Ruby. We also want to be able to design and implement several `NMatrix` methods which depend upon ATLAS, cBLAS, and cLAPACK functions.
+* **Rational Functionality.** NMatrix includes some rational number capability, but support is lacking in areas where ATLAS functions are required, since ATLAS does not have a rational type. Rational-specific equivalents of ATLAS functions are needed. Along the way it may be possible to also implement some integer-specific ATLAS function equivalents.
+* **List matrix element-wise operations.** Element-wise operations work for Yale and dense matrices, but not yet for list matrices.
+* **Slicing support.** @flipback began implementing slicing support, but it is incomplete. Slicing needs to be integrated into a major portion of NMatrix methods.
+* **Basic matrix math functionality.** Specifically, exponentials and square roots, matrix decomposition/factorization, calculation of norms, tensor products, principal component analysis (PCA).
+* **Statistical functions for matrices and vectors.** Statsample needs to support NMatrix, accepting/returning matrices and vectors as well as single values.
