@@ -78,6 +78,7 @@ I'll merge them with the ones above.
 - Create more specs (with current version of RSpec)
 - Use a more modular approach to each distribution, i.e. Strategy pattern
 - Improve the documentation based on RDoc and the current style used in NMatrix
+- Related: [issue #5](https://github.com/SciRuby/sciruby/issues/5).
 
 ## Ajaila
 -
