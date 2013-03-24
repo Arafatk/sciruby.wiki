@@ -12,7 +12,7 @@ In any case, if you feel your skills aren't enough for some project, please ask 
 
 # Carlos' ideas
 
-These are copies of ideas I got after researching past GSoc organizations' project ideas and what we should focus on from now on.
+These are copies of ideas I got after researching past GSoC organizations' project ideas and what we should focus on from now on.
 
 I'll merge them with the ones above.
 
