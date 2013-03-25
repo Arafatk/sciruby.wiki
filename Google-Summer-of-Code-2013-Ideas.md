@@ -1,4 +1,4 @@
-Hey! We're still in the process of submitting SciRuby as an organization to Google. It's great that you're checking us out so early. If you're interested in contributing to SciRuby or any of its subprojects and/or want to know more about it, please contact us.
+Hey! We're still submitting SciRuby as an organization to Google, but it's great that you're checking us out so early. If you're interested in contributing to SciRuby or any of its subprojects and/or want to know more about it, please contact us.
 
 # Contact
 
@@ -16,7 +16,7 @@ In any case, if you feel your skills aren't enough for some project, please ask 
 - Must be generated with a single rake command
 - Use RailsGuides as an inspiration https://github.com/rails/rails/tree/master/guides 
 - Must be "easy to navigate on"
-- Show my own "Create an NMatrix" as a starting point?
+- Show my own "Create a NMatrix" as a starting point?
 - Web development, Ruby, Jekyll, Rake, user interface, user experience
 - Related: [issue #24](https://github.com/SciRuby/sciruby/issues/24).
 
@@ -66,7 +66,7 @@ In any case, if you feel your skills aren't enough for some project, please ask 
 
 ## Minimization
 - Remove support for Ruby version < 1.9.3
-- Add more minimization methods
+- Add more minimization methods to it
 - Create more specs (with current version of RSpec)
 - Maybe 'optimization', as it'd allow more general algorithms or something?
 - http://docs.scipy.org/doc/scipy/reference/optimize.html 
@@ -82,7 +82,7 @@ In any case, if you feel your skills aren't enough for some project, please ask 
 - Improve the documentation based on RDoc and the current style used in NMatrix
 
 ## Distribution
-- Update to current versions of JRuby and MRI.
+- Update it to current versions of JRuby and MRI.
 - Remove support for Ruby version < 1.9.3
 - Create more specs (with current version of RSpec)
 - Use a more modular approach to each distribution, i.e. Strategy pattern
