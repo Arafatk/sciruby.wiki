@@ -27,15 +27,13 @@ In any case, if you feel your skills aren't enough for some project, please ask 
 - Technologies: Ruby, RDoc, parsing, how to package gems, documentation generators, user interface, user experience, webdesign
 - Integrate it into sciruby.com's workflow: Ruby, Rake, automation
 
-## Create a visualization package based on D3
-- What can we learn from BioRuby's project idea?
-- Make it so both us and BioRuby can use the result…
-- http://d3js.org/ 
-
-## JRuby
-- Verify the compatibility between JRuby and SciRuby's subprojects
-- It'd allow us to take advantage of JRuby's multithreaded environment!
-- Research if pure ruby libraries (D3, Rubyvis, minimization) can benefit from using Java "native" extensions and if the extra complexity pays off.
+## NMatrix
+- **ATLAS Functionality.** NMatrix has many but not all ATLAS (cBLAS) and LAPACK functions exposed. We would like to see a consistent interface which makes sense in Ruby. We also want to be able to design and implement several `NMatrix` methods which depend upon ATLAS, cBLAS, and cLAPACK functions.
+- **Rational Functionality.** NMatrix includes some rational number capability, but support is lacking in areas where ATLAS functions are required, since ATLAS does not have a rational type. Rational-specific equivalents of ATLAS functions are needed. Along the way it may be possible to also implement some integer-specific ATLAS function equivalents.
+- **List matrix element-wise operations.** Element-wise operations work for Yale and dense matrices, but not yet for list matrices.
+- **Slicing support.** @flipback began implementing slicing support, but it is incomplete. Slicing needs to be integrated into a major portion of NMatrix methods.
+- **Basic matrix math functionality.** Specifically, exponentials and square roots, matrix decomposition/factorization, calculation of norms, tensor products, principal component analysis (PCA).
+- **Statistical functions for matrices and vectors.** Statsample needs to support NMatrix, accepting/returning matrices and vectors as well as single values.
 
 ## SciRuby::Dataset
 - It needs to be designed and created
@@ -43,15 +41,10 @@ In any case, if you feel your skills aren't enough for some project, please ask 
 - Based on Pandas: http://pandas.pydata.org/pandas-docs/dev/ 
 - Talk to BioRuby folks about what's necessary in this format.
 
-## NMatrix
-- Shitload of projects possible.
-
-## Create a Ruby wrapper for LEMON
-- From their site: "LEMON stands for Library for Efficient Modeling and Optimization in Networks. It is a C++ template library providing efficient implementations of common data structures and algorithms with focus on combinatorial optimization tasks connected mainly with graphs and networks."
-- http://lemon.cs.elte.hu/pub/doc/1.2.3/annotated.html
-- This would be a great chance to learn more about Ruby's C API.
-- This library would allow us to create probabilistic graphical models with SciRuby (using statsample and distribution).
-- Ruby, C API, wrapping external libraries, C/C++, graph theory
+## Create a visualization package based on D3
+- http://d3js.org/ 
+- **Ruby D3.** Rubyvis, our current visualization tool, is a Ruby port of [Protovis](http://vis.stanford.edu/protovis/). Protovis was recently supplanted by D3. We would like to produce a Ruby port of D3.
+- **Rubyvis/D3 JavaScript helpers for Rails.** Rubyvis is pure Ruby code, but Protovis and D3 are Javascript. It would be nice to be able to write Rubyvis code which can either render SVGs directly or produce Javascript code that can render SVGs in a web browser. The goal is to provide interactive scientific tools for Ruby on Rails.
 
 ## Ajaila
 - It's a modular DSL (Domain Specific Language) for predictive analysis, i.e. you can use it to build diverse kinds of classifiers and systems based on machine learning. If you want to learn about *Data Science*, this is a very good project to work on.
@@ -89,16 +82,14 @@ In any case, if you feel your skills aren't enough for some project, please ask 
 - Improve the documentation based on RDoc and the current style used in NMatrix
 - Related: [issue #5](https://github.com/SciRuby/sciruby/issues/5).
 
-# John's ideas
+## Create a Ruby wrapper for LEMON
+- From their site: "LEMON stands for Library for Efficient Modeling and Optimization in Networks. It is a C++ template library providing efficient implementations of common data structures and algorithms with focus on combinatorial optimization tasks connected mainly with graphs and networks."
+- http://lemon.cs.elte.hu/pub/doc/1.2.3/annotated.html
+- This would be a great chance to learn more about Ruby's C API.
+- This library would allow us to create probabilistic graphical models with SciRuby (using statsample and distribution).
+- Ruby, C API, wrapping external libraries, C/C++, graph theory
 
-## Visualization
-* **Ruby D3.** Rubyvis, our current visualization tool, is a Ruby port of [Protovis](http://vis.stanford.edu/protovis/). Protovis was recently supplanted by D3. We would like to produce a Ruby port of D3.
-* **Rubyvis/D3 JavaScript helpers for Rails.** Rubyvis is pure Ruby code, but Protovis and D3 are Javascript. It would be nice to be able to write Rubyvis code which can either render SVGs directly or produce Javascript code that can render SVGs in a web browser. The goal is to provide interactive scientific tools for Ruby on Rails.
-
-## Numeric / NMatrix
-* **ATLAS Functionality.** NMatrix has many but not all ATLAS (cBLAS) and LAPACK functions exposed. We would like to see a consistent interface which makes sense in Ruby. We also want to be able to design and implement several `NMatrix` methods which depend upon ATLAS, cBLAS, and cLAPACK functions.
-* **Rational Functionality.** NMatrix includes some rational number capability, but support is lacking in areas where ATLAS functions are required, since ATLAS does not have a rational type. Rational-specific equivalents of ATLAS functions are needed. Along the way it may be possible to also implement some integer-specific ATLAS function equivalents.
-* **List matrix element-wise operations.** Element-wise operations work for Yale and dense matrices, but not yet for list matrices.
-* **Slicing support.** @flipback began implementing slicing support, but it is incomplete. Slicing needs to be integrated into a major portion of NMatrix methods.
-* **Basic matrix math functionality.** Specifically, exponentials and square roots, matrix decomposition/factorization, calculation of norms, tensor products, principal component analysis (PCA).
-* **Statistical functions for matrices and vectors.** Statsample needs to support NMatrix, accepting/returning matrices and vectors as well as single values.
+## JRuby
+- Verify the compatibility between JRuby and SciRuby's subprojects
+- It'd allow us to take advantage of JRuby's multithreaded environment!
+- Research if pure ruby libraries (D3, Rubyvis, minimization) can benefit from using Java "native" extensions and if the extra complexity pays off.
