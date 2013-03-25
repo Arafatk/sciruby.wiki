@@ -89,6 +89,15 @@ In any case, if you feel your skills aren't enough for some project, please ask 
 - This library would allow us to create probabilistic graphical models with SciRuby (using statsample and distribution).
 - Ruby, C API, wrapping external libraries, C/C++, graph theory
 
+## Create a Ruby wrapper for Waffles
+- From their site: "Waffles seeks to be the world's most comprehensive collection of command-line tools for machine learning and data mining. Our native tools have minimal dependencies (no interpreter, VM, or runtime environment is necessary), and build cross-platform. If you have a useful data mining tool that meets these criteria, we want it in Waffles."
+- There are various projects that can be created out of this:
+-- Wrap the command line interface (much like mini_magick does for imagemagick).
+-- Create native bindings that link in with NMatrix or Sciruby::Dataset.
+-- Create an FFI interface.
+- **Technologies/skills**: Ruby, C/C++, wrapping external libraries, machine learning, statistics, command-line tools
+
+
 ## JRuby
 - Verify the compatibility between JRuby and SciRuby's subprojects
 - It'd allow us to take advantage of JRuby's multithreaded environment!
