@@ -39,9 +39,9 @@ In any case, if you feel your skills aren't enough for some project, please ask 
 - **Statistical functions for matrices and vectors.** Statsample needs to support NMatrix, accepting/returning matrices and vectors as well as single values.
 
 ## SciRuby::Dataset
-- Mentors: Carlos Agarie (@agarie), ...
-- It needs to be designed and created
-- Must use NMatrix internally for speed and to use its IO module
+- Mentors: Carlos Agarie (@agarie), Claudio Bustos(@clbustos)
+- It needs to be re-designed
+- Must use NMatrix internally for speed and to use its IO module for numeric and integer data.
 - Based on Pandas: http://pandas.pydata.org/pandas-docs/dev/ 
 - Talk to BioRuby folks about what's necessary in this format.
 
@@ -59,13 +59,14 @@ In any case, if you feel your skills aren't enough for some project, please ask 
 - Ruby, data analysis, data science.
 
 ## Statsample
-- Mentors: ...
+- Mentors: Claudio Bustos(@clbustos)
 - Remove support for Ruby version < 1.9.3
 - Create more specs (with current version of RSpec)
 - Improve the documentation based on RDoc and the current style used in NMatrix
+- Create modules for Generalized Lineal Models (GLM) and Time Series Analysis
 
 ## Minimization
-- Mentors: ...
+- Mentors: Claudio Bustos(@clbustos)
 - Remove support for Ruby version < 1.9.3
 - Add more minimization methods
 - Create more specs (with current version of RSpec)
@@ -74,7 +75,7 @@ In any case, if you feel your skills aren't enough for some project, please ask 
 - Improve the documentation based on RDoc and the current style used in NMatrix
 
 ## Integration
-- Mentors: ...
+- Mentors: Claudio Bustos(@clbustos)
 - Improve its API
 - Remove support for Ruby version < 1.9.3
 - Create more specs (with current version of RSpec)
@@ -84,7 +85,7 @@ In any case, if you feel your skills aren't enough for some project, please ask 
 - Improve the documentation based on RDoc and the current style used in NMatrix
 
 ## Distribution
-- Mentors: ...
+- Mentors: Claudio Bustos(@clbustos)
 - Update to current versions of JRuby and MRI.
 - Remove support for Ruby version < 1.9.3
 - Create more specs (with current version of RSpec)
