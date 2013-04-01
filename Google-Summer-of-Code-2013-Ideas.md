@@ -30,7 +30,7 @@ In any case, if you feel your skills aren't enough for some project, please ask 
 - Integrate it into sciruby.com's workflow: Ruby, Rake, automation
 
 ## NMatrix
-- Mentors: John Woods (@mohawkjohn), ...
+- Mentors: John Woods (@mohawkjohn)
 - **ATLAS Functionality.** NMatrix has many but not all ATLAS (cBLAS) and LAPACK functions exposed. We would like to see a consistent interface which makes sense in Ruby. We also want to be able to design and implement several `NMatrix` methods which depend upon ATLAS, cBLAS, and cLAPACK functions.
 - **Rational Functionality.** NMatrix includes some rational number capability, but support is lacking in areas where ATLAS functions are required, since ATLAS does not have a rational type. Rational-specific equivalents of ATLAS functions are needed. Along the way it may be possible to also implement some integer-specific ATLAS function equivalents.
 - **List matrix element-wise operations.** Element-wise operations work for Yale and dense matrices, but not yet for list matrices.
@@ -46,7 +46,7 @@ In any case, if you feel your skills aren't enough for some project, please ask 
 - Talk to BioRuby folks about what's necessary in this format.
 
 ## Create a visualization package based on D3
-- Mentors: ...
+- Mentors: Carlos Agarie (@agarie)
 - http://d3js.org/ 
 - **Ruby D3.** Rubyvis, our current visualization tool, is a Ruby port of [Protovis](http://vis.stanford.edu/protovis/). Protovis was recently supplanted by D3. We would like to produce a Ruby port of D3.
 - **Rubyvis/D3 JavaScript helpers for Rails.** Rubyvis is pure Ruby code, but Protovis and D3 are Javascript. It would be nice to be able to write Rubyvis code which can either render SVGs directly or produce Javascript code that can render SVGs in a web browser. The goal is to provide interactive scientific tools for Ruby on Rails.
@@ -94,7 +94,7 @@ In any case, if you feel your skills aren't enough for some project, please ask 
 - Related: [issue #5](https://github.com/SciRuby/sciruby/issues/5).
 
 ## Create a Ruby wrapper for LEMON
-- Mentors: ...
+- Mentors:
 - From their site: "LEMON stands for Library for Efficient Modeling and Optimization in Networks. It is a C++ template library providing efficient implementations of common data structures and algorithms with focus on combinatorial optimization tasks connected mainly with graphs and networks."
 - http://lemon.cs.elte.hu/pub/doc/1.2.3/annotated.html
 - This would be a great chance to learn more about Ruby's C API.
@@ -102,7 +102,7 @@ In any case, if you feel your skills aren't enough for some project, please ask 
 - Ruby, C API, wrapping external libraries, C/C++, graph theory
 
 ## Create a Ruby wrapper for Waffles
-- Mentors: ...
+- Mentors:
 - From their site: "Waffles seeks to be the world's most comprehensive collection of command-line tools for machine learning and data mining. Our native tools have minimal dependencies (no interpreter, VM, or runtime environment is necessary), and build cross-platform. If you have a useful data mining tool that meets these criteria, we want it in Waffles."
 - There are various projects that can be created out of this:
 -- Wrap the command line interface (much like mini_magick does for imagemagick).
@@ -111,7 +111,7 @@ In any case, if you feel your skills aren't enough for some project, please ask 
 - **Technologies/skills**: Ruby, C/C++, wrapping external libraries, machine learning, statistics, command-line tools
 
 ## JRuby
-- Mentors: ...
+- Mentors:
 - Verify the compatibility between JRuby and SciRuby's subprojects
 - It'd allow us to take advantage of JRuby's multithreaded environment!
 - Research if pure ruby libraries (D3, Rubyvis, minimization) can benefit from using Java "native" extensions and if the extra complexity pays off.
