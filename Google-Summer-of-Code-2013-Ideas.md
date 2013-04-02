@@ -12,24 +12,8 @@ In any case, if you feel your skills aren't enough for some project, please ask 
 
 # Projects ideas
 
-## Create a website for guides on how to use SciRuby and its subprojects, possibly with other Ruby packages.
-- Mentors: Carlos Agarie (@agarie)
-- Must be generated with a single rake command
-- Use RailsGuides as an inspiration https://github.com/rails/rails/tree/master/guides 
-- Must be "easy to navigate on"
-- Show my own "Create an NMatrix" as a starting point?
-- Web development, Ruby, Jekyll, Rake, user interface, user experience
-- Related: [issue #24](https://github.com/SciRuby/sciruby/issues/24).
-
-## Create a new RDoc template optimized for our purposes
-- Mentors: Carlos Agarie (@agarie)
-- Base it on the Rails one: http://api.rubyonrails.org/
-- https://github.com/tenderlove/horo 
-- https://github.com/rdoc/hanna-nouveau 
-- Technologies: Ruby, RDoc, parsing, how to package gems, documentation generators, user interface, user experience, webdesign
-- Integrate it into sciruby.com's workflow: Ruby, Rake, automation
-
-## NMatrix
+## NMatrix projects
+NMatrix is SciRuby's numerical matrix core, implementing dense matrices as well as two types of sparse (linked-list-based and Yale/CSR). NMatrix is a fairly new but well-established project which has received Summer-of-Code-like grants from both Brighter Planet and the Ruby Association (in other words, from Matz, who created Ruby). Those who contribute to NMatrix will likely eventually become authors of a jointly-published peer-reviewed science article on the library. Additionally, NMatrix is a good place to gain practical C and C++ experience, while also working to improve Ruby.
 - Mentors: John Woods (@mohawkjohn)
 - **ATLAS Functionality.** NMatrix has many but not all ATLAS (cBLAS) and LAPACK functions exposed. We would like to see a consistent interface which makes sense in Ruby. We also want to be able to design and implement several `NMatrix` methods which depend upon ATLAS, cBLAS, and cLAPACK functions.
 - **Rational Functionality.** NMatrix includes some rational number capability, but support is lacking in areas where ATLAS functions are required, since ATLAS does not have a rational type. Rational-specific equivalents of ATLAS functions are needed. Along the way it may be possible to also implement some integer-specific ATLAS function equivalents.
@@ -37,6 +21,16 @@ In any case, if you feel your skills aren't enough for some project, please ask 
 - **Slicing support.** @flipback began implementing slicing support, but it is incomplete. Slicing needs to be integrated into a major portion of NMatrix methods.
 - **Basic matrix math functionality.** Specifically, exponentials and square roots, matrix decomposition/factorization, calculation of norms, tensor products, principal component analysis (PCA).
 - **Statistical functions for matrices and vectors.** Statsample needs to support NMatrix, accepting/returning matrices and vectors as well as single values.
+- **Sparse improvements.** The "new" Yale matrices used by NMatrix, which store diagonals (zero and non-zero) separately from non-diagonal non-zeros, are inefficient for matrices that are taller than they are wide. One way to address the problem would be to introduce an alternate "old" Yale storage. Another would be to allow matrices to be stored and operated on transposed. The goal, overall, is to be able to produce efficient Yale/sparse vectors regardless of the vectors' orientation.
+- **extconf improvements.** See Ruby-core improvements below. NMatrix uses `mkmf` for compilation of its C and C++ code, as well as linking ATLAS, LAPACK, and BLAS. But `mkmf` is difficult to use, and leads to compilation and linking problems -- not just in NMatrix but elsewhere as well, and particularly when working on multiple platforms (Linux, Mac, Windows, etc.). It'd be better to have a custom `extconf.rb`-related library for NMatrix to use for linking highly-specialize C libraries like ATLAS. A successful implementation of this project would significantly reduce barriers for NMatrix adoption (e.g., by eliminating compiling and linking difficulties).
+
+## Ruby-core improvements: `mkmf`
+- Mentors: John Woods (@mohawkjohn)
+- Ruby-core projects, particularly `mkmf` require a good understanding of C as well as Ruby. C++ experience would also be beneficial, but is not mandatory.
+- `mkmf` is the library Ruby uses, typically in `extconf.rb` in gems or other libraries (including NMatrix), for linking C and C++ extensions. [It lacks documentation.](http://stackoverflow.com/questions/15726199/what-is-the-correct-usage-of-have-func-when-the-test-function-needs-arguments) Most people currently figure it out by trial-and-error.
+A successful `mkmf`-related project would accomplish one or both of the following goals:
+  1. Provide complete documentation and examples for `mkmf`, drawing from current Ruby extensions as well as supposing hypothetical extensions.
+  2. Propose and implement an update to `mkmf`, which improves Ruby extension compilation and linking. Such a project would be extremely popular in the broader Ruby community.
 
 ## SciRuby::Dataset
 - Mentors: Carlos Agarie (@agarie), Claudio Bustos(@clbustos)
@@ -46,7 +40,7 @@ In any case, if you feel your skills aren't enough for some project, please ask 
 - Talk to BioRuby folks about what's necessary in this format.
 
 ## Create a visualization package based on D3
-- Mentors: Carlos Agarie (@agarie)
+- Mentors: Carlos Agarie (@agarie), John Woods (@mohawkjohn)
 - http://d3js.org/ 
 - **Ruby D3.** Rubyvis, our current visualization tool, is a Ruby port of [Protovis](http://vis.stanford.edu/protovis/). Protovis was recently supplanted by D3. We would like to produce a Ruby port of D3.
 - **Rubyvis/D3 JavaScript helpers for Rails.** Rubyvis is pure Ruby code, but Protovis and D3 are Javascript. It would be nice to be able to write Rubyvis code which can either render SVGs directly or produce Javascript code that can render SVGs in a web browser. The goal is to provide interactive scientific tools for Ruby on Rails.
@@ -92,6 +86,23 @@ In any case, if you feel your skills aren't enough for some project, please ask 
 - Use a more modular approach to each distribution, i.e. Strategy pattern
 - Improve the documentation based on RDoc and the current style used in NMatrix
 - Related: [issue #5](https://github.com/SciRuby/sciruby/issues/5).
+
+## Create a website for guides on how to use SciRuby and its subprojects, possibly with other Ruby packages.
+- Mentors: Carlos Agarie (@agarie)
+- Must be generated with a single rake command
+- Use RailsGuides as an inspiration https://github.com/rails/rails/tree/master/guides 
+- Must be "easy to navigate on"
+- Show my own "Create an NMatrix" as a starting point?
+- Web development, Ruby, Jekyll, Rake, user interface, user experience
+- Related: [issue #24](https://github.com/SciRuby/sciruby/issues/24).
+
+## Create a new RDoc template optimized for our purposes
+- Mentors: Carlos Agarie (@agarie)
+- Base it on the Rails one: http://api.rubyonrails.org/
+- https://github.com/tenderlove/horo 
+- https://github.com/rdoc/hanna-nouveau 
+- Technologies: Ruby, RDoc, parsing, how to package gems, documentation generators, user interface, user experience, webdesign
+- Integrate it into sciruby.com's workflow: Ruby, Rake, automation
 
 ## Create a Ruby wrapper for LEMON
 - Mentors:
