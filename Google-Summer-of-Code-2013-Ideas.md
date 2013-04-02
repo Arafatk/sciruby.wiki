@@ -26,7 +26,7 @@ NMatrix is SciRuby's numerical matrix core, implementing dense matrices as well 
 
 ## Ruby-core improvements: `mkmf`
 - Mentors: John Woods (@mohawkjohn)
-- Ruby-core projects, particularly `mkmf` require a good understanding of C as well as Ruby. C++ experience would also be beneficial, but is not mandatory.
+- Ruby-core projects, particularly `mkmf` require that the student develop a good understanding of C as well as Ruby. Some prior familiarity with C and C++ would be beneficial.
 - `mkmf` is the library Ruby uses, typically in `extconf.rb` in gems or other libraries (including NMatrix), for linking C and C++ extensions. [It lacks documentation.](http://stackoverflow.com/questions/15726199/what-is-the-correct-usage-of-have-func-when-the-test-function-needs-arguments) Most people currently figure it out by trial-and-error.
 A successful `mkmf`-related project would accomplish one or both of the following goals:
   1. Provide complete documentation and examples for `mkmf`, drawing from current Ruby extensions as well as supposing hypothetical extensions.
