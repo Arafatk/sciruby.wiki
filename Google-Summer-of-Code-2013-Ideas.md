@@ -1,4 +1,4 @@
-Hey! We're still in the process of submitting SciRuby as an organization to Google. It's great that you're checking us out so early. If you're interested in contributing to SciRuby or any of its subprojects and/or want to know more about it, please contact us.
+Hey! We're pleased to announce that the [Ruby Science Foundation has been accepted as a mentoring organization for Google Summer of Code 2013](http://www.google-melange.com/gsoc/org/google/gsoc2013/sciruby).
 
 # Contact
 
