@@ -32,11 +32,11 @@ A successful `mkmf`-related project would accomplish one or both of the followin
   1. Provide complete documentation and examples for `mkmf`, drawing from current Ruby extensions as well as supposing hypothetical extensions.
   2. Propose and implement an update to `mkmf`, which improves Ruby extension compilation and linking. Such a project would be extremely popular in the broader Ruby community.
 
-## SciRuby::Dataset
+## SciRuby::Dataset or SciRuby::Dataframe
 - Mentors: Carlos Agarie (@agarie), Claudio Bustos(@clbustos)
 - It needs to be re-designed
 - Must use NMatrix internally for speed and to use its IO module for numeric and integer data.
-- Based on Pandas: http://pandas.pydata.org/pandas-docs/dev/ 
+- Based on Pandas: http://pandas.pydata.org/pandas-docs/dev/
 - Talk to BioRuby folks about what's necessary in this format.
 
 ## Create a visualization package based on D3
@@ -87,13 +87,12 @@ A successful `mkmf`-related project would accomplish one or both of the followin
 - Improve the documentation based on RDoc and the current style used in NMatrix
 - Related: [issue #5](https://github.com/SciRuby/sciruby/issues/5).
 
-## Create a website for guides on how to use SciRuby and its subprojects, possibly with other Ruby packages.
+## Integrate documentation on how to use SciRuby and its subprojects to our current website
 - Mentors: Carlos Agarie (@agarie)
-- Must be generated with a single rake command
-- Use RailsGuides as an inspiration https://github.com/rails/rails/tree/master/guides 
-- Must be "easy to navigate on"
-- Show my own "Create an NMatrix" as a starting point?
-- Web development, Ruby, Jekyll, Rake, user interface, user experience
+- Design and build a static website (that'll be located under guides.sciruby.com or sciruby.com/guides) for documentation on how to use SciRuby, NMatrix, Statsample and other projects. You'll need to choose good problems and solve them using SciRuby and its libraries. This isn't a pure documentation project, as you'll be asked to suggest improvements to each library's API as you go along, updating the guides on the way.
+- Must be generated with a single rake command (e.g. `rake generate:guides`)
+- Use RailsGuides as an inspiration https://github.com/rails/rails/tree/master/guides
+- Related technologies: Web development, Jekyll, API improvement
 - Related: [issue #24](https://github.com/SciRuby/sciruby/issues/24).
 
 ## Create a new RDoc template optimized for our purposes
