@@ -1,6 +1,6 @@
 # Google Summer of Code 2013
 
-This is our mentorship applicationfor [Google Summer of Code 2013](http://www.google-melange.com/gsoc/program/home/google/gsoc2013).
+This is our mentorship application for [Google Summer of Code 2013](http://www.google-melange.com/gsoc/program/home/google/gsoc2013).
 
 ## Mentorship Application
 * **Organization Name**: SciRuby
