@@ -40,7 +40,7 @@ A successful `mkmf`-related project would accomplish one or both of the followin
 - Talk to BioRuby folks about what's necessary in this format.
 
 ## Create a visualization package based on D3
-- Mentors: Carlos Agarie (@agarie), John Woods (@mohawkjohn)
+- Mentors: John Woods (@mohawkjohn)
 - http://d3js.org/ 
 - **Ruby D3.** Rubyvis, our current visualization tool, is a Ruby port of [Protovis](http://vis.stanford.edu/protovis/). Protovis was recently supplanted by D3. We would like to produce a Ruby port of D3.
 - **Rubyvis/D3 JavaScript helpers for Rails.** Rubyvis is pure Ruby code, but Protovis and D3 are Javascript. It would be nice to be able to write Rubyvis code which can either render SVGs directly or produce Javascript code that can render SVGs in a web browser. The goal is to provide interactive scientific tools for Ruby on Rails.
