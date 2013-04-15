@@ -124,9 +124,3 @@ A successful `mkmf`-related project would accomplish one or both of the followin
 - This would be a great chance to learn more about Ruby's C API.
 - This library would allow us to create probabilistic graphical models with SciRuby (using statsample and distribution).
 - Ruby, C API, wrapping external libraries, C/C++, graph theory
-
-## JRuby
-- Mentors:
-- Verify the compatibility between JRuby and SciRuby's subprojects
-- It'd allow us to take advantage of JRuby's multithreaded environment!
-- Research if pure ruby libraries (D3, Rubyvis, minimization) can benefit from using Java "native" extensions and if the extra complexity pays off.
