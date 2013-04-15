@@ -87,6 +87,13 @@ A successful `mkmf`-related project would accomplish one or both of the followin
 - Improve the documentation based on RDoc and the current style used in NMatrix
 - Related: [issue #5](https://github.com/SciRuby/sciruby/issues/5).
 
+## Machine Learning & Data Mining Algorithms for Ruby 
+- Mentors: Raoul J.P. Bonnal, Francesco Strozzi
+- Machine learning and data mining algorithms are widely employed for analyses of complex datasets, especially in bioinformatics. Many Java libraries currently exist that implement the most commonly used algorithms in bioinformatics (such as clustering methods and simple classifiers), but the usability of these tools is restricted by the limited supply of APIs and user-friendly implementations for languages other than Java.
+- Approach: The goal of this project would be to implement a system to easily access these set of tools using Jruby and to develop a basic framework that integrates the different sources. The Java libraries that could be primarily used would be taken from Weka (http://www.cs.waikato.ac.nz/ml/weka/) and RapidMiner (http://rapid-i.com/content/view/181/190/). This approach could be subsequently extended to develop a visualization scheme based on D3. 
+- Difficulty and needed skills: Medium/Hard depending on the topic selected and the scope of the project. Basic statistical knowledge is required as well as programming in Ruby, JRuby and Java.
+- The project requires basic statistical knowledge,Ruby,JRuby,Java 
+
 ## Integrate documentation on how to use SciRuby and its subprojects to our current website
 - Mentors: Carlos Agarie (@agarie)
 - Design and build a static website (that'll be located under guides.sciruby.com or sciruby.com/guides) for documentation on how to use SciRuby, NMatrix, Statsample and other projects. You'll need to choose good problems and solve them using SciRuby and its libraries. This isn't a pure documentation project, as you'll be asked to suggest improvements to each library's API as you go along, updating the guides on the way.
