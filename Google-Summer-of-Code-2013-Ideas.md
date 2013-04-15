@@ -10,6 +10,8 @@ You don't need to know a lot about Ruby before proposing a project: depending on
 
 In any case, if you feel your skills aren't enough for some project, please ask us on our IRC channel (see contact section above) and we can help you.
 
+Our number-one priority right now as an organization is **NMatrix**. Other priorities come close, but so far we haven't seen a lot of students expressing interest in NMatrix. In contrast, tons of folks have talked about how to accomplish the Ruby D3 idea, so there will be a lot of competition for that spot. Take this as a hint.
+
 # Projects ideas
 
 ## NMatrix projects
