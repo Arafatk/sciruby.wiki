@@ -47,13 +47,6 @@ A successful `mkmf`-related project would accomplish one or both of the followin
 - **Ruby D3.** Rubyvis, our current visualization tool, is a Ruby port of [Protovis](http://vis.stanford.edu/protovis/). Protovis was recently supplanted by D3. We would like to produce a Ruby port of D3. Next to general plots for statistics and scientific analysis we have ideas for special visualisations for Bioinformatics related to genome displays, phylogeny, QTL mapping, etc. as well. Based on existing work in the Ruby bio-graphics and RubyD3 gems, R/qtl, and work done for genometools and the JBrowser, we would like to create a graphics generator that allows for embedding interactive Javascript hooks. The immediate task is to create zoomable interactive figures for a genetic map, pairwise recombination fractions, image of genotype data, LOD curves, 2d scans and QTL effects. 
 - **Rubyvis/D3 JavaScript helpers for Rails.** Rubyvis is pure Ruby code, but Protovis and D3 are Javascript. It would be nice to be able to write Rubyvis code which can either render SVGs directly or produce Javascript code that can render SVGs in a web browser. The goal is to provide interactive scientific tools for Ruby on Rails. This project is too large for one GSoC student, but we would like someone to lay the foundations for a good interactive library that can be used from SciRuby.
 
-## Ajaila
-- Mentors: Max Makarochkin (@mac-r), Carlos Agarie (@agarie)
-- It's a modular DSL (Domain Specific Language) for predictive analysis, i.e. you can use it to build diverse kinds of classifiers and systems based on machine learning. If you want to learn about *Data Science*, this is a very good project to work on.
-- https://github.com/ajaila/ajaila/
-- We must describe what tasks someone could undertake by choosing Ajaila as his/her project.
-- Ruby, data analysis, data science.
-
 ## Statsample
 - Mentors: Claudio Bustos(@clbustos)
 - Remove support for Ruby version < 1.9.3
