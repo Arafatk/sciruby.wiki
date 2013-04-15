@@ -90,9 +90,9 @@ A successful `mkmf`-related project would accomplish one or both of the followin
 ## Machine Learning & Data Mining Algorithms for Ruby 
 - Mentors: Raoul J.P. Bonnal, Francesco Strozzi
 - Machine learning and data mining algorithms are widely employed for analyses of complex datasets, especially in bioinformatics. Many Java libraries currently exist that implement the most commonly used algorithms in bioinformatics (such as clustering methods and simple classifiers), but the usability of these tools is restricted by the limited supply of APIs and user-friendly implementations for languages other than Java.
-- Approach: The goal of this project would be to implement a system to easily access these set of tools using Jruby and to develop a basic framework that integrates the different sources. The Java libraries that could be primarily used would be taken from Weka (http://www.cs.waikato.ac.nz/ml/weka/) and RapidMiner (http://rapid-i.com/content/view/181/190/). This approach could be subsequently extended to develop a visualization scheme based on D3. 
+- Approach: The goal of this project would be to implement a system to easily access these set of tools using Jruby and to develop a basic framework that integrates the different sources. The Java libraries that could be primarily used would be taken from Weka (http://www.cs.waikato.ac.nz/ml/weka/) and RapidMiner (http://rapid-i.com/content/view/181/190/). This approach could be subsequently extended to develop a visualization scheme based on D3. Another idea is to integrate Waffles: "Waffles seeks to be the world's most comprehensive collection of command-line tools for machine learning and data mining. Our native tools have minimal dependencies (no interpreter, VM, or runtime environment is necessary), and build cross-platform. If you have a useful data mining tool that meets these criteria, we want it in Waffles.". We would want to wrap the command line interface (much like mini_magick does for imagemagick) and/or create native bindings that link in with NMatrix or Sciruby::Dataset.
 - Difficulty and needed skills: Medium/Hard depending on the topic selected and the scope of the project. Basic statistical knowledge is required as well as programming in Ruby, JRuby and Java.
-- The project requires basic statistical knowledge,Ruby,JRuby,Java
+- The project requires basic statistical knowledge,Ruby,JRuby,Java and possibly  C/C++, wrapping external libraries, machine learning
 
 ## Semantic web/RDF support for SciRuby
 - Mentors: Pjotr Prins, Toshiaki Katayama, Mark Wilkinson, Jerven Bolleman 
@@ -124,15 +124,6 @@ A successful `mkmf`-related project would accomplish one or both of the followin
 - This would be a great chance to learn more about Ruby's C API.
 - This library would allow us to create probabilistic graphical models with SciRuby (using statsample and distribution).
 - Ruby, C API, wrapping external libraries, C/C++, graph theory
-
-## Create a Ruby wrapper for Waffles
-- Mentors:
-- From their site: "Waffles seeks to be the world's most comprehensive collection of command-line tools for machine learning and data mining. Our native tools have minimal dependencies (no interpreter, VM, or runtime environment is necessary), and build cross-platform. If you have a useful data mining tool that meets these criteria, we want it in Waffles."
-- There are various projects that can be created out of this:
--- Wrap the command line interface (much like mini_magick does for imagemagick).
--- Create native bindings that link in with NMatrix or Sciruby::Dataset.
--- Create an FFI interface.
-- **Technologies/skills**: Ruby, C/C++, wrapping external libraries, machine learning, statistics, command-line tools
 
 ## JRuby
 - Mentors:
