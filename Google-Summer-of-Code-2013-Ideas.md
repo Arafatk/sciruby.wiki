@@ -101,22 +101,6 @@ A successful `mkmf`-related project would accomplish one or both of the followin
 - Difficulty and needed skills: Average difficulty 
 - The student will need to have affinity with the semantic web and get to a decent level op Ruby programming. Probably includes meta-programming. 
 
-## Integrate documentation on how to use SciRuby and its subprojects to our current website
-- Mentors: Carlos Agarie (@agarie)
-- Design and build a static website (that'll be located under guides.sciruby.com or sciruby.com/guides) for documentation on how to use SciRuby, NMatrix, Statsample and other projects. You'll need to choose good problems and solve them using SciRuby and its libraries. This isn't a pure documentation project, as you'll be asked to suggest improvements to each library's API as you go along, updating the guides on the way.
-- Must be generated with a single rake command (e.g. `rake generate:guides`)
-- Use RailsGuides as an inspiration https://github.com/rails/rails/tree/master/guides
-- Related technologies: Web development, Jekyll, API improvement
-- Related: [issue #24](https://github.com/SciRuby/sciruby/issues/24).
-
-## Create a new RDoc template optimized for our purposes
-- Mentors: Carlos Agarie (@agarie)
-- Base it on the Rails one: http://api.rubyonrails.org/
-- https://github.com/tenderlove/horo 
-- https://github.com/rdoc/hanna-nouveau 
-- Technologies: Ruby, RDoc, parsing, how to package gems, documentation generators, user interface, user experience, webdesign
-- Integrate it into sciruby.com's workflow: Ruby, Rake, automation
-
 ## Create a Ruby wrapper for LEMON
 - Mentors:
 - From their site: "LEMON stands for Library for Efficient Modeling and Optimization in Networks. It is a C++ template library providing efficient implementations of common data structures and algorithms with focus on combinatorial optimization tasks connected mainly with graphs and networks."
