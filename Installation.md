@@ -1,7 +1,15 @@
-### Linux (???)
+### Linux 
+Debian and Ubuntu (Tested on 12.04+)
 
-Can someone write installation instructions for Linux? Please specify distro and version, how to install the necessary libs and gems, etc. Thanks!
 
+1. Install gtk+, gtksourceview, libsrvg and libcairo
+`sudo apt-get install libgtk2.0-dev libgtksourceview2.0-dev librsvg2-dev libcairo2-dev`
+2. Install imagamagick
+`sudo apt-get install imagemagick`
+3. Install gsl
+`sudo apt-get install libgsl0-dev`
+
+That's it with the dependencies, you can now proceed to the next section!
 ### Tested on Mac OSX 10.7 "Lion" and partially in OSX 10.8 "Mountain Lion"
 
 You should have GCC 4.3+ to install the packages. Install Xcode from the Mac App Store and the command line applications [need more information here]. Now, install homebrew and the necessary formulas:
