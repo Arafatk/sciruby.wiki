@@ -50,42 +50,28 @@ A successful `mkmf`-related project would accomplish one or both of the followin
 ## Statsample
 - Mentors: Claudio Bustos(@clbustos)
 - Remove support for Ruby version < 1.9.3
-- Create more specs (with current version of RSpec)
+- Create more tests
 - Improve the documentation based on RDoc and the current style used in NMatrix
 - Create modules for Generalized Lineal Models (GLM) and Time Series Analysis
 
 ## Minimization
-- Mentors: Claudio Bustos(@clbustos)
+- Mentors: Claudio Bustos (@clbustos)
 - Remove support for Ruby version < 1.9.3
 - Add more minimization methods
-- Create more specs (with current version of RSpec)
+- Create more tests
 - Maybe 'optimization', as it'd allow more general algorithms or something?
-- http://docs.scipy.org/doc/scipy/reference/optimize.html 
 - Improve the documentation based on RDoc and the current style used in NMatrix
 
 ## Integration
-- Mentors: Claudio Bustos(@clbustos)
-- Improve its API
+- Mentors: Claudio Bustos (@clbustos)
+- The objective of this project is to implement more integration methods and add support for solving various types of (ordinary and/or partial) differential equations. We need to be explicit about the imprecisions and performance of each method, so benchmarks will be necessary. Of course, the student is expected to write tests.
 - Remove support for Ruby version < 1.9.3
-- Create more specs (with current version of RSpec)
-- Add more integration methods: be more explicit about each method's imprecisions
-- Add support for ODEs
-- http://docs.scipy.org/doc/scipy/reference/integrate.html 
-- Improve the documentation based on RDoc and the current style used in NMatrix
-
-## Distribution
-- Mentors: Claudio Bustos(@clbustos)
-- Update to current versions of JRuby and MRI.
-- Remove support for Ruby version < 1.9.3
-- Create more specs (with current version of RSpec)
-- Use a more modular approach to each distribution, i.e. Strategy pattern
-- Improve the documentation based on RDoc and the current style used in NMatrix
-- Related: [issue #5](https://github.com/SciRuby/sciruby/issues/5).
 
 ## Machine Learning & Data Mining Algorithms for Ruby 
 - Mentors: Raoul J.P. Bonnal, Francesco Strozzi
 - Machine learning and data mining algorithms are widely employed for analyses of complex datasets, especially in bioinformatics. Many Java libraries currently exist that implement the most commonly used algorithms in bioinformatics (such as clustering methods and simple classifiers), but the usability of these tools is restricted by the limited supply of APIs and user-friendly implementations for languages other than Java.
-- Approach: The goal of this project would be to implement a system to easily access these set of tools using Jruby and to develop a basic framework that integrates the different sources. The Java libraries that could be primarily used would be taken from Weka (http://www.cs.waikato.ac.nz/ml/weka/) and RapidMiner (http://rapid-i.com/content/view/181/190/). This approach could be subsequently extended to develop a visualization scheme based on D3. Another idea is to integrate Waffles: "Waffles seeks to be the world's most comprehensive collection of command-line tools for machine learning and data mining. Our native tools have minimal dependencies (no interpreter, VM, or runtime environment is necessary), and build cross-platform. If you have a useful data mining tool that meets these criteria, we want it in Waffles.". We would want to wrap the command line interface (much like mini_magick does for imagemagick) and/or create native bindings that link in with NMatrix or Sciruby::Dataset.
+- Approach: The goal of this project would be to implement a system to easily access these set of tools using JRuby and to develop a basic framework that integrates the different sources. The Java libraries that could be primarily used would be taken from Weka (http://www.cs.waikato.ac.nz/ml/weka/) and RapidMiner (http://rapid-i.com/content/view/181/190/). This approach could be subsequently extended to develop a visualization scheme based on D3.
+- Another idea is to integrate Waffles: "Waffles seeks to be the world's most comprehensive collection of command-line tools for machine learning and data mining. Our native tools have minimal dependencies (no interpreter, VM, or runtime environment is necessary), and build cross-platform. If you have a useful data mining tool that meets these criteria, we want it in Waffles.". We would want to wrap the command line interface (much like mini_magick does for imagemagick) and/or create native bindings that link in with NMatrix or Sciruby::Dataset.
 - Difficulty and needed skills: Medium/Hard depending on the topic selected and the scope of the project. Basic statistical knowledge is required as well as programming in Ruby, JRuby and Java.
 - The project requires basic statistical knowledge,Ruby,JRuby,Java and possibly  C/C++, wrapping external libraries, machine learning
 
