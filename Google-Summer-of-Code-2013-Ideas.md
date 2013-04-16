@@ -35,7 +35,7 @@ A successful `mkmf`-related project would accomplish one or both of the followin
   2. Propose and implement an update to `mkmf`, which improves Ruby extension compilation and linking. Such a project would be extremely popular in the broader Ruby community.
 
 ## SciRuby::Dataset or SciRuby::Dataframe
-- Mentors: Carlos Agarie (@agarie), Claudio Bustos(@clbustos)
+- Mentors: Carlos Agarie (@agarie), Claudio Bustos(@clbustos), Max Makarochkin (@mac-r)
 - It needs to be re-designed
 - Must use NMatrix internally for speed and to use its IO module for numeric and integer data.
 - Based on Pandas: http://pandas.pydata.org/pandas-docs/dev/
