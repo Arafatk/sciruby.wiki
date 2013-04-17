@@ -83,7 +83,7 @@ A successful `mkmf`-related project would accomplish one or both of the followin
 - The student will need to have affinity with the semantic web and get to a decent level op Ruby programming. Probably includes meta-programming. 
 
 ## Create a Ruby wrapper for LEMON
-- Mentors:
+- Mentors: Carlos Agarie (@agarie)
 - From their site: "LEMON stands for Library for Efficient Modeling and Optimization in Networks. It is a C++ template library providing efficient implementations of common data structures and algorithms with focus on combinatorial optimization tasks connected mainly with graphs and networks."
 - http://lemon.cs.elte.hu/pub/doc/1.2.3/annotated.html
 - This would be a great chance to learn more about Ruby's C API.
