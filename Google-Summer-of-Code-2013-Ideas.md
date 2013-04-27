@@ -32,12 +32,20 @@ A successful `mkmf`-related project would accomplish one or both of the followin
   1. Provide complete documentation and examples for `mkmf`, drawing from current Ruby extensions as well as supposing hypothetical extensions.
   2. Propose and implement an update to `mkmf`, which improves Ruby extension compilation and linking. Such a project would be extremely popular in the broader Ruby community.
 
-## SciRuby::Dataset or SciRuby::Dataframe
+## SciRuby::Dataframe (provisory name)
 - Mentors: Carlos Agarie (@agarie), Claudio Bustos(@clbustos), Max Makarochkin (@mac-r)
-- It needs to be re-designed
-- Must use NMatrix internally for speed and to use its IO module for numeric and integer data.
-- Based on Pandas: http://pandas.pydata.org/pandas-docs/dev/
-- Talk to BioRuby folks about what's necessary in this format.
+- SciRuby::Dataframe will be an implementation of a concept similar to Pandas (http://pandas.pydata.org/pandas-docs/dev/), made in Python. It's a library that will provide containers -- Dataframes, tabular structures like data.frame in R and Series, for 1-dimensional data -- usable by more powerful data analysis packages.
+- Some requirements:
+ - Have some simple statistics built-in (maybe by having statsample as a dependency): averages, quartiles, standard deviation, etc.
+ - Be *really* easy to plot. For example, a user should be able to plot a histogram from a Series object with only one method call, maybe two, without having to do conversions or anything else.
+ - Easily receive and interpret data from a CSV file (or any delimeter separated value file), transforming it into a Dataframe with something as simple as `SciRuby::Dataframe.csv("data.csv")` or similar. Can use a simpler parser, e.g. stdlib's CSV module, for now, but will eventually need a faster one.
+ - Chunk processing of CSV files. The lazy enumerators in Ruby 2.0 can be useful for this, or we might need a new parser.
+ - Be able to add/remove columns and do operations on rows or columns.
+ - Have labeled columns and indexed rows. This means that the underlying data structure (wrapping NMatrices and NVectors) will need to store some metadata.
+ - Use NMatrix/NVector for data storage. This also implies that we can use the NMatrix::IO module.
+- As some of the requirements of this project depend on others (visualization, statistics, etc), the most important part is to design and develop it in such a way for its API to be easy to use for new users (e.g. scientists without much programming background) but extensible enough for other projects to use it.
+- There are various projects that can be based on this one -- e.g. you can design and develop a CSV engine with most of the features that R/Pandas have or you can build an implementation of Dataframe/Series that uses NMatrix/NVector in a very efficient way, etc. If you have an idea, talk to us on the mailing list or on IRC.
+- Inspired by Pandas and [Statsample::Dataset](https://github.com/SciRuby/statsample/blob/master/lib/statsample/dataset.rb).
 
 ## Create the foundations of a visualization package based on D3
 - Mentors: John Woods (@mohawkjohn), Raoul J.P. Bonnal, Rob Syme, Pjotr Prins, Karl Broman
