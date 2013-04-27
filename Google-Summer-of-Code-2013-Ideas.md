@@ -71,7 +71,8 @@ Minimization and Integration are two SciRuby modules which are used by Claudio B
 ## Create a Ruby wrapper for LEMON
 - Mentors: Carlos Agarie (@agarie)
 - From their site: "LEMON stands for Library for Efficient Modeling and Optimization in Networks. It is a C++ template library providing efficient implementations of common data structures and algorithms with focus on combinatorial optimization tasks connected mainly with graphs and networks."
+- The major hurdle will be to decide if we should use the original API, resulting in a tiny layer of C code to connect Ruby to LEMON, or if it (or parts of it) should be redesigned to have a more "Ruby-like feeling".
 - http://lemon.cs.elte.hu/pub/doc/1.2.3/annotated.html
-- This would be a great chance to learn more about Ruby's C API.
+- This would be a great chance to learn more about Ruby's C API. Some experience with graphical models will be useful.
 - This library would allow us to create probabilistic graphical models with SciRuby (using statsample and distribution).
-- Ruby, C API, wrapping external libraries, C/C++, graph theory
+- Related technologies and theories: MRI C API, wrapping external libraries, C/C++, graph theory.
