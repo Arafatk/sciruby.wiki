@@ -36,7 +36,7 @@ A successful `mkmf`-related project would accomplish **both** of the following g
 Such a project would be extremely popular in the broader Ruby community.
 
 ## SciRuby::Dataframe (provisory name)
-- Mentors: Carlos Agarie (@agarie), Claudio Bustos(@clbustos), Max Makarochkin (@mac-r)
+- Mentors: Carlos Agarie (@agarie), Claudio Bustos(@clbustos), Max Makarochkin (@mac-r), John Prince (@jtprince)
 - SciRuby::Dataframe will be an implementation of a concept similar to Pandas (http://pandas.pydata.org/pandas-docs/dev/), made in Python. It's a library that will provide containers -- Dataframes, tabular structures like data.frame in R and Series, for 1-dimensional data -- usable by more powerful data analysis packages.
 - Some requirements:
  - Have some simple statistics built-in (maybe by having statsample as a dependency): averages, quartiles, standard deviation, etc.
@@ -80,7 +80,7 @@ Minimization and Integration are two SciRuby modules which are used by Claudio B
 - The student will need to have affinity with the semantic web and get to a decent level op Ruby programming. Probably includes meta-programming. 
 
 ## Create a Ruby wrapper for LEMON
-- Mentors: Carlos Agarie (@agarie)
+- Mentors: Carlos Agarie (@agarie), John Prince (@jtprince)
 - From their site: "LEMON stands for Library for Efficient Modeling and Optimization in Networks. It is a C++ template library providing efficient implementations of common data structures and algorithms with focus on combinatorial optimization tasks connected mainly with graphs and networks."
 - The major hurdle will be to decide if we should use the original API, resulting in a tiny layer of C code to connect Ruby to LEMON, or if it (or parts of it) should be redesigned to have a more "Ruby-like feeling".
 - http://lemon.cs.elte.hu/pub/doc/1.2.3/annotated.html
