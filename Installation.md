@@ -1,3 +1,8 @@
+**This page is deprecated. Please look to the SciRuby component projects for installation instructions.**
+
+The `sciruby` gem is experimental. It may be re-purposed one day, but it's not high priority. We're busy focusing on NMatrix, Plotrb, Statsample, and other component libraries.
+
+
 ### Linux 
 Debian and Ubuntu (Tested on 12.04+)
 
