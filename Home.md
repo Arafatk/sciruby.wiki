@@ -8,14 +8,9 @@ If you want to know more about why we're developing SciRuby, read the [[The SciR
 
 * [[Installation]] - Instructions for Linux and OS X, with fixes for the most common errors.
 
-If you want to contribute, take a look at the following pages:
-
-* [[Use cases for various tasks]] - Add use cases from research and industrial applications.
-* [[Roadmap]] - These are the objectives we have for SciRuby.
-
 ## Subprojects
 
-SciRuby is an umbrella for various other projects. By itself, the `sciruby` gem has some plotting capabilities and is going to provide a `SciRuby::Dataset` class, similar to a data frame in R. Most of the work is done by the underlying libraries:
+SciRuby is an umbrella for various other projects. Most of the work is done in the underlying libraries:
 
 * [NMatrix](https://github.com/sciruby/nmatrix) 
 * [Statsample](https://github.com/sciruby/statsample)
@@ -23,6 +18,7 @@ SciRuby is an umbrella for various other projects. By itself, the `sciruby` gem 
 * [Integration](https://github.com/sciruby/integration)
 * [Distribution](https://github.com/sciruby/distribution)
 * [Rubyvis](https://github.com/clbustos/rubyvis)
+* [Plotrb](https://github.com/zuhao/plotrb/)
 
 ## Other projects that we should keep an eye on
 
