@@ -20,6 +20,7 @@ SciRuby is an umbrella for various other projects. Most of the work is done in t
 * [Rubyvis](https://github.com/clbustos/rubyvis)
 * [Plotrb](https://github.com/zuhao/plotrb/)
 * [Bio-band](https://github.com/arrigonialberto86/bioruby-band)
+* [PubliSci](https://github.com/wstrinz/bioruby-publisci)
 * [Statsample-TimeSeries](https://github.com/AnkurGel/bioruby-statsample-timeseries)
 
 ## Other projects that we should keep an eye on
