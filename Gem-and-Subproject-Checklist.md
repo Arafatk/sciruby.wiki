@@ -19,6 +19,8 @@ Your subproject or gem:
  * Must include a *License* section [like the one used by NMatrix](https://github.com/SciRuby/nmatrix/blob/master/README.rdoc). It needs to grant joint copyright to the author and the Ruby Science Foundation, or just to RSF if you prefer.
 * Must include a `LICENSE.txt` file [exactly like the one from NMatrix](https://github.com/SciRuby/nmatrix/blob/master/LICENSE.txt), except with the project name changed, and including the text of your selected license.
 * May include a `CONTRIBUTING.md` file [like this one](https://github.com/SciRuby/nmatrix/blob/master/CONTRIBUTING.md), if long, or otherwise *must* include the relevant information in that section of the README.
+* If it includes a *Citing* section (e.g., Biogem-style), it must include a link to the SciRuby citation instructions: http://sciruby.com/publications/
+  * If you have a publication which you want listed in the Citation instructions at sciruby.com, please email them to sciruby dot project at gmail dot com.
 * Must be kept up-to-date in the SciRuby github account once included. The issues tracker should be kept in the SciRuby account as well, e.g., at http://github.com/SciRuby/yourgem/issues.
 
 This is a draft.
