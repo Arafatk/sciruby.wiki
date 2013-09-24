@@ -23,6 +23,6 @@ Your subproject or gem:
   * If you have a publication which you want listed in the Citation instructions at sciruby.com, please email them to sciruby dot project at gmail dot com.
 * Must be kept up-to-date in the SciRuby github account once included. The issues tracker should be kept in the SciRuby account as well, e.g., at http://github.com/SciRuby/yourgem/issues.
 * Should be compatible with NMatrix if implemented for use with MRI/YARV.
-* Should be compatible with MDMatrix if implemented for use with JRuby.
+* Should be compatible with MDArray if implemented for use with JRuby.
 
 This is a draft.
