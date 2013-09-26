@@ -5,7 +5,7 @@ Your subproject or gem:
 * Should utilize [semantic versioning](http://semver.org/), unless alpha status. NMatrix uses the following scheme:
   * 0.0.x for the initial alpha releases (subsequent may use
   * 0.1.0 for the initial beta release
-  * the suffix -rc? for release candidates (e.g., 0.1.0-rc1 for the first beta release candidate)
+  * the suffix `.rc?` for release candidates (e.g., 0.1.0.rc1 for the first beta release candidate)
   * 1.0.0 will be the initial full release
 * Must be licensed under BSD 2-clause, MIT license, public domain, or compatible. *We strongly recommend using BSD 2-clause* for consistency. Other licenses may be considered. GPL is not permissible.
 * Should support RDoc for documentation. YARD is also acceptable, but we note that RDoc is YARD-compatible.
