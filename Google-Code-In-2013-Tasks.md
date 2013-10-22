@@ -14,6 +14,7 @@ These primarily contain tasks in the categories Code, Documentation, and Quality
 
 ### Documentation & Training
 * Create a git repository template for an empty Ruby gem to supplement the instructions listed below. It should also follow the SciRuby gem inclusion draft guidelines.
+* Clean up the C, C++, and Ruby function comments throughout NMatrix so they render in beautiful HTML when RDoc is run.
 
 #### In this Wiki:
 * Write instructions for creating a simple Ruby gem with no C or Java extensions.
