@@ -1,0 +1,33 @@
+# Issue trackers which have tasks listed
+These primarily contain tasks in the categories Code, Documentation, and Quality Assurance. While any issue is a valid task, mentors have -- as much as possible -- tried to mark issues by difficulty level.
+
+* [NMatrix](http://github.com/SciRuby/nmatrix): issues also marked when they require C/C++ knowledge
+* [Plotrb](https://github.com/zuhao/plotrb/issues) **Attention: Needs confirmation that this is the main issue tracker Zuhao wants to use.**
+
+# Tasks not listed in issue trackers
+
+## Code Tasks
+* Write code for generating a histogram using [Plotrb](http://github.com/SciRuby/plotrb). For a model of how parameters should be passed, you might look at Ruby/GSL's histograms, which are themselves derived from GSL histograms.
+* Write a Plotrb function and rake task / generator for quickly generating SVGs from plot code.
+ * Write a Plotrb function and rake task / generator for quickly generating PNGs from plot code.
+ * Write a Plotrb function and rake task / generator for quickly generating PDFs from plot code.
+
+## Documentation & Training
+* Create a git repository template for an empty Ruby gem to supplement the instructions listed below. It should also follow the SciRuby gem inclusion draft guidelines.
+
+### In this Wiki:
+* Write instructions for creating a simple Ruby gem with no C or Java extensions.
+* Write instructions for creating a Ruby gem with a C or C++ extension. Use NMatrix as your model.
+* Write instructions for creating a Ruby gem with a Java extension. Use Ruby-Band as your model.
+
+## Outreach & Research
+* Find an answer to [this StackOverflow question about the `volatile` keyword in C++](http://stackoverflow.com/questions/19169694/when-is-it-necessary-to-declare-volatile-values-in-ruby-c-extensions).
+* Find an answer to [this StackOverflow question about Travis-CI and GCC versions](http://stackoverflow.com/questions/19055501/travis-ci-fails-on-symbol-lookup-error-works-fine-elsewhere)
+
+## Quality Assurance
+* Find a bug in any SciRuby project and write a spec which demonstrates the bug. Send a pull request.
+ * The spec should be written [as outlined in the NMatrix issue tracker](https://github.com/SciRuby/nmatrix/issues/150).
+
+## User Interface
+* Write a Plotrb function and rake task / generator for quickly creating jsfiddles for plot code.
+* [Update our website](https://github.com/SciRuby/sciruby.com/tree/source) to include a Like button for our Facebook page. **Attention: Needs instructions for updating website.**
