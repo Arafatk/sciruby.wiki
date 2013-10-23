@@ -6,6 +6,10 @@ The Ruby Science Foundation exists to support the goal outlined above. Furthermo
 ### Why would you organization like to participate in Google Code-in 2013?
 Our mentors are both scientists and open source enthusiasts. Thus, our interest in secondary school students is two-fold: not only are they future scientists, but potential open source contributors as well.
 
+Our other major reason revolves around a common theme of GSoC Mentor Summit discussions: the need for common infrastructure for science. Researchers are typically focused on what they need to do in the near term for finishing up a dissertation or achieving tenure. SciRuby focuses on infrastructure tasks: those things which contribute to all science, not just to individual projects. For example, how do we keep scientists from working on the same tasks over and over again? The answer is to draw more computational scientists into the open source movement. So GCI accomplishes two goals for us: it involves new students and it involves new mentors in the movement.
+
+We also have an ulterior motive: we want to provide potential new scientists with habits that facilitate open access and availability and openness of data. Too many scientists refuse to share code on the grounds that it is a trade secret, or simply "not ready for prime-time." Peer review must move into the digital age, where code can be reviewed as easily as experimental methods, and all steps can be reproduced. Such things are a product of habit more than ideology, and we want new scientists to develop good habits early on.
+
 ### What years has your organization participated in Google Summer of Code? Please indicate the years you have participated in Google Code-in or GHOP if applicable.
 
 SciRuby participated in GSoC for the first time in 2013. However, many of our mentors and our co-project lead (Pjotr Prins) had already been involved via BioRuby (which participated for several years as a part of the Open Bioinformatics Foundation). Our tasks include many from BioRuby projects, so you might think of us as representing both organizations.
@@ -17,7 +21,13 @@ https://github.com/SciRuby/sciruby/wiki/Google-Code-In-2013-Tasks
 Ruby is our primary language, but we also have some tasks that involve Java, C, C++, HTML/CSS, and Javascript.
 
 ### Please tell us about how your organization has prepared for Google Code-in, including what (and how many) mentors and organization administrators have agreed to help, what your schedule and response time will be during the holidays (and otherwise during the contest period) and how you plan to deal with unresponsive mentors.
-As for GSoC, our organization admins will be myself (from SciRuby) and Pjotr Prins (from BioRuby). We have individually approached a number of mentors from GSoC, as well as several students. 
+
+As with GSoC, our organization admins will be John Woods (from SciRuby) and Pjotr Prins (from both BioRuby and SciRuby). We have commitments that the following people will mentor:
+* Anna Belak is a Materials Science and Engineering Ph.D. candidate at the University of Michigan (B.S., Physics from Virginia Tech). She will mentor for research, documentation, and some C and C++ tasks, and will provide additional mentorship for female GCI students. She wil be available for most of the GCI contest, except for ...
+* John Woods will mentor for NMatrix, SciRuby, and Plotrb tasks. He will be near a computer throughout the GCI contest.
+* **Pjotr Prins will mentor for ... and will be available ...**
+
+We have taken extra steps to ensure that our project has female mentors, all of whom are young and coincidentally extremely cool people. We think this is especially important for persuading young women to participate in open source, science, and software engineering generally: they need role models -- not just women, but women they can look up to.
 
 ### Please include a link to the logo you would like to use if your org is chosen as a mentoring org for 2013. This allows us to post the logos of the GCI 2013 mentoring orgs as soon as we announce them on November 1, 2013.
 Full logo: http://sciruby.com/images/logo.png
