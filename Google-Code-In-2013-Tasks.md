@@ -3,16 +3,15 @@
 ## Issue trackers which have tasks listed
 These primarily contain tasks in the categories Code, Documentation, and Quality Assurance. While any issue is a valid task, mentors have -- as much as possible -- tried to mark issues by difficulty level.
 
-* [SciRuby (16 tasks)](https://github.com/SciRuby/sciruby/issues) SciRuby project
-* [BioRuby (16 tasks)](https://github.com/bioruby/bioruby/issues?state=open) BioRuby project
 * [NMatrix](http://github.com/SciRuby/nmatrix): issues also marked when they require C/C++ knowledge
+* [Plotrb](https://github.com/zuhao/plotrb/issues) **Attention: Needs confirmation that this is the main issue tracker Zuhao wants to use.**
+* [BioInterchange (3 issues)](https://github.com/BioInterchange/BioInterchange/issues) Generates interchangeable RDF from non-RDF data sources.
 * [biogems.info website (20 tasks)](https://github.com/pjotrp/biogems.info/issues?state=open) is a generated website that scapes information from rubygems.org, github etc. For one, we want to add functionality for SciRuby (see also http://biogems.info)
+* [biogem code generator (11 tasks)](https://github.com/helios/bioruby-gem/issues?state=open) Biogem builds on jeweler to generate Ruby gems for bioinformatics 
+* [BioRuby (16 tasks)](https://github.com/bioruby/bioruby/issues?state=open) BioRuby project
 * [bio-table (18 tasks)](https://github.com/pjotrp/bioruby-table/issues?state=open): Swiss army knife of tabulated data; transforming/filtering tab/csv
 * [bio-logger (2 tasks)](https://github.com/pjotrp/bioruby-logger-plugin/issues?state=open): Bio-logger uses monkey-patching to add heaps of functionality to log4r
-* [biogem code generator (11 tasks)](https://github.com/helios/bioruby-gem/issues?state=open) Biogem builds on jeweler to generate Ruby gems for bioinformatics 
-* [BioInterchange (3 issues)](https://github.com/BioInterchange/BioInterchange/issues) Generates interchangeable RDF from non-RDF data sources
 * [Bio-Sequenceserver (37 issues](https://github.com/yannickwurm/sequenceserver/issues) Webserver for BLAST
-* [Plotrb](https://github.com/zuhao/plotrb/issues) **Attention: Needs confirmation that this is the main issue tracker Zuhao wants to use.**
 
 ## Tasks not listed in issue trackers
 
@@ -21,6 +20,7 @@ These primarily contain tasks in the categories Code, Documentation, and Quality
 * Write a Plotrb function and rake task / generator for quickly generating SVGs from plot code.
  * Write a Plotrb function and rake task / generator for quickly generating PNGs from plot code.
  * Write a Plotrb function and rake task / generator for quickly generating PDFs from plot code.
+* Get all YARV-compatible gems in the SciRuby umbrella project (especially Statsample, NMatrix, Distribution, Minimization, Integration, Plotrb, Rubyvis, PubliSci, etc.) working together. Right now, dependency conflicts exist, particularly surrounding NArray and Ruby/GSL. We have versions of both of these gems (gsl-nmatrix and narray-nmatrix) which work with NMatrix, but they need to be listed as dependencies in place of the old versions.
 
 ### Documentation & Training
 * Create a git repository template for an empty Ruby gem to supplement the instructions listed below. It should also follow the SciRuby gem inclusion draft guidelines.
