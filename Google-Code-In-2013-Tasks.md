@@ -21,6 +21,7 @@ These primarily contain tasks in the categories Code, Documentation, and Quality
  * Write a Plotrb function and rake task / generator for quickly generating PNGs from plot code.
  * Write a Plotrb function and rake task / generator for quickly generating PDFs from plot code.
 * Get all YARV-compatible gems in the SciRuby umbrella project (especially Statsample, NMatrix, Distribution, Minimization, Integration, Plotrb, Rubyvis, PubliSci, etc.) working together. Right now, dependency conflicts exist, particularly surrounding NArray and Ruby/GSL. We have versions of both of these gems (gsl-nmatrix and narray-nmatrix) which work with NMatrix, but they need to be listed as dependencies in place of the old versions.
+* Cross-list all SciRuby gems as biogems, so they'll be listed on biogems.info. (Don't rename them with the `bio-` extension.)
 
 ### Documentation & Training
 * Create a git repository template for an empty Ruby gem to supplement the instructions listed below. It should also follow the SciRuby gem inclusion draft guidelines.
