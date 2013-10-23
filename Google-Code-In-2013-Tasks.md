@@ -8,6 +8,7 @@ These primarily contain tasks in the categories Code, Documentation, and Quality
 * [bio-table (18 tasks)](https://github.com/pjotrp/bioruby-table/issues?state=open): Swiss army knife of tabulated data; transforming/filtering tab/csv
 * [bio-logger (2 tasks)](https://github.com/pjotrp/bioruby-logger-plugin/issues?state=open): Bio-logger uses monkey-patching to add heaps of functionality to log4r
 * [biogem code generator (11 tasks)](https://github.com/helios/bioruby-gem/issues?state=open) Biogem builds on jeweler to generate Ruby gems for bioinformatics 
+* [BioInterchange (3 issues)](https://github.com/BioInterchange/BioInterchange/issues) Generates interchangeable RDF from non-RDF data sources
 * [Plotrb](https://github.com/zuhao/plotrb/issues) **Attention: Needs confirmation that this is the main issue tracker Zuhao wants to use.**
 
 ## Tasks not listed in issue trackers
