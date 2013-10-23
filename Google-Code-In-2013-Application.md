@@ -1,0 +1,24 @@
+### Organization description
+Ruby has for some time had no equivalent to the beautifully constructed NumPy, SciPy, and matplotlib libraries for Python. We believe that the time for a Ruby science and visualization package has come. Sometimes when a solution of sugar and water becomes super-saturated, from it precipitates a pure, delicious, and diabetes-inducing crystal of sweetness, induced by no more than the tap of a finger. So it is, we believe, with the need for numeric and visualization libraries in Ruby.
+
+The Ruby Science Foundation exists to support the goal outlined above. Furthermore, we hope to do so in a way that supports open source, open access, and open data. We believe Ruby is an excellent framework in which to do so: it is easy to learn and easy to arrive at from other languages; moreover, Rubyists are known for releasing their source code before it's even actually written (e.g., by creating the project on GitHub first, then cloning).
+
+### Why would you organization like to participate in Google Code-in 2013?
+Our mentors are both scientists and open source enthusiasts. Thus, our interest in secondary school students is two-fold: not only are they future scientists, but potential open source contributors as well.
+
+### What years has your organization participated in Google Summer of Code? Please indicate the years you have participated in Google Code-in or GHOP if applicable.
+
+SciRuby participated in GSoC for the first time in 2013. However, many of our mentors and our co-project lead (Pjotr Prins) had already been involved via BioRuby (which participated for several years as a part of the Open Bioinformatics Foundation). Our tasks include many from BioRuby projects, so you might think of us as representing both organizations.
+
+### Please provide a link to your tasks page. This is one of the most important parts of your application as it lets us see what type of work you plan to have the students work on for Google Code-in and shows you already have some ideas of the types of tasks students would work on. Please be sure to include at least 4 tasks from each of the 5 categories. This is similar to the Google Summer of Code Ideas page.
+https://github.com/SciRuby/sciruby/wiki/Google-Code-In-2013-Tasks
+
+### What programming languages does your organization use?
+Ruby is our primary language, but we also have some tasks that involve Java, C, C++, HTML/CSS, and Javascript.
+
+### Please tell us about how your organization has prepared for Google Code-in, including what (and how many) mentors and organization administrators have agreed to help, what your schedule and response time will be during the holidays (and otherwise during the contest period) and how you plan to deal with unresponsive mentors.
+As for GSoC, our organization admins will be myself (from SciRuby) and Pjotr Prins (from BioRuby). We have individually approached a number of mentors from GSoC, as well as several students. 
+
+### Please include a link to the logo you would like to use if your org is chosen as a mentoring org for 2013. This allows us to post the logos of the GCI 2013 mentoring orgs as soon as we announce them on November 1, 2013.
+Full logo: http://sciruby.com/images/logo.png
+Social (square/circular) logo: https://lh4.googleusercontent.com/-RXdR67uPbW0/TsBUByvElpI/AAAAAAAAADs/vRJtzeB35r0/s512-no/favicon-large.png
