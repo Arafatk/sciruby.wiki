@@ -6,6 +6,7 @@ These primarily contain tasks in the categories Code, Documentation, and Quality
 * [NMatrix](http://github.com/SciRuby/nmatrix): issues also marked when they require C/C++ knowledge
 * [bio-table](https://github.com/pjotrp/bioruby-table/issues?state=open): Swiss army knife of tabulated data; transforming/filtering tab/csv (18 tasks)
 * [bio-logger](https://github.com/pjotrp/bioruby-logger-plugin/issues?state=open): Bio-logger uses monkey patching to add heaps of functionality to log4r (2 tasks)
+* [biogem](https://github.com/helios/bioruby-gem/issues?state=open) Biogem builds on jeweler to generate Ruby gems for bioinformatics (11 tasks)
 * [Plotrb](https://github.com/zuhao/plotrb/issues) **Attention: Needs confirmation that this is the main issue tracker Zuhao wants to use.**
 
 ## Tasks not listed in issue trackers
