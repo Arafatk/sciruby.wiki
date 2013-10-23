@@ -4,7 +4,7 @@
 These primarily contain tasks in the categories Code, Documentation, and Quality Assurance. While any issue is a valid task, mentors have -- as much as possible -- tried to mark issues by difficulty level.
 
 * [NMatrix](http://github.com/SciRuby/nmatrix): issues also marked when they require C/C++ knowledge
-* [bio-table](https://github.com/pjotrp/bioruby-table/issues?state=open): Swiss army knife of tabulated data; transforming/filtering tab/csv 
+* [bio-table](https://github.com/pjotrp/bioruby-table/issues?state=open): Swiss army knife of tabulated data; transforming/filtering tab/csv (18 tasks)
 * [Plotrb](https://github.com/zuhao/plotrb/issues) **Attention: Needs confirmation that this is the main issue tracker Zuhao wants to use.**
 
 ## Tasks not listed in issue trackers
