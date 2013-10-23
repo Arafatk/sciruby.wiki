@@ -4,6 +4,7 @@
 These primarily contain tasks in the categories Code, Documentation, and Quality Assurance. While any issue is a valid task, mentors have -- as much as possible -- tried to mark issues by difficulty level.
 
 * [NMatrix](http://github.com/SciRuby/nmatrix): issues also marked when they require C/C++ knowledge
+* [biogems.info](https://github.com/pjotrp/biogems.info/issues?state=open) http://biogems.info/ is a generated website that scapes information for rubygems.org, github etc. For one, we want to add functionality for SciRuby (20 tasks)
 * [bio-table](https://github.com/pjotrp/bioruby-table/issues?state=open): Swiss army knife of tabulated data; transforming/filtering tab/csv (18 tasks)
 * [bio-logger](https://github.com/pjotrp/bioruby-logger-plugin/issues?state=open): Bio-logger uses monkey patching to add heaps of functionality to log4r (2 tasks)
 * [biogem](https://github.com/helios/bioruby-gem/issues?state=open) Biogem builds on jeweler to generate Ruby gems for bioinformatics (11 tasks)
