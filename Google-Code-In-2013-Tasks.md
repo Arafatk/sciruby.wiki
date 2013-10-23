@@ -3,6 +3,8 @@
 ## Issue trackers which have tasks listed
 These primarily contain tasks in the categories Code, Documentation, and Quality Assurance. While any issue is a valid task, mentors have -- as much as possible -- tried to mark issues by difficulty level.
 
+* [SciRuby (16 tasks)](https://github.com/SciRuby/sciruby/issues) SciRuby project
+* [BioRuby (16 tasks)](https://github.com/bioruby/bioruby/issues?state=open) BioRuby project
 * [NMatrix](http://github.com/SciRuby/nmatrix): issues also marked when they require C/C++ knowledge
 * [biogems.info website (20 tasks)](https://github.com/pjotrp/biogems.info/issues?state=open) is a generated website that scapes information from rubygems.org, github etc. For one, we want to add functionality for SciRuby (see also http://biogems.info)
 * [bio-table (18 tasks)](https://github.com/pjotrp/bioruby-table/issues?state=open): Swiss army knife of tabulated data; transforming/filtering tab/csv
