@@ -4,7 +4,7 @@
 These primarily contain tasks in the categories Code, Documentation, and Quality Assurance. While any issue is a valid task, mentors have -- as much as possible -- tried to mark issues by difficulty level.
 
 * [NMatrix](http://github.com/SciRuby/nmatrix): issues also marked when they require C/C++ knowledge
-* [Plotrb](https://github.com/SciRuby/plotrb/issues?state=open) **Attention: Needs confirmation that this is the main issue tracker Zuhao wants to use.**
+* [Plotrb](https://github.com/SciRuby/plotrb/issues?state=open) Visualization tool based on Vega and D3.
 * [BioInterchange (3 issues)](https://github.com/BioInterchange/BioInterchange/issues) Generates interchangeable RDF from non-RDF data sources.
 * [biogems.info website (20 tasks)](https://github.com/pjotrp/biogems.info/issues?state=open) is a generated website that scapes information from rubygems.org, github etc. For one, we want to add functionality for SciRuby (see also http://biogems.info)
 * [biogem code generator (11 tasks)](https://github.com/helios/bioruby-gem/issues?state=open) Biogem builds on jeweler to generate Ruby gems for bioinformatics 
