@@ -26,7 +26,7 @@ As with GSoC, our organization admins will be John Woods (from SciRuby) and Pjot
 * Anna Belak is a Materials Science and Engineering Ph.D. candidate at the University of Michigan (B.S., Physics from Virginia Tech). She will mentor for research, documentation, and some C and C++ tasks, and will provide mentorship for female GCI students.
 * Stacy Branham is finishing her Ph.D. in Computer Science at Virginia Tech. She will mentor for research, documentation, and tasks on C/C++ and Java, and will provide mentorship for female GCI students.
 * Wan Zuhao will mentor for Plotrb tasks. He was a GSoC student this year, and wrote the Plotrb gem.
-* John Woods will mentor for NMatrix, SciRuby, and Plotrb tasks.
+* John Woods is finishing his Ph.D. in Cell & Molecular Biology (Bioinformatics) at the University of Texas. He will mentor for NMatrix, SciRuby, and Plotrb tasks.
 * Pjotr Prins will mentor for BioRuby projects.
 
 We have taken extra steps to ensure that our project has female mentors who can also serve as role models, all of whom are extremely cool people (exactly the type that high school girls will look up to). We think female mentorship is especially important for persuading young women to participate in open source, science, and software engineering generally.
