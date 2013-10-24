@@ -1,4 +1,4 @@
-Note: you may notice many of the projects here have the prefix `bio-`. This refers to [Biogems](http://www.biogems.info/) and does not mean they are exclusively biological packages. For example, Sambamba is a runtime system for parallelizing any scientific code.
+Note: you may notice many of the projects here have the prefix `bio-`. This refers to [Biogems](http://www.biogems.info/) and does not mean they are exclusively biological packages.
 
 **Attention: All of these tasks need MORE DETAIL. Remember, these are secondary school students. Tell them what they need to do to succeed, and where/whom they can ask for help.**
 
