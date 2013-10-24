@@ -23,11 +23,15 @@ Ruby is our primary language, but we also have some tasks that involve Java, C, 
 ### Please tell us about how your organization has prepared for Google Code-in, including what (and how many) mentors and organization administrators have agreed to help, what your schedule and response time will be during the holidays (and otherwise during the contest period) and how you plan to deal with unresponsive mentors.
 
 As with GSoC, our organization admins will be John Woods (from SciRuby) and Pjotr Prins (from both BioRuby and SciRuby). We have commitments that the following people will mentor:
-* Anna Belak is a Materials Science and Engineering Ph.D. candidate at the University of Michigan (B.S., Physics from Virginia Tech). She will mentor for research, documentation, and some C and C++ tasks, and will provide additional mentorship for female GCI students. She wil be available for most of the GCI contest, except for ...
-* John Woods will mentor for NMatrix, SciRuby, and Plotrb tasks. He will be near a computer throughout the GCI contest.
-* **Pjotr Prins will mentor for ... and will be available ...**
+* Anna Belak is a Materials Science and Engineering Ph.D. candidate at the University of Michigan (B.S., Physics from Virginia Tech). She will mentor for research, documentation, and some C and C++ tasks, and will provide mentorship for female GCI students.
+* Stacy Branham is finishing her Ph.D. in Computer Science at Virginia Tech. She will mentor for research, documentation, and tasks on C/C++ and Java, and will provide mentorship for female GCI students.
+* Wan Zuhao will mentor for Plotrb tasks. He was a GSoC student this year, and wrote the Plotrb gem.
+* John Woods will mentor for NMatrix, SciRuby, and Plotrb tasks.
+* Pjotr Prins will mentor for BioRuby projects.
 
-We have taken extra steps to ensure that our project has female mentors, all of whom are young and coincidentally extremely cool people. We think this is especially important for persuading young women to participate in open source, science, and software engineering generally: they need role models -- not just women, but women they can look up to.
+We have taken extra steps to ensure that our project has female mentors who can also serve as role models, all of whom are extremely cool people (exactly the type that high school girls will look up to). We think female mentorship is especially important for persuading young women to participate in open source, science, and software engineering generally.
+
+Several of our committed mentors have indicated they will be around for the full GCI period. John will be near a computer almost every day, as will Stacy and Pjotr. If mentors are repeatedly unresponsive, we will either remove tasks for their projects entirely, or — if at all possible — have existing mentors (especially John and Pjotr) provide supplemental mentorship.
 
 ### Please include a link to the logo you would like to use if your org is chosen as a mentoring org for 2013. This allows us to post the logos of the GCI 2013 mentoring orgs as soon as we announce them on November 1, 2013.
 Full logo: http://sciruby.com/images/logo.png
