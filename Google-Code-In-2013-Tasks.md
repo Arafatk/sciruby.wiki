@@ -27,7 +27,7 @@ These primarily contain tasks in the categories Code, Documentation, and Quality
 * Cross-list all SciRuby gems as biogems, so they'll be listed on biogems.info. (Don't rename them with the `bio-` extension.)
 
 ### Documentation & Training
-* Create a git repository template for an empty Ruby gem to supplement the instructions [listed below](#in-this-wiki). It should also follow the SciRuby gem inclusion draft guidelines.
+* Create a git repository template for an empty Ruby gem to supplement the instructions [listed below](https://github.com/SciRuby/sciruby/wiki/Google-Code-In-2013-Tasks#in-this-wiki). It should also follow the SciRuby gem inclusion draft guidelines.
 * Clean up the C, C++, and Ruby function comments throughout NMatrix so they render in beautiful HTML when RDoc is run.
 
 #### In this Wiki:
