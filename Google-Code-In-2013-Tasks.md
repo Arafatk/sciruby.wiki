@@ -1,4 +1,3 @@
-
 Note: you may notice many of the projects here have the prefix `bio-`. This refers to [Biogems](http://www.biogems.info/) and does not mean they are exclusively biological packages. For example, Sambamba is a runtime system for parallelizing any scientific code.
 
 **Attention: All of these tasks need MORE DETAIL. Remember, these are secondary school students. Tell them what they need to do to succeed, and where/whom they can ask for help.**
@@ -15,7 +14,7 @@ These primarily contain tasks in the categories Code, Documentation, and Quality
 * [bio-table (18 tasks)](https://github.com/pjotrp/bioruby-table/issues?state=open): Swiss army knife of tabulated data; transforming/filtering tab/csv
 * [bio-logger (2 tasks)](https://github.com/pjotrp/bioruby-logger-plugin/issues?state=open): Bio-logger uses monkey-patching to add heaps of functionality to log4r
 * [Bio-Sequenceserver (37 issues](https://github.com/yannickwurm/sequenceserver/issues) Webserver for BLAST
-* [bio-sambamba (10 tasks)](https://github.com/lomereiter/sambamba-bindings/issues?state=open): help to create Ruby FFI bindings to the Sambamba library (reading SAM/BAM files)
+* [bio-sambamba (10 tasks)](https://github.com/lomereiter/sambamba-bindings/issues?state=open): help to create Ruby FFI bindings to the Sambamba library (processing SAM/BAM files that are commonly used to store aligned nucleotide sequences)
 
 ## Tasks not listed in issue trackers
 
