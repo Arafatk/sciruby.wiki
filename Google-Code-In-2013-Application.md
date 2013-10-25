@@ -34,5 +34,5 @@ We have taken extra steps to ensure that our project has female mentors who can 
 Several of our committed mentors have indicated they will be around for the full GCI period. John, Pjotr, Alex, and Anna will be near a computer almost every day. If mentors are repeatedly unresponsive, we will either remove tasks for their projects entirely, or — if at all possible — have existing mentors (especially John and Pjotr) provide supplemental mentorship.
 
 ### Please include a link to the logo you would like to use if your org is chosen as a mentoring org for 2013. This allows us to post the logos of the GCI 2013 mentoring orgs as soon as we announce them on November 1, 2013.
-Full logo: http://sciruby.com/images/logo.png
-Social (square/circular) logo: https://lh4.googleusercontent.com/-RXdR67uPbW0/TsBUByvElpI/AAAAAAAAADs/vRJtzeB35r0/s512-no/favicon-large.png
+* Full logo: http://sciruby.com/images/logo.png
+* Social (square/circular) logo: https://lh4.googleusercontent.com/-RXdR67uPbW0/TsBUByvElpI/AAAAAAAAADs/vRJtzeB35r0/s512-no/favicon-large.png
