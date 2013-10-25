@@ -5,7 +5,7 @@ Note: you may notice many of the projects here have the prefix `bio-`. This refe
 ## Issue trackers which have tasks listed
 These primarily contain tasks in the categories Code, Documentation, and Quality Assurance. While any issue is a valid task, mentors have -- as much as possible -- tried to mark issues by difficulty level.
 
-* [NMatrix](http://github.com/SciRuby/nmatrix): issues also marked when they require C/C++ knowledge
+* [NMatrix](http://github.com/SciRuby/nmatrix) Dense and sparse linear algebra library for the Ruby language, written in Ruby, C, and C++.
 * [Plotrb (30+ tasks)](https://github.com/SciRuby/plotrb/issues?state=open) Visualization tool based on Vega and D3.
 * [BioInterchange (3 issues)](https://github.com/BioInterchange/BioInterchange/issues) Generates interchangeable RDF from non-RDF data sources.
 * [biogems.info website (20 tasks)](https://github.com/pjotrp/biogems.info/issues?state=open) is a generated website that scapes information from rubygems.org, github etc. For one, we want to add functionality for SciRuby (see also http://biogems.info)
@@ -21,6 +21,7 @@ These primarily contain tasks in the categories Code, Documentation, and Quality
 ### Code Tasks
 * Get all YARV-compatible gems in the SciRuby umbrella project (especially Statsample, NMatrix, Distribution, Minimization, Integration, Plotrb, Rubyvis, PubliSci, etc.) working together. Right now, dependency conflicts exist, particularly surrounding NArray and Ruby/GSL. We have versions of both of these gems (gsl-nmatrix and narray-nmatrix) which work with NMatrix, but they need to be listed as dependencies in place of the old versions.
 * Cross-list all SciRuby gems as biogems, so they'll be listed on biogems.info. (Don't rename them with the `bio-` extension.)
+* Ensure all of the SciRuby gems meet the [proposed standards for inclusion in SciRuby](https://github.com/SciRuby/sciruby/wiki/Gem-and-Subproject-Checklist).
 
 ### Documentation & Training
 * Create a git repository template for an empty Ruby gem to supplement the instructions [listed below](https://github.com/SciRuby/sciruby/wiki/Google-Code-In-2013-Tasks#in-this-wiki). It should also follow the SciRuby gem inclusion draft guidelines.
