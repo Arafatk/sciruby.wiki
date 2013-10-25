@@ -41,4 +41,8 @@ These primarily contain tasks in the categories Code, Documentation, and Quality
 
 ### User Interface
 * Write a Plotrb function and rake task / generator for quickly creating jsfiddles for plot code.
-* [Update our website](https://github.com/SciRuby/sciruby.com/tree/source) to include a Like button for our Facebook page. **Attention: Needs instructions for updating website.**
+* [Update our website](https://github.com/SciRuby/sciruby.com/tree/source) to include a Like button for our Facebook page.
+* Develop standard 'stylesheets' for people wanting to make pretty plots in Plotrb or Rubyvis. How thick should the lines be? What fonts look good (serif versus sans serif)? What about the rules (the axes and such)? What about stroke versus fill? This topic might also fall under the UI category, as we expect some coding will be required and you might be able to devise some shortcuts for Plotrb as well. It's divided into several individual tasks.
+ * **Preparation:** Devise an API for applying a stylesheet to plots.
+ * **Screen plots:** Devise a stylesheet for screen plots which can be applied with the API.
+ * **Print plots:** Devise a stylesheet for print plots which can be applied with the API.
