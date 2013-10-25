@@ -6,7 +6,7 @@ Note: you may notice many of the projects here have the prefix `bio-`. This refe
 These primarily contain tasks in the categories Code, Documentation, and Quality Assurance. While any issue is a valid task, mentors have -- as much as possible -- tried to mark issues by difficulty level.
 
 * [NMatrix](http://github.com/SciRuby/nmatrix): issues also marked when they require C/C++ knowledge
-* [Plotrb](https://github.com/SciRuby/plotrb/issues?state=open) Visualization tool based on Vega and D3.
+* [Plotrb (30+ tasks)](https://github.com/SciRuby/plotrb/issues?state=open) Visualization tool based on Vega and D3.
 * [BioInterchange (3 issues)](https://github.com/BioInterchange/BioInterchange/issues) Generates interchangeable RDF from non-RDF data sources.
 * [biogems.info website (20 tasks)](https://github.com/pjotrp/biogems.info/issues?state=open) is a generated website that scapes information from rubygems.org, github etc. For one, we want to add functionality for SciRuby (see also http://biogems.info)
 * [biogem code generator (11 tasks)](https://github.com/helios/bioruby-gem/issues?state=open) Biogem builds on jeweler to generate Ruby gems for bioinformatics 
@@ -19,10 +19,6 @@ These primarily contain tasks in the categories Code, Documentation, and Quality
 ## Tasks not listed in issue trackers
 
 ### Code Tasks
-* Write code for generating a histogram using [Plotrb](http://github.com/SciRuby/plotrb). For a model of how parameters should be passed, you might look at Ruby/GSL's histograms, which are themselves derived from GSL histograms.
-* Write a Plotrb function and rake task / generator for quickly generating SVGs from plot code.
- * Write a Plotrb function and rake task / generator for quickly generating PNGs from plot code.
- * Write a Plotrb function and rake task / generator for quickly generating PDFs from plot code.
 * Get all YARV-compatible gems in the SciRuby umbrella project (especially Statsample, NMatrix, Distribution, Minimization, Integration, Plotrb, Rubyvis, PubliSci, etc.) working together. Right now, dependency conflicts exist, particularly surrounding NArray and Ruby/GSL. We have versions of both of these gems (gsl-nmatrix and narray-nmatrix) which work with NMatrix, but they need to be listed as dependencies in place of the old versions.
 * Cross-list all SciRuby gems as biogems, so they'll be listed on biogems.info. (Don't rename them with the `bio-` extension.)
 
