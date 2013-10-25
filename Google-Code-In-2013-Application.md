@@ -3,12 +3,14 @@ Ruby has for some time had no equivalent to the beautifully constructed NumPy, S
 
 The Ruby Science Foundation exists to support the goal outlined above. Furthermore, we hope to do so in a way that supports open source, open access, and open data. We believe Ruby is an excellent framework in which to do so: it is easy to learn and easy to arrive at from other languages; moreover, Rubyists are known for releasing their source code before it's even actually written (e.g., by creating the project on GitHub first, then cloning).
 
-### Why would you organization like to participate in Google Code-in 2013?
+### Why would your organization like to participate in Google Code-in 2013?
 Our mentors are both scientists and open source enthusiasts. Thus, our interest in secondary school students is two-fold: not only are they future scientists, but potential open source contributors as well.
 
 Our other major reason revolves around a common theme of GSoC Mentor Summit discussions: the need for common infrastructure for science. Researchers are typically focused on what they need to do in the near term for finishing up a dissertation or achieving tenure. SciRuby focuses on infrastructure tasks: those things which contribute to all science, not just to individual projects. For example, how do we keep scientists from working on the same tasks over and over again? The answer is to draw more computational scientists into the open source movement. So GCI accomplishes two goals for us: it involves new students and it involves new mentors in the movement.
 
 We also have an ulterior motive: we want to provide potential new scientists with habits that facilitate open access and availability and openness of data. Too many scientists refuse to share code on the grounds that it is a trade secret, or simply "not ready for prime-time." Peer review must move into the digital age, where code can be reviewed as easily as experimental methods, and all steps can be reproduced. Such things are a product of habit more than ideology, and we want new scientists to develop good habits early on.
+
+Finally, but perhaps most importantly, we want to take a test run at some ideas we have for recruiting women to science and open source software. We've lined up several female mentors who are also working scientists and coders, and we're reaching out to high school girls as we speak. We will be publishing several blog entries by our female mentors over the next few days (the first, by Anna Belak, is available now at sciruby.com/blog), and in doing so hope to show young women that scientific computing (or science or computing separately) are viable career paths. If our experiment is successful, we plan to apply it for the GNOME Outreach Program for Women.
 
 ### What years has your organization participated in Google Summer of Code? Please indicate the years you have participated in Google Code-in or GHOP if applicable.
 
