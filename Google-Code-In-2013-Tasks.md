@@ -40,6 +40,7 @@ These primarily contain tasks in the categories Code, Documentation, and Quality
 ### Quality Assurance
 * Find a bug in any SciRuby project and write a spec which demonstrates the bug. Send a pull request.
  * The spec should be written [as outlined in the NMatrix issue tracker](https://github.com/SciRuby/nmatrix/issues/150).
+* Stress tests for NMatrix code.  NMatrix has a lot of back-and-forth between ruby and C++ code, and this sometimes leads to subtle bugs (for example, bugs that only happen when garbage collection runs at a particular time) that aren't caught by the unit tests because they only show up on long-running or complex programs.  Pick a functionality and write stress tests that perform that function many times, on huge matrices, etc.  Try to break things in unusual ways.  (Keep these separate from normal unit tests so that the long-running tests don't get run with every commit.)
 
 ### User Interface
 * Write a Plotrb function and rake task / generator for quickly creating jsfiddles for plot code.
