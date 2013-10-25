@@ -26,6 +26,7 @@ These primarily contain tasks in the categories Code, Documentation, and Quality
 ### Documentation & Training
 * Create a git repository template for an empty Ruby gem to supplement the instructions [listed below](https://github.com/SciRuby/sciruby/wiki/Google-Code-In-2013-Tasks#in-this-wiki). It should also follow the SciRuby gem inclusion draft guidelines.
 * Clean up the C, C++, and Ruby function comments throughout NMatrix so they render in beautiful HTML when RDoc is run.
+* NMatrix non-API method documentation.  Many of the methods throughout the C++ extensions for NMatrix lack clear documentation on parameters, what they return, and sometimes even what they do; this makes it harder for new contributors to jump in and start coding.  Pick a less than fully documented method, explore what it does, and add documentation clarifying what you've figured out.  NMatrix mentors can suggest simpler or more complicated methods, depending on how deep you want to dive into the code.
 
 #### In this Wiki:
 * Write instructions for creating a simple Ruby gem with no C or Java extensions.
