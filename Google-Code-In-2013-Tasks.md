@@ -16,6 +16,7 @@
 * Write instructions in this wiki for creating a simple Ruby gem with no C or Java extensions. John Woods, Colin Fuller, or Pjotr Prins can mentor for these tasks.
  * Dependent Task: Write instructions for creating a Ruby gem with a C or C++ extension. Use NMatrix as your model.
  * Dependent Task: Write instructions for creating a Ruby gem with a Java extension. Use Ruby-Band as your model.
+* Create video instructions (kind of like a [Railscast](http://railscasts.com/)) on how to install NMatrix and its dependencies (e.g., ATLAS). The instructions have already been compiled [in the NMatrix wiki](http://github.com/SciRuby/nmatrix/wiki). You just need to try them out yourself and walk people through it on different systems. If you need access to a Linux machine or something similar, you can ask the mentors. Anna Belak can mentor for this task.
 
 ### Outreach & Research
 * Find an answer to [this StackOverflow question about the `volatile` keyword in C++](http://stackoverflow.com/questions/19169694/when-is-it-necessary-to-declare-volatile-values-in-ruby-c-extensions). Colin Fuller will mentor for this question.
