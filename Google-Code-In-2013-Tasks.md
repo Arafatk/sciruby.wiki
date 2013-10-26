@@ -36,17 +36,21 @@ These primarily contain tasks in the categories Code, Documentation, and Quality
 ### Outreach & Research
 * Find an answer to [this StackOverflow question about the `volatile` keyword in C++](http://stackoverflow.com/questions/19169694/when-is-it-necessary-to-declare-volatile-values-in-ruby-c-extensions).
 * Find an answer to [this StackOverflow question about Travis-CI and GCC versions](http://stackoverflow.com/questions/19055501/travis-ci-fails-on-symbol-lookup-error-works-fine-elsewhere)
+* As a preliminary task, research Cucumber and other test frameworks. Add to [NMatrix issue #150](https://github.com/SciRuby/nmatrix/issues/150) information on best practices for standardizing our testing framework.
 
 ### Quality Assurance
-* Find a bug in any SciRuby project and write a spec which demonstrates the bug. Send a pull request.
- * The spec should be written [as outlined in the NMatrix issue tracker](https://github.com/SciRuby/nmatrix/issues/150).
-* Stress tests for NMatrix code.  NMatrix has a lot of back-and-forth between ruby and C++ code, and this sometimes leads to subtle bugs (for example, bugs that only happen when garbage collection runs at a particular time) that aren't caught by the unit tests because they only show up on long-running or complex programs.  Pick a functionality and write stress tests that perform that function many times, on huge matrices, etc.  Try to break things in unusual ways.  (Keep these separate from normal unit tests so that the long-running tests don't get run with every commit.)
+* Development on most Ruby projects is test-driven. That is, people write specs describing how the code should behave; and then go back and write the code. We need someone to rewrite the NMatrix specs [as outlined in the NMatrix issue tracker](https://github.com/SciRuby/nmatrix/issues/150). Currently, they're organized by features (roughly on the basis of when we added features). Instead, they should be organized by `Object#method`. Mentors for these tasks are John Woods and Colin Fuller.
+ * See research task above on researching Cucumber and other test frameworks prior to embarking on one of these tasks.
+ * Each existing spec file rewritten counts as a single task (**13 files/tasks in total**).
+
+* Find a bug in any SciRuby project and write a spec which demonstrates the bug. Send a pull request. The spec should be written [as outlined in the NMatrix issue tracker](https://github.com/SciRuby/nmatrix/issues/150).
+* Stress tests for NMatrix code.  NMatrix has a lot of back-and-forth between ruby and C++ code, and this sometimes leads to subtle bugs (for example, bugs that only happen when garbage collection runs at a particular time) that aren't caught by the unit tests because they only show up on long-running or complex programs. Pick a functionality and write stress tests that perform that function many times, on huge matrices, etc. Try to break things in unusual ways. (Keep these separate from normal unit tests so that the long-running tests don't get run with every commit.)
 
 ### User Interface
-* Create a new gem called `plotrb-ui`, and using the Rubyvis-based `SciRuby::Plotter` module in the old SciRuby gem as a model, try to create a very simple GUI for Plotrb. Basically, when people edit a plotrb file, the plot should update. Believe it or not, this is a pretty simple task — most of the work is already done in Plotter.
-* Write a Plotrb function and rake task / generator for quickly creating jsfiddles for plot code.
-* [Update our website](https://github.com/SciRuby/sciruby.com/tree/source) to include a Like button for our Facebook page.
+* Create a new gem called `plotrb-ui`, and using the Rubyvis-based `SciRuby::Plotter` module in the old SciRuby gem as a model, try to create a very simple GUI for Plotrb. Basically, when people edit a plotrb file, the plot should update. Believe it or not, this is a pretty simple task — most of the work is already done in Plotter. If you don't want to create the gem structure, talk to John Woods, and he'll do it for you or show you how.
+* Write a Plotrb function and rake task / generator for quickly creating jsfiddles for plot code. Zuhao can help with this.
+* [Update our website](https://github.com/SciRuby/sciruby.com/tree/source) to include a Like button for our Facebook page. John Woods can help you with this, and you'll need to ask him for instructions on how to edit our website via github pull requests.
 * Develop standard 'stylesheets' for people wanting to make pretty plots in Plotrb or Rubyvis. How thick should the lines be? What fonts look good (serif versus sans serif)? What about the rules (the axes and such)? What about stroke versus fill? This topic might also fall under the UI category, as we expect some coding will be required and you might be able to devise some shortcuts for Plotrb as well. It's divided into several individual tasks.
- * **Preparation:** Devise an API for applying a stylesheet to plots.
+ * **Preparation:** Devise a plotrb API for applying a stylesheet to plots.
  * **Screen plots:** Devise a stylesheet for screen plots which can be applied with the API.
  * **Print plots:** Devise a stylesheet for print plots which can be applied with the API.
