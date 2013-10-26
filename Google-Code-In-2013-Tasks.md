@@ -2,21 +2,7 @@ Note: you may notice many of the projects here have the prefix `bio-`. This refe
 
 **Attention: All of these tasks need MORE DETAIL. Remember, these are secondary school students. Tell them what they need to do to succeed, and where/whom they can ask for help.**
 
-## Issue trackers which have tasks listed
-These primarily contain tasks in the categories Code, Documentation, and Quality Assurance. While any issue is a valid task, mentors have -- as much as possible -- tried to mark issues by difficulty level.
-
-* [NMatrix](http://github.com/SciRuby/nmatrix) Dense and sparse linear algebra library for the Ruby language, written in Ruby, C, and C++.
-* [Plotrb (30+ tasks)](https://github.com/SciRuby/plotrb/issues?state=open) Visualization tool based on Vega and D3.
-* [BioInterchange (3 issues)](https://github.com/BioInterchange/BioInterchange/issues) Generates interchangeable RDF from non-RDF data sources.
-* [biogems.info website (20 tasks)](https://github.com/pjotrp/biogems.info/issues?state=open) is a generated website that scapes information from rubygems.org, github etc. For one, we want to add functionality for SciRuby (see also http://biogems.info)
-* [biogem code generator (11 tasks)](https://github.com/helios/bioruby-gem/issues?state=open) Biogem builds on jeweler to generate Ruby gems for bioinformatics 
-* [BioRuby (16 tasks)](https://github.com/bioruby/bioruby/issues?state=open) BioRuby project
-* [bio-table (18 tasks)](https://github.com/pjotrp/bioruby-table/issues?state=open): Swiss army knife of tabulated data; transforming/filtering tab/csv
-* [bio-logger (2 tasks)](https://github.com/pjotrp/bioruby-logger-plugin/issues?state=open): Bio-logger uses monkey-patching to add heaps of functionality to log4r
-* [Bio-Sequenceserver (37 issues](https://github.com/yannickwurm/sequenceserver/issues) Webserver for BLAST
-* [bio-sambamba (10 tasks)](https://github.com/lomereiter/sambamba-bindings/issues?state=open): help to create Ruby bindings to the Sambamba library (processing SAM/BAM files that are commonly used to store aligned nucleotide sequences); requires basic C++ knowledge
-
-## Tasks not listed in issue trackers
+## Highlighted Tasks by Category (Examples for GCI Application)
 
 ### Code Tasks
 * Get all YARV-compatible gems in the SciRuby umbrella project (especially Statsample, NMatrix, Distribution, Minimization, Integration, Plotrb, Rubyvis, PubliSci, etc.) working together. Right now, dependency conflicts exist, particularly surrounding NArray and Ruby/GSL. We have versions of both of these gems (gsl-nmatrix and narray-nmatrix) which work with NMatrix, but they need to be listed as dependencies in place of the old versions.
@@ -54,3 +40,17 @@ These primarily contain tasks in the categories Code, Documentation, and Quality
  * **Preparation:** Devise a plotrb API for applying a stylesheet to plots.
  * **Screen plots:** Devise a stylesheet for screen plots which can be applied with the API.
  * **Print plots:** Devise a stylesheet for print plots which can be applied with the API.
+
+## Issue trackers which have tasks listed
+These primarily contain tasks in the categories Code, Documentation, and Quality Assurance. While any issue is a valid task, mentors have -- as much as possible -- tried to mark issues by difficulty level.
+
+* [NMatrix](http://github.com/SciRuby/nmatrix) Dense and sparse linear algebra library for the Ruby language, written in Ruby, C, and C++.
+* [Plotrb (30+ tasks)](https://github.com/SciRuby/plotrb/issues?state=open) Visualization tool based on Vega and D3.
+* [BioInterchange (3 issues)](https://github.com/BioInterchange/BioInterchange/issues) Generates interchangeable RDF from non-RDF data sources.
+* [biogems.info website (20 tasks)](https://github.com/pjotrp/biogems.info/issues?state=open) is a generated website that scapes information from rubygems.org, github etc. For one, we want to add functionality for SciRuby (see also http://biogems.info)
+* [biogem code generator (11 tasks)](https://github.com/helios/bioruby-gem/issues?state=open) Biogem builds on jeweler to generate Ruby gems for bioinformatics 
+* [BioRuby (16 tasks)](https://github.com/bioruby/bioruby/issues?state=open) BioRuby project
+* [bio-table (18 tasks)](https://github.com/pjotrp/bioruby-table/issues?state=open): Swiss army knife of tabulated data; transforming/filtering tab/csv
+* [bio-logger (2 tasks)](https://github.com/pjotrp/bioruby-logger-plugin/issues?state=open): Bio-logger uses monkey-patching to add heaps of functionality to log4r
+* [Bio-Sequenceserver (37 issues](https://github.com/yannickwurm/sequenceserver/issues) Webserver for BLAST
+* [bio-sambamba (10 tasks)](https://github.com/lomereiter/sambamba-bindings/issues?state=open): help to create Ruby bindings to the Sambamba library (processing SAM/BAM files that are commonly used to store aligned nucleotide sequences); requires basic C++ knowledge
