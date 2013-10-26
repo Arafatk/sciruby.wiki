@@ -14,7 +14,7 @@ These primarily contain tasks in the categories Code, Documentation, and Quality
 * [bio-table (18 tasks)](https://github.com/pjotrp/bioruby-table/issues?state=open): Swiss army knife of tabulated data; transforming/filtering tab/csv
 * [bio-logger (2 tasks)](https://github.com/pjotrp/bioruby-logger-plugin/issues?state=open): Bio-logger uses monkey-patching to add heaps of functionality to log4r
 * [Bio-Sequenceserver (37 issues](https://github.com/yannickwurm/sequenceserver/issues) Webserver for BLAST
-* [bio-sambamba (10 tasks)](https://github.com/lomereiter/sambamba-bindings/issues?state=open): help to create Ruby FFI bindings to the Sambamba library (processing SAM/BAM files that are commonly used to store aligned nucleotide sequences)
+* [bio-sambamba (10 tasks)](https://github.com/lomereiter/sambamba-bindings/issues?state=open): help to create Ruby bindings to the Sambamba library (processing SAM/BAM files that are commonly used to store aligned nucleotide sequences); requires basic C++ knowledge
 
 ## Tasks not listed in issue trackers
 
