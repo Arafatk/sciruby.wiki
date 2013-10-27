@@ -31,6 +31,7 @@
  * See the _research_ task above on researching Cucumber and other test frameworks prior to embarking on one of these tasks.
  * Each existing spec file rewritten counts as a single task (**13 files/tasks in total**).
 * Find a bug in any SciRuby project and write a spec which demonstrates the bug. Send a pull request. The spec should be written [as outlined in NMatrix issue #150](https://github.com/SciRuby/nmatrix/issues/150), and according to the _research_ task mentioned above. The mentor for this task depends upon where you find the bug.
+* [Enable RDF validation](https://github.com/SciRuby/publisci/issues/9) in PubliSci, and ensure that all test outputs are still valid. Report any validation errors to the gem's [issue tracker](https://github.com/SciRuby/publisci/issues)
 * Stress tests for NMatrix code.  NMatrix has a lot of back-and-forth between ruby and C++ code, and this sometimes leads to subtle bugs (for example, bugs that only happen when garbage collection runs at a particular time) that aren't caught by the unit tests because they only show up on long-running or complex programs. Pick a functionality and write stress tests that perform that function many times, on huge matrices, etc. Try to break things in unusual ways. (Keep these separate from normal unit tests so that the long-running tests don't get run with every commit.)
 
 ### User Interface
