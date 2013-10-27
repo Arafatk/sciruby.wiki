@@ -59,4 +59,4 @@ _Note: you may notice many of the projects here have the prefix `bio-`. This ref
 * [bio-logger (2 tasks)](https://github.com/pjotrp/bioruby-logger-plugin/issues?state=open): Bio-logger uses monkey-patching to add heaps of functionality to log4r
 * [Bio-Sequenceserver (37 issues)](https://github.com/yannickwurm/sequenceserver/issues) Webserver for BLAST
 * [bio-sambamba (10 tasks)](https://github.com/lomereiter/sambamba-bindings/issues?state=open): help to create Ruby bindings to the Sambamba library (processing SAM/BAM files that are commonly used to store aligned nucleotide sequences); requires basic C++ knowledge
-* [PubliSci (12+ tasks)](https://github.com/SciRuby/publisci/issues) Use RDF and the Semantic Web to publish scientific data and results
+* [PubliSci (12 issues)](https://github.com/SciRuby/publisci/issues) Use RDF and the Semantic Web to publish scientific data and results
