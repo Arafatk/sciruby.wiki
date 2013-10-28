@@ -32,7 +32,7 @@ As with GSoC, our organization admins will be John Woods (from SciRuby) and Pjot
 * John Woods is finishing his Ph.D. in Cell & Molecular Biology (Bioinformatics) at the University of Texas. He studied Computer Science at Virginia Tech. John will mentor for NMatrix, SciRuby, and Plotrb tasks.
 * Pjotr Prins will mentor for BioRuby projects.
 * Colin Fuller is a Postdoctoral Fellow in Biochemistry at Stanford University. He will mentor for NMatrix and Plotrb.
-* Raoul JP Bonnal will mentor for ruby-band, biogems and BioRuby projetcs.
+* Raoul JP Bonnal will mentor for ruby-band, biogem code generator and BioRuby projetcs.
 
 We have taken extra steps to ensure that our project has female mentors who can also serve as role models, all of whom are extremely cool people (exactly the type that high school girls will look up to). We think female mentorship is especially important for persuading young women to participate in open source, science, and software engineering generally.
 
