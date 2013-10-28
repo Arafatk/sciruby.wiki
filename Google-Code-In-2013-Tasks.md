@@ -2,6 +2,8 @@
 
 ## Example Tasks Grouped by Category
 
+A global description of tasks is given here. To zoom in on specifics go to the project page and check the issue list. 
+
 ### Code Tasks
 * Get all YARV-compatible gems in the SciRuby umbrella project (especially Statsample, NMatrix, Distribution, Minimization, Integration, Plotrb, Rubyvis, PubliSci, etc.) working together. Right now, dependency conflicts exist, particularly surrounding NArray and Ruby/GSL. We have versions of both of these gems (gsl-nmatrix and narray-nmatrix) which work with NMatrix, but they need to be listed as dependencies in place of the old versions.
  * Switch the Distribution, Integration, and Minimization gems to work with `gsl-nmatrix` instead of `gsl` (YARV only). These must be done before Statsample can be changed over, as Statsample depends upon these. Each of the three counts as one task (**three tasks total**). John Woods and David MacMahon will mentor for these tasks.
@@ -9,6 +11,7 @@
 * Cross-list all SciRuby gems as biogems, so they'll be listed on biogems.info. (Don't rename them with the `bio-` extension.) We need to work on the biogem code generator but also on the main site http://biogems.info to better integrate the two community. Raoul JP Bonnal and Pjotr Prins will mentor for this task.
 * Fix [NMatrix issue #151](https://github.com/SciRuby/nmatrix/issues/151), by getting NMatrix to *start* compiling with the latest version of LLVM. This task actually involves no C or C++; there's a bug in `extconf.rb` which prevents it from finding the correct compiler version. NMatrix can't compile without certain C++0x and C++11 extensions, and so a more-recent-than-default compiler must be available. It works fine with G++ v4.7, but seems to have problems with LLVM. (This task does not mean NMatrix has to compile properly with the most recent version of LLVM. There may be separate issues that need to be resolved. Your task is only to make sure that the `extconf.rb` can find the correct compiler.)
 * Create a PubliSci Writer for Plotrb. This would allow easy plotting for any of PubliSci's input formats, and any other data formatted with the [DataCube](http://www.w3.org/TR/vocab-data-cube/) RDF vocabulary. [CubeViz](http://aksw.org/Projects/CubeViz.html), another DataCube visualization tool, shows the potential for RDF based plotting, but is much more difficult to set up than Ruby and the SciRuby gems. See [PubliSci issue #6](https://github.com/SciRuby/publisci/issues/6) for more information.
+* Other SciRuby/BioRuby software projects and gems have coding tasks too (such as for bio-table and bio-loggger). Check the issue trackers listed below.
 
 ### Documentation & Training
 * Create a git repository template for an empty Ruby gem to supplement the instructions [listed below](https://github.com/SciRuby/sciruby/wiki/Google-Code-In-2013-Tasks#in-this-wiki). It should also follow the SciRuby gem inclusion draft guidelines.
@@ -19,6 +22,7 @@
  * Dependent Task: Write instructions for creating a Ruby gem with a Java extension. Use Ruby-Band as your model.
 * Create video instructions (kind of like a [Railscast](http://railscasts.com/)) on how to install NMatrix and its dependencies (e.g., ATLAS). The instructions have already been compiled [in the NMatrix wiki](http://github.com/SciRuby/nmatrix/wiki). You just need to try them out yourself and walk people through it on different systems. If you need access to a Linux machine or something similar, you can ask the mentors. Anna Belak can mentor for this task.
 * Create a video tutorial on how to create a biogem/scigem, setting up the development environment, create the first scaffold, add extension like engine, database, tests. Commit new code and share it on GitHub, then release it on Rubygems.org
+* Other SciRuby/BioRuby software projects and gems have documentation tasks too. Check the individual issue trackers listed below.
 
 ### Outreach & Research
 * Find an answer to [this StackOverflow question about the `volatile` keyword in C++](http://stackoverflow.com/questions/19169694/when-is-it-necessary-to-declare-volatile-values-in-ruby-c-extensions). Colin Fuller will mentor for this question.
@@ -35,6 +39,7 @@
 * Find a bug in any SciRuby project and write a spec which demonstrates the bug. Send a pull request. The spec should be written [as outlined in NMatrix issue #150](https://github.com/SciRuby/nmatrix/issues/150), and according to the _research_ task mentioned above. The mentor for this task depends upon where you find the bug.
 * [Enable RDF validation](https://github.com/SciRuby/publisci/issues/9) in PubliSci, and ensure that all test outputs are still valid. Report any validation errors to the gem's [issue tracker](https://github.com/SciRuby/publisci/issues)
 * Stress tests for NMatrix code.  NMatrix has a lot of back-and-forth between ruby and C++ code, and this sometimes leads to subtle bugs (for example, bugs that only happen when garbage collection runs at a particular time) that aren't caught by the unit tests because they only show up on long-running or complex programs. Pick a functionality and write stress tests that perform that function many times, on huge matrices, etc. Try to break things in unusual ways. (Keep these separate from normal unit tests so that the long-running tests don't get run with every commit.)
+* Other SciRuby/BioRuby software projects and gems have testing tasks too. Check the issue trackers listed below.
 
 ### User Interface
 * Create a new gem called `plotrb-ui`, and using the Rubyvis-based `SciRuby::Plotter` module in the old SciRuby gem as a model, try to create a very simple GUI for Plotrb. Basically, when people edit a plotrb file, the plot should update. Believe it or not, this is a pretty simple task — most of the work is already done in Plotter. If you don't want to create the gem structure, talk to John Woods, and he'll do it for you or show you how.
@@ -62,3 +67,4 @@ _Note: you may notice many of the projects here have the prefix `bio-`. This ref
 * [Bio-Sequenceserver (37 issues)](https://github.com/yannickwurm/sequenceserver/issues) Webserver for BLAST
 * [bio-sambamba (10 tasks)](https://github.com/lomereiter/sambamba-bindings/issues?state=open): help to create Ruby bindings to the Sambamba library (processing SAM/BAM files that are commonly used to store aligned nucleotide sequences); requires basic C++ knowledge
 * [PubliSci (12 issues)](https://github.com/SciRuby/publisci/issues) Use RDF and the Semantic Web to publish scientific data and results
+* One of the tasks listed in the biogems.info website generator is for collating this issue and task information from github in one page. In next year's GSoC and Code-in other projects may benefit from such a tool.
