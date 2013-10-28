@@ -47,7 +47,7 @@
  * **Print plots:** Devise a stylesheet for print plots which can be applied with the API.
 
 ## Issue trackers which have tasks listed
-These primarily contain tasks in the categories Code, Documentation, and Quality Assurance. While any issue is a valid task, mentors have -- as much as possible -- tried to mark issues by difficulty level.
+These primarily contain tasks in the categories Code, Documentation, and Quality Assurance. While any issue is a valid task for code-in, mentors have -- as much as possible -- tried to mark issues by difficulty level (newbie, intermediate, experienced)
 
 _Note: you may notice many of the projects here have the prefix `bio-`. This refers to [Biogems](http://www.biogems.info/) and does not mean they are exclusively biological packages._
 
