@@ -69,5 +69,5 @@ _Note: you may notice many of the projects here have the prefix `bio-`. This ref
 * [Sambamba 12 tasks](https://github.com/lomereiter/sambamba/issues?page=1&state=open): D programming tasks for the sambamba bioinformatics tool
 * [BioD (5 tasks)](https://github.com/biod/BioD/issues): D programming tasks for Bioinformatics
 * [PubliSci (15 tasks)](https://github.com/SciRuby/publisci/issues) Use RDF and the Semantic Web to publish scientific data and results
-* [Once-only (15 tasks)](https://github.com/pjotrp/once-only/issues): Ruby controller for submitting jobs to compute clusters (PBS) and the GRID
+* [Once-only (8 tasks)](https://github.com/pjotrp/once-only/issues): Ruby controller for submitting jobs to compute clusters (PBS) and the GRID
 * One of the tasks listed in the biogems.info website generator is for collating this issue and task information from github in one page. In next year's GSoC and Code-in other projects may benefit from such a tool.
