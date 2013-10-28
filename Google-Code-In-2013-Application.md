@@ -27,13 +27,14 @@ Ruby is our primary language, but we also have some tasks that involve Java, C, 
 As with GSoC, our organization admins will be John Woods (from SciRuby) and Pjotr Prins (from both BioRuby and SciRuby). We have commitments that the following people will mentor:
 * Anna Belak is a Materials Science and Engineering Ph.D. candidate at the University of Michigan (B.S., Physics from Virginia Tech). She will mentor for research, documentation, and some C and C++ tasks, and will provide mentorship for female GCI students.
 * Alexandra (Alex) Emly is a Materials Science and Engineering Ph.D. candidate at the University of Michigan (where she also received her B.S. in MSE). She will mentor for research, documentation, and some C and C++ tasks, and will provide mentorship for female GCI students.
-* Wan Zuhao will mentor for Plotrb tasks. He was a GSoC student this year, and wrote the Plotrb gem.
-* Will Strinz will mentor for PubliSci tasks. Like Zuhao, he was a GSoC student this year; he wrote PubliSci, a semantic web and RDF publishing tool for Ruby.
-* John Woods is finishing his Ph.D. in Cell & Molecular Biology (Bioinformatics) at the University of Texas. He studied Computer Science at Virginia Tech. John will mentor for NMatrix, SciRuby, and Plotrb tasks.
-* Pjotr Prins will mentor for BioRuby projects.
+* Wan Zuhao (former GSoC student) will mentor for Plotrb tasks. He was a GSoC student this year, and wrote the Plotrb gem.
+* Will Strinz (former GSoC student) will mentor for PubliSci tasks. Like Zuhao, he was a GSoC student this year; he wrote PubliSci, a semantic web and RDF publishing tool for Ruby.
+* John Woods (GSoC org admin) is finishing his Ph.D. in Cell & Molecular Biology (Bioinformatics) at the University of Texas. He studied Computer Science at Virginia Tech. John will mentor for NMatrix, SciRuby, and Plotrb tasks.
+* Pjotr Prins (GSoC org admin) will mentor for BioRuby projects.
 * Colin Fuller is a Postdoctoral Fellow in Biochemistry at Stanford University. He will mentor for NMatrix and Plotrb.
-* Raoul JP Bonnal will mentor for ruby-band, biogem code generator and BioRuby projetcs.
-* Alberto Arrigoni will mentor for ruby-band, he is a PhD student at the University of Milan Bicocca
+* Raoul JP Bonnal (GSoc mentor) will mentor for ruby-band, biogem code generator and BioRuby projetcs.
+* Alberto Arrigoni, former GSoC student, will mentor for ruby-band, he is a PhD student at the University of Milan Bicocca
+* Artem Tarasov (former GSoC student) will mentor sambamba and BioD projects
 
 We have taken extra steps to ensure that our project has female mentors who can also serve as role models, all of whom are extremely cool people (exactly the type that high school girls will look up to). We think female mentorship is especially important for persuading young women to participate in open source, science, and software engineering generally.
 
