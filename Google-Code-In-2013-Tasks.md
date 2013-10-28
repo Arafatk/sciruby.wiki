@@ -58,7 +58,7 @@ _Note: you may notice many of the projects here have the prefix `bio-`. This ref
 
 * [NMatrix](http://github.com/SciRuby/nmatrix) Dense and sparse linear algebra library for the Ruby language, written in Ruby, C, and C++.
 * [Plotrb (30+ tasks)](https://github.com/SciRuby/plotrb/issues?state=open) Visualization tool based on Vega and D3.
-* [BioInterchange (3 issues)](https://github.com/BioInterchange/BioInterchange/issues) Generates interchangeable RDF from non-RDF data sources.
+* [BioInterchange (3 tasks)](https://github.com/BioInterchange/BioInterchange/issues) Generates interchangeable RDF from non-RDF data sources.
 * [biogems.info website (20 tasks)](https://github.com/pjotrp/biogems.info/issues?state=open) is a generated website that scapes information from rubygems.org, github etc. For one, we want to add functionality for SciRuby (see also http://biogems.info)
 * [biogem code generator (11 tasks)](https://github.com/helios/bioruby-gem/issues?state=open) Biogem builds on jeweler to generate Ruby gems for bioinformatics 
 * [BioRuby (16 tasks)](https://github.com/bioruby/bioruby/issues?state=open) BioRuby project
@@ -66,5 +66,6 @@ _Note: you may notice many of the projects here have the prefix `bio-`. This ref
 * [bio-logger (2 tasks)](https://github.com/pjotrp/bioruby-logger-plugin/issues?state=open): Bio-logger uses monkey-patching to add heaps of functionality to log4r
 * [Bio-Sequenceserver (37 issues)](https://github.com/yannickwurm/sequenceserver/issues) Webserver for BLAST
 * [bio-sambamba (10 tasks)](https://github.com/lomereiter/sambamba-bindings/issues?state=open): help to create Ruby bindings to the Sambamba library (processing SAM/BAM files that are commonly used to store aligned nucleotide sequences); requires basic C++ knowledge
-* [PubliSci (12 issues)](https://github.com/SciRuby/publisci/issues) Use RDF and the Semantic Web to publish scientific data and results
+* [BioD (5 tasks)](https://github.com/biod/BioD/issues): D programming tasks for Bioinformatics
+* [PubliSci (15 tasks)](https://github.com/SciRuby/publisci/issues) Use RDF and the Semantic Web to publish scientific data and results
 * One of the tasks listed in the biogems.info website generator is for collating this issue and task information from github in one page. In next year's GSoC and Code-in other projects may benefit from such a tool.
