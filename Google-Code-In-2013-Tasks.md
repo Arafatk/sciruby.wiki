@@ -2,7 +2,7 @@
 
 ## Example Tasks Grouped by Category
 
-A global description of tasks is given here. To zoom in on specifics go to the project page and check the issue list. 
+A global description of tasks is given here. To zoom in on specifics go to the project page and check the issue list. An list of included projects with links to their tasks can be found at the bottom of this page.
 
 ### Code Tasks
 * Get all YARV-compatible gems in the SciRuby umbrella project (especially Statsample, NMatrix, Distribution, Minimization, Integration, Plotrb, Rubyvis, PubliSci, etc.) working together. Right now, dependency conflicts exist, particularly surrounding NArray and Ruby/GSL. We have versions of both of these gems (gsl-nmatrix and narray-nmatrix) which work with NMatrix, but they need to be listed as dependencies in place of the old versions.
