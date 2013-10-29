@@ -53,8 +53,9 @@ These directorships shall be nominated and appointed (by two-thirds vote of the 
 
 1. The Directors are authorized to establish accounts for the organization, raise funds, and spend on behalf of the organization. They shall be responsible for ensuring the organization files and pays taxes, if appropriate.
 2. The Directors shall determine the licensing for SciRuby and other intellectual property of the organization, within the boundaries established in Article II.
-3. The Directors shall set policy and procedures for the organization on issues not discussed in these bylaws.
-4. The Directors shall not be paid by the organization in their capacity as Directors.
+3. The Directors shall protect the intellectual property of the organization.
+4. The Directors shall set policy and procedures for the organization on issues not discussed in these bylaws.
+5. The Directors shall not be paid by the organization in their capacity as Directors.
 
 ## Article IV. Membership
 
