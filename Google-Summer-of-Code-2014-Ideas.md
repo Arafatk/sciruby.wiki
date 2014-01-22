@@ -24,38 +24,29 @@ NMatrix is SciRuby's numerical matrix core, implementing dense matrices as well 
 - **Sparse improvements.** The "new" Yale matrices used by NMatrix, which store diagonals (zero and non-zero) separately from non-diagonal non-zeros, are inefficient for matrices that are taller than they are wide. One way to address the problem would be to introduce an alternate "old" Yale storage. Another would be to allow matrices to be stored and operated on transposed. The goal, overall, is to be able to produce efficient Yale/sparse vectors regardless of the vectors' orientation.
 
 ## SciRuby::Dataframe (provisional name)
-- Mentors: Carlos Agarie (@agarie), Claudio Bustos(@clbustos), Max Makarochkin (@mac-r), John Prince (@jtprince)
-- SciRuby::Dataframe will be an implementation of a concept similar to Pandas (http://pandas.pydata.org/pandas-docs/dev/), made in Python. It's a library that will provide containers -- Dataframes, tabular structures like data.frame in R and Series, for 1-dimensional data -- usable by more powerful data analysis packages.
+- Mentors: Carlos Agarie (@agarie), Claudio Bustos(@clbustos), John Prince (@jtprince)
+- SciRuby::Dataframe will be an implementation of a concept similar to Pandas
+(http://pandas.pydata.org/pandas-docs/dev/), which provides (Dataframes, tabular structures like data.frame in R and Series, for 1-dimensional data) usable by more powerful data analysis packages.
 - Some requirements:
- - Have some simple statistics built-in (maybe by having statsample as a dependency): averages, quartiles, standard deviation, etc.
- - Be *really* easy to plot. For example, a user should be able to plot a histogram from a Series object with only one method call, maybe two, without having to do conversions or anything else.
- - Easily receive and interpret data from a CSV file (or any delimeter separated value file), transforming it into a Dataframe with something as simple as `SciRuby::Dataframe.csv("data.csv")` or similar. Can use a simpler parser, e.g. stdlib's CSV module, for now, but will eventually need a faster one.
- - Chunk processing of CSV files. The lazy enumerators in Ruby 2.0 can be useful for this, or we might need a new parser.
- - Be able to add/remove columns and do operations on rows or columns.
- - Have labeled columns and indexed rows. This means that the underlying data structure (wrapping NMatrices and NVectors) will need to store some metadata.
- - Use NMatrix/NVector for data storage. This also implies that we can use the NMatrix::IO module.
+ - Have some simple statistics built-in (statsample as a dependency): averages, quartiles, standard deviation, median, etc.
+ - Be *really* easy to plot. For example, a user should be able to plot a histogram from a Series object with only one method call, maybe two, without much hassle. Integration with Plotrb (see below) would be great.
+ - Easily receive and interpret data from a CSV file (or any delimeter separated value file), transforming it into a Dataframe with something as simple as `SciRuby::Dataframe.csv("data.csv")`. This would be a wrapper around Ruby's `CSV` class. Also, chunk processing of CSV files will be necessary. The `faster_csv` gem implements this.
+ - Be able to add/remove columns and do operations on rows or columns. For simple operations, this should be very very easy by using NMatrix's referenced slices.
+ - Have labeled columns and indexed rows. This means that the underlying data structure (NMatrix wrapper) will need to store some metadata.
+ - Use NMatrix for data storage. This also implies that we can use the NMatrix::IO module.
 - As some of the requirements of this project depend on others (visualization, statistics, etc), the most important part is to design and develop it in such a way for its API to be easy to use for new users (e.g. scientists without much programming background) but extensible enough for other projects to use it.
-- There are various projects that can be based on this one -- e.g. you can design and develop a CSV engine with most of the features that R/Pandas have or you can build an implementation of Dataframe/Series that uses NMatrix/NVector in a very efficient way, etc. If you have an idea, talk to us on the mailing list or on IRC.
 - Inspired by Pandas and [Statsample::Dataset](https://github.com/SciRuby/statsample/blob/master/lib/statsample/dataset.rb).
 
 ## Plotrb
 - Mentors: John Woods (@mohawkjohn), Raoul J.P. Bonnal, Pjotr Prins, Wan Zuhao
 - [D3](http://d3js.org/) is an incredible interactive data visualisation library written in Javascript that runs in a browser.
 
-## Statsample and Distribution
-Statsample is an essential scientific library which brings statistical functions to Ruby. Currently, it depends upon Ruby/GSL, which conflicts with NMatrix. To bring it up to spec, it needs to require the [SciRuby fork of rb-gsl](http://github.com/SciRuby/rb-gsl) instead. There has been some talk of removing support for Ruby versions prior to 1.9.3. Additionally, but no less importantly, a student could work on implementing Generalized Linear Models (GLM) and Time Series Analysis. Lastly, Statsample depends upon [Distribution](http://github.com/SciRuby/distribution), which makes available statistical distribution functions for users of MRI (in pure Ruby and through GSL) and JRuby. Many of these functions remain unimplemented, or need a JRuby or GSL or pure Ruby version written.
+## Statsample, Distribution
 - Mentors: Claudio Bustos (@clbustos), John Woods for statistical distributions (@mohawkjohn)
+- Statsample is an essential scientific library which brings statistical functions to Ruby. Currently, it depends upon Ruby/GSL, which conflicts with NMatrix. To bring it up to spec, it needs to require the [SciRuby fork of rb-gsl](http://github.com/SciRuby/rb-gsl) instead. Lastly, Statsample depends upon [Distribution](http://github.com/SciRuby/distribution), which makes available statistical distribution functions for users of MRI (in pure Ruby and through GSL) and JRuby. Many of these functions remain unimplemented, or need a JRuby or GSL or pure Ruby version written.
+- There were two projects last year which became statsample extensions (as gems), [statsample-timeseries](https://github.com/SciRuby/statsample-timeseries) and [statsample-glm](https://github.com/SciRuby/statsample-glm).
 
 ## Minimization and Integration
 Minimization and Integration are two SciRuby modules which are used by Claudio Bustos' statsample gem. For Minimization, students would research and suggest additional minimization methods, develop tests, and improve documentation. For Integration, students would implement additional numerical integration methods and add support for solving various types of (ordinary and/or partial) differential equations. We need to be explicit about the imprecisions and performance of each method, so benchmarks will be necessary. As always, the student is expected to write tests and document code. There has been some talk of removing support for Ruby versions earlier than 1.9.3 for both Integration and Minimization.
 - Mentors: Claudio Bustos (@clbustos), John Woods (@mohawkjohn)
 - **Standardized minimization framework.** Right now, Minimization is pure Ruby. There are additional minimization algorithms in GSL and probably in Java which can be used in Ruby. It'd be great to have a standardized framework so that pure Ruby functions can be used, or C functions if using MRI/YARV, or Java functions if using JRuby. Such a thing is already done for the Distribution gem, so that can be used as a model.
-
-## Create a Ruby wrapper for LEMON
-- Mentors: Carlos Agarie (@agarie), John Prince (@jtprince)
-- From their site: "LEMON stands for Library for Efficient Modeling and Optimization in Networks. It is a C++ template library providing efficient implementations of common data structures and algorithms with focus on combinatorial optimization tasks connected mainly with graphs and networks."
-- The major hurdle will be to decide if we should use the original API, resulting in a tiny layer of C code to connect Ruby to LEMON, or if it (or parts of it) should be redesigned to have a more "Ruby-like feeling".
-- http://lemon.cs.elte.hu/pub/doc/1.2.3/annotated.html
-- This would be a great chance to learn more about Ruby's C API. Some experience with graphical models will be useful.
-- This library would allow us to create probabilistic graphical models with SciRuby (using statsample and distribution).
-- Related technologies and theories: MRI C API, wrapping external libraries, C/C++, graph theory.
