@@ -27,12 +27,18 @@ Students will be required to keep their code on Github and contribute to discuss
 By creating community that they feel a part of we hope to retain performing students. Check our alumni response to see what they say on our website. We have invited our students from GSoC 2013 back to participate as mentors this year, and plan to repeat that next year. Tracking our former students, we are convinced that even if students do not become long term contributors to our project they do learn to work in FOSS and tend to continue with other OSS projects in line witheir GSoC work.
 
 ### If you are a small or new organization applying to GSoC, please list a larger, established GSoC organization or a Googler that can vouch for you here.
-The Open Bioinformatics Foundation (OBF) failed to get into GSoC last year, after 3 successful years training 12 students. We took in 3 of their experienced mentors. Their quality and drive helped us succeed and suggests that the OBF trains mentors well. Aprotim Sanyal is a Googler who can vouch for SciRuby's co-lead, John Woods. The JRuby organization can also vouch for SciRuby.
+The Open Bioinformatics Foundation (OBF) failed to get into GSoC last year, after three successful years training twelve students. We took in three of their experienced mentors. Their wisdom and drive helped us succeed and suggests that the OBF trains mentors well.
+
+Aprotim Sanyal is a Googler who can vouch for SciRuby's co-lead, John Woods.
+
+The JRuby organization can also vouch for SciRuby.
 
 ### If you chose "veteran" in the organization profile dropdown, please summarize your involvement and the successes and challenges of your participation. Please also list your pass/fail rate for each year.
 GSoC 2013 was a learning experience for SciRuby. We were extremely fortunate to benefit from the experience of a number of mentors from the OBF/BioRuby project, and with their experience, we selected four excellent students (all of whom passed, and all of whom produced useful Ruby gems now available through SciRuby).
 
-Our key challenge as a project is focusing on demonstrated needs in science. SciRuby is ultimately focused on infrastructure common to all science and engineering areas, and that has influenced our choice of project ideas this year which are drawn from linear algebra, statistical modeling, and lab notebooking. We will not be accepting projects which are speculative, and we will work more closely with our students to formulate designs prior to the coding start date.
+Our key challenge as a project is maximizing contributions to demonstrated needs in science. SciRuby is ultimately focused on infrastructure common to all science and engineering areas, and that has influenced our choice of project ideas this year — which are drawn from linear algebra, statistical modeling, and lab notebooking (UX/UI). We will not be accepting projects which are speculative, or even good projects that lack sufficient justification, and we will work more closely with our students to formulate designs prior to the coding start date.
+
+A second challenge involves publishing. Both of our project co-leads changed employment this year, and that has made it more difficult to find financial resources to publish papers — which are essentially already written. This year, we plan to provide students with additional direction and encouragement toward publishing their work.
 
 ### Is there anything else we should know or you'd like to tell us that doesn't fit anywhere else on the application?
 ?
