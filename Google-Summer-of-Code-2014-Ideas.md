@@ -12,7 +12,7 @@ In any case, if you feel your skills aren't enough for some project, please ask 
 
 Our number-one priority right now as an organization is **NMatrix**. Our number-two priority is most likely **Minimization**. We need both of these libraries for some more complicated statistical methods, some of which were actually written in pure Ruby in last year's Summer of Code; we want to speed up those methods, and to do so, we need a framework that can make use of pure C and Java facilities (which Minimization can't currently do).
 
-# Projects ideas
+# Project ideas
 
 ## NMatrix projects
 NMatrix is SciRuby's numerical matrix core, implementing dense matrices as well as two types of sparse (linked-list-based and Yale/CSR). NMatrix is a fairly new but well-established project which has received Summer-of-Code-like grants from both Brighter Planet and the Ruby Association (in other words, from Matz, who created Ruby). Those who contribute to NMatrix will likely eventually become authors of a jointly-published peer-reviewed science article on the library. Additionally, NMatrix is a good place to gain practical C and C++ experience, while also working to improve Ruby.
@@ -37,6 +37,12 @@ NMatrix is SciRuby's numerical matrix core, implementing dense matrices as well 
 - As some of the requirements of this project depend on others (visualization, statistics, etc), the most important part is to design and develop it in such a way for its API to be easy to use for new users (e.g. scientists without much programming background) but extensible enough for other projects to use it.
 - Inspired by Pandas and [Statsample::Dataset](https://github.com/SciRuby/statsample/blob/master/lib/statsample/dataset.rb).
 
+## Plotting with D3
+- Mentors: Pjotr Prins, Rob Syme, John Woods
+- D3 is an interactive plotting system for the browser. GSoC 2013 delivered static plotting through VEGA, a JSON style description of a figure. Having learnt from that project we want to create a more advanced system where Ruby generates JavaScript and JavaScript can be mixed with Ruby. The main challenge is to get from SciRuby data structures to D3 plots in the nicest possible way and still allow for the flexibility and interactivity that D3 allows.
+- Requirements: This is an advanced project that requires use of powerful Ruby paradigms and a deep understanding of D3
+- See also plotrb 
+  
 ## User Interface / User Experience Projects
 - Mentors: John Woods (@mohawkjohn), Wan Zuhao
 Ruby needs a science notebook and instant plotting solution. Two examples of such pieces of software are [iPython notebook](http://ipython.org/notebook.html) and [Mathematica](http://reference.wolfram.com/mathematica/tutorial/UsingANotebookInterface.html). Ruby already has useful plotting tools, including Plotrb and Rubyvis, the first of which was a GSoC 2013 project by Wan Zuhao. Both of Plotrb and Rubyvis produce publication-quality graphics. However, sometimes a researcher doesn't need publication quality; she needs a quick-and-dirty prototype. This is where interactive notebooks come in handy. Work on a Ruby notebook might also necessitate development of some additional plotting software, but is primarily a user interface and user experience project. This project is code named "Redbook."
@@ -50,3 +56,11 @@ Ruby needs a science notebook and instant plotting solution. Two examples of suc
 Minimization and Integration are two SciRuby modules which are used by Claudio Bustos' statsample gem. For Minimization, students would research and suggest additional minimization methods, develop tests, and improve documentation. For Integration, students would implement additional numerical integration methods and add support for solving various types of (ordinary and/or partial) differential equations. We need to be explicit about the imprecisions and performance of each method, so benchmarks will be necessary. As always, the student is expected to write tests and document code. There has been some talk of removing support for Ruby versions earlier than 1.9.3 for both Integration and Minimization.
 - Mentors: Claudio Bustos (@clbustos), John Woods (@mohawkjohn)
 - **Standardized minimization framework.** Right now, Minimization is pure Ruby. There are additional minimization algorithms in GSL and probably in Java which can be used in Ruby. It'd be great to have a standardized framework so that pure Ruby functions can be used, or C functions if using MRI/YARV, or Java functions if using JRuby. Such a thing is already done for the Distribution gem, so that can be used as a model.
+
+## Semantic web support for SciRuby
+- Mentors: Pjotr Prins, Toshiaki Katayama, Will Strinz, Mark Wilkinson, Jerven Bolleman 
+- Interactive scientific tools tend to manage complex state in RAM and allows persistence after an analysis session. One example for statistics is R and its environment. The downside of this approach is that the amount of data handled is limited by memory size of the machine. We propose to use a semantic web data store (a server or a linked library) as a generic backend for interactive data analysis and session persistence in interactive Ruby. The use of a flexible data store that allows complex objects and querying using [SPARQL](http://en.wikipedia.org/wiki/SPARQL) is appealing. Applications in scientific domains, such as bioinformatics, would especially be gratifying. The bioinformatics community is doing a lot of work integrating different data repositories. [Bio2RDF](http://bio2rdf.org/) contains a wide range of mapped identifiers and [SADI](http://sadiframework.org/content/getting-involved/what-is-a-sadi-service/), which is the service discovery for when data is put online. A list of activities can be found here. BioRuby and biogems contain a wide range of parsers and formatters which could be extended to support reading and writing RDF ([RDF](http://en.wikipedia.org/wiki/Resource_Description_Framework) is the standard of semantic web data). Having such functionality would make it easy for bioinformaticians to incorporate and expose RDF for flexible data queries.
+- Approach: We will visit all existing classes, parsers and formatters and decide which ones are most useful for RDF import/export. The student will tackle one transformer at a time, writing tests and adding a SPARQL end point for others to use. The student will also add SADI service discovery. We take bioinformatics as the applied domain, still the software should be generically useful for statistical data mining and discovery
+- Difficulty and needed skills: Average difficulty 
+- The student will need to have affinity with the semantic web and get to a decent level op Ruby programming. Probably includes meta-programming. 
+
