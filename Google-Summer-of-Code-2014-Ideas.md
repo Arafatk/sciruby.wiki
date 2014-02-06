@@ -47,7 +47,7 @@ This project requires some design and research (what solutions have already been
 ## SciRuby::Dataframe (provisional name)
 - Mentors: Carlos Agarie (@agarie), Claudio Bustos(@clbustos), John Prince (@jtprince)
 - SciRuby::Dataframe will be an implementation of a concept similar to Pandas
-(http://pandas.pydata.org/pandas-docs/dev/), which provides (Dataframes, tabular structures like data.frame in R and Series, for 1-dimensional data) usable by more powerful data analysis packages.
+(http://pandas.pydata.org/pandas-docs/dev/), which provides data structures usable by more powerful data analysis packages, like Dataframes (similar to R).
 - Some requirements:
  - Have some simple statistics built-in (statsample as a dependency): averages, quartiles, standard deviation, median, etc.
  - Be *really* easy to plot. For example, a user should be able to plot a histogram from a Series object with only one method call, maybe two, without much hassle. Integration with Plotrb (see below) would be great.
@@ -65,17 +65,22 @@ This project requires some design and research (what solutions have already been
 - See also plotrb 
   
 ## User Interface / User Experience Projects
-- Mentors: John Woods (@mohawkjohn), Wan Zuhao
-Ruby needs a science notebook and instant plotting solution. Two examples of such pieces of software are [iPython notebook](http://ipython.org/notebook.html) and [Mathematica](http://reference.wolfram.com/mathematica/tutorial/UsingANotebookInterface.html). Ruby already has useful plotting tools, including Plotrb and Rubyvis, the first of which was a GSoC 2013 project by Wan Zuhao. Both of Plotrb and Rubyvis produce publication-quality graphics. However, sometimes a researcher doesn't need publication quality; she needs a quick-and-dirty prototype. This is where interactive notebooks come in handy. Work on a Ruby notebook might also necessitate development of some additional plotting software, but is primarily a user interface and user experience project. This project is code named "Redbook."
+- Mentors: John Woods (@mohawkjohn), Wan Zuhao, Carlos Agarie (@agarie)
+
+Ruby needs a science notebook and instant plotting solution. Two examples of such pieces of software are [IPython notebook](http://ipython.org/notebook.html) and [Mathematica](http://reference.wolfram.com/mathematica/tutorial/UsingANotebookInterface.html). Ruby already has useful plotting tools, including Plotrb and Rubyvis, the first of which was a GSoC 2013 project by Wan Zuhao. Both of Plotrb and Rubyvis produce publication-quality graphics. However, sometimes a researcher doesn't need publication quality; she needs a quick-and-dirty prototype. This is where interactive notebooks come in handy. Work on a Ruby notebook might also necessitate development of some additional plotting software, but is primarily a user interface and user experience project. This project is code named "Redbook."
 
 ## Statistics Projects: Statsample, Distribution
 - Mentors: Claudio Bustos (@clbustos), John Woods for statistical distributions (@mohawkjohn)
-- Statsample is an essential scientific library which brings statistical functions to Ruby. Currently, it depends upon Ruby/GSL, which conflicts with NMatrix. To bring it up to spec, it needs to require the [SciRuby fork of rb-gsl](http://github.com/SciRuby/rb-gsl) instead. Lastly, Statsample depends upon [Distribution](http://github.com/SciRuby/distribution), which makes available statistical distribution functions for users of MRI (in pure Ruby and through GSL) and JRuby. Many of these functions remain unimplemented, or need a JRuby or GSL or pure Ruby version written.
-- There were two projects last year which became statsample extensions (as gems), [statsample-timeseries](https://github.com/SciRuby/statsample-timeseries) and [statsample-glm](https://github.com/SciRuby/statsample-glm).
+
+Statsample is an essential scientific library which brings statistical functions to Ruby. Currently, it depends upon Ruby/GSL, which conflicts with NMatrix. To bring it up to spec, it needs to require the [SciRuby fork of rb-gsl](http://github.com/SciRuby/rb-gsl) instead. Lastly, Statsample depends upon [Distribution](http://github.com/SciRuby/distribution), which makes available statistical distribution functions for users of MRI (in pure Ruby and through GSL) and JRuby. Many of these functions remain unimplemented, or need a JRuby or GSL or pure Ruby version written.
+
+There were two projects last year which became statsample extensions (as gems), [statsample-timeseries](https://github.com/SciRuby/statsample-timeseries) and [statsample-glm](https://github.com/SciRuby/statsample-glm).
 
 ## Minimization and Integration
+- Mentors: Claudio Bustos (@clbustos), John Woods (@mohawkjohn), Carlos Agarie (@agarie)
+
 Minimization and Integration are two SciRuby modules which are used by Claudio Bustos' statsample gem. For Minimization, students would research and suggest additional minimization methods, develop tests, and improve documentation. For Integration, students would implement additional numerical integration methods and add support for solving various types of (ordinary and/or partial) differential equations. We need to be explicit about the imprecisions and performance of each method, so benchmarks will be necessary. As always, the student is expected to write tests and document code. There has been some talk of removing support for Ruby versions earlier than 1.9.3 for both Integration and Minimization.
-- Mentors: Claudio Bustos (@clbustos), John Woods (@mohawkjohn)
+
 - **Standardized minimization framework.** Right now, Minimization is pure Ruby. There are additional minimization algorithms in GSL and probably in Java which can be used in Ruby. It'd be great to have a standardized framework so that pure Ruby functions can be used, or C functions if using MRI/YARV, or Java functions if using JRuby. Such a thing is already done for the Distribution gem, so that can be used as a model.
 
 ## Semantic web support for SciRuby
