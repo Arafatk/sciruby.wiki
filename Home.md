@@ -1,6 +1,6 @@
 If you want to get involved, please drop by our [mailing list](http://groups.google.com/group/sciruby-dev) or our IRC channel, #sciruby at `chat.freenode.net`. Please note that SciRuby and NMatrix require Ruby 1.9.2 or higher. Individual components may work with Ruby 1.8, but we may not be able to help you if you have trouble.
 
-Please take a look at the [[Google Summer of Code 2013 Ideas]] page if you want to participate.
+We're applying as a mentoring organization in [GSoC 2014](http://www.google-melange.com/gsoc/homepage/google/gsoc2014)! Please take a look at the [[Google Summer of Code 2014 Ideas]] page if you want to participate.
 
 If you want to know more about why we're developing SciRuby, read the [[The SciRuby Manifesto]]. You can also take a look at who are our main contributors in the [members page](https://github.com/SciRuby?tab=members).
 
