@@ -69,13 +69,6 @@ This project requires some design and research (what solutions have already been
 
 Ruby needs a science notebook and instant plotting solution. Two examples of such pieces of software are [IPython notebook](http://ipython.org/notebook.html) and [Mathematica](http://reference.wolfram.com/mathematica/tutorial/UsingANotebookInterface.html). Ruby already has useful plotting tools, including Plotrb and Rubyvis, the first of which was a GSoC 2013 project by Wan Zuhao. Both of Plotrb and Rubyvis produce publication-quality graphics. However, sometimes a researcher doesn't need publication quality; she needs a quick-and-dirty prototype. This is where interactive notebooks come in handy. Work on a Ruby notebook might also necessitate development of some additional plotting software, but is primarily a user interface and user experience project. This project is code named "Redbook."
 
-## Statistics Projects: Statsample, Distribution
-- Mentors: Claudio Bustos (@clbustos), John Woods for statistical distributions (@mohawkjohn)
-
-Statsample is an essential scientific library which brings statistical functions to Ruby. Currently, it depends upon Ruby/GSL, which conflicts with NMatrix. To bring it up to spec, it needs to require the [SciRuby fork of rb-gsl](http://github.com/SciRuby/rb-gsl) instead. Lastly, Statsample depends upon [Distribution](http://github.com/SciRuby/distribution), which makes available statistical distribution functions for users of MRI (in pure Ruby and through GSL) and JRuby. Many of these functions remain unimplemented, or need a JRuby or GSL or pure Ruby version written.
-
-There were two projects last year which became statsample extensions (as gems), [statsample-timeseries](https://github.com/SciRuby/statsample-timeseries) and [statsample-glm](https://github.com/SciRuby/statsample-glm).
-
 ## Minimization and Integration
 - Mentors: Claudio Bustos (@clbustos), John Woods (@mohawkjohn), Carlos Agarie (@agarie)
 
