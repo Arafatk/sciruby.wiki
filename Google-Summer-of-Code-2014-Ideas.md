@@ -87,7 +87,7 @@ Minimization and Integration are two SciRuby modules which are used by Claudio B
 - Tasks:
   - Start with building a generalized container interface to NMatrix
     - Provide an abstracted interface and semantic annotations, as well as a reference to the model object
-    - If a student is working on the SciRuby::Dataframe project, coordinate your efforts and build off of their work. If not, implement the basic functionality of the Dataframe object, and build off of that. 
+    - If a student is working on the SciRuby::Dataframe project, coordinate your efforts and build off of their work. If not, implement the basic functionality of the Dataframe class and add semantic annotations to it. 
   - Allow your container to read from dimensional RDF sources such as Datacube
     - requires both SPARQL queries to extract data and semantic annotations for the container
     - Must preserve information to allow transforms in both directions
