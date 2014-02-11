@@ -58,6 +58,11 @@ It may be that generating Ruby-Fortran foreign function interfaces (FFIs, not to
  - Have labeled columns and indexed rows. This means that the underlying data structure (NMatrix wrapper) will need to store some metadata.
  - Use NMatrix for data storage. This also implies that we can use the NMatrix::IO module.
 - As some of the requirements of this project depend on others (visualization, statistics, etc), the most important part is to design and develop it in such a way for its API to be easy to use for new users (e.g. scientists without much programming background) but extensible enough for other projects to use it.
+- Extension: Semantic Web input for SciRuby
+  - Add a facility for attaching semantic annotations to a DataFrame, as well as an interface to extract input from an RDF dataset.
+  - This could be done by one student, in addition to the above, or by a second student working on the Semantic Web project.
+  - Must fully preserve information; should be able to produce the original input data.
+  - Would likely require programmatic generation of SPARQL queries and a deliberate choice of input vocabularies
 - Inspired by Pandas and [Statsample::Dataset](https://github.com/SciRuby/statsample/blob/master/lib/statsample/dataset.rb).
 
 ## Plotting with D3
