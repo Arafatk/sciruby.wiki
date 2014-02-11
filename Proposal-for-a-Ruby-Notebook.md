@@ -19,6 +19,9 @@ As a backend for the project we suggest IPython which is currently opening up to
 * Improve integration with IPython, work with the IPython developers to improve the support for multiple languages
 * Extend the Ruby kernel in such a way that different languages can be used in the notebook (Similar to IPython magics). This would open up a whole world of possibilities (Access to computer algebra systems like octave/maxima, statistical language R, ...). This reflects the fact that scientific work usually involves a lot of different tools. We want to take the pragmatic approach and enable the use of existing tools in a Ruby environment.
 * Improve the plotting support and integrate nicely with the existing sciruby libraries
+* Improve the general user experience and ensure that a bundle of sciruby libraries + IRuby can be easily installed, to get new users quickly started. (Sciruby still has some rough edges here according to @minad).
+
+The technical aspects are probably very interesting and promise fast progress. However very important is also the general user experience and the better integration with existing scientific tools. A functional Ruby notebook with rich features could draw attention to the Sciruby project and also Ruby in general as a powerful language usable in science.
 
 ## Architecture
 
