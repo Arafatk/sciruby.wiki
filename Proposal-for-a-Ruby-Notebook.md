@@ -27,6 +27,8 @@ The technical aspects are probably very interesting and promise fast progress. H
 
 The IPython architecture is a client server architecture where the evaluating kernel is connected to the frontend by the 0MQ protocol. You can read about the protocol here: http://ipython.org/ipython-doc/dev/development/messaging.html. The current IRuby kernel implements this protocol partially.
 
+### Multi language support via a super-kernel
+
 For the multi-language integration it would probably make sense to create a super-kernel which performs dispatching to subkernels where each kernel handles one language. I proposed such a multi-language architecture at https://github.com/ipython/ipython/issues/4386. The IPython kernel implements multi-languages currently by itself (IPython magics), so maybe we could reuse it or use it as subkernel. The IJulia team decided not to support other languages at the current point.
 
 ~~~
@@ -34,3 +36,11 @@ For the multi-language integration it would probably make sense to create a supe
 Frontend <---0mq---> Super-Kernel <---0mq----> Ruby kernel
                                    \---0mq---> Maxima kernel, R kernel, ...
 ~~~
+
+### Variable passing between different kernels
+
+In a multi-kernel architecture we would obviously have the need to pass variables between the different kernels. For that we would probably have to extend the IPython protocol by which the super-kernel talks to the underlying sub-kernels.
+
+## Brainstorming by @minad
+
+Getting Ruby more usable for science is the general goal. I think the best progress can be made by using the existing great tools. We all love and create open source for exactly that reason. I also played a bit with Python <-> Ruby bridges which could integrate the worlds much better. However this might be very much out of the scope of this project. There are also great technical difficulties standing in the way, e.g. the many different Ruby and Python interpreters and their different APIs.
