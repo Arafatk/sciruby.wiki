@@ -47,6 +47,10 @@ A key goal of the Ruby notebook is improved plotting. You should expect to focus
 * http://www.gnuplot.info/
 * http://www.r-project.org/
 
+## Integration with external tools/frameworks
+
+It would be very nice to find ways to integrate Sciruby with other frameworks. The notebook is a single point where multiple systems can come together. Take a look at [[External software]] for a list of other open source projects.
+
 ## Brainstorming by @minad
 
 Getting Ruby more usable for science is the general goal. I think the best progress can be made by using the existing great tools. We all love and create open source for exactly that reason. @minad also played a bit with Python <-> Ruby bridges which could integrate the worlds much better. However this might be very much out of the scope of this project. There are also great technical difficulties standing in the way, e.g. the many different Ruby and Python interpreters and their different APIs.
