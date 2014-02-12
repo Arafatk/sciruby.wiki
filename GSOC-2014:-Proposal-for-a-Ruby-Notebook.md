@@ -41,7 +41,7 @@ Frontend <---0mq---> Super-Kernel <---0mq----> Ruby kernel
 
 In a multi-kernel architecture we would obviously have the need to pass variables between the different kernels. For that we would probably have to extend the IPython protocol by which the super-kernel talks to the underlying sub-kernels.
 
-### Plotting
+## Plotting
 
 A key goal of the Ruby notebook is improved plotting. You should expect to focus heavily on getting some kind of plotting software working in the notebook — whether that means gnuplot, Rubyvis, Plotrb, or even R. Check out the projects on the main Ideas page that relate to plotting for some more information.
 
