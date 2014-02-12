@@ -83,26 +83,26 @@ SOFA is a collection of subroutines that implement official IAU (International A
 
 The SOFA software license is a permissive license broadly similar to the 4-clause BSD license. That means that though it is probably open source, it is likely that it is not GPL compatible.
 
-### IPython
+### [IPython](http://ipython.org/)
 
 IPython implements a Python notebook for the webbrowser. They are currently moving to a multi language architecture and we can probably use it as a basis for our Ruby notebook.
 
 * http://ipython.org/
 * https://github.com/minad/iruby
 
-### Sage
+### [Sage](http://www.sagemath.org/)
 
 Sage is a powerful opensource CAS
 
 * http://www.sagemath.org/
 
-### GNU Octave
+### [GNU Octave](https://www.gnu.org/software/octave/)
 
 Opensource Matlab clone
 
 * https://www.gnu.org/software/octave/
 
-### Mathis
+### [Mathics](http://www.mathics.org/)
 
 Opensource Mathematica clone
 
