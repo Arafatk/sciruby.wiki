@@ -9,9 +9,6 @@ Ruby needs a science notebook with integrated plotting. Two examples of such pie
 
 Ruby already has useful plotting tools, including Plotrb (GSoC 2013 by Wan Zuhao) and Rubyvis. Both produce publication-quality graphics. Integration of the graphics in an interactive notebook would be a very powerful tool for researchers. Work on a Ruby notebook might also necessitate development or extension of some plotting software.
 
-* https://github.com/clbustos/rubyvis
-* https://github.com/zuhao/plotrb
-
 As a backend for the project we suggest IPython which is currently opening up to support more languages which is already shown by the IRuby or IJulia kernels.  However there is still a lot of improvement also on the IPython backend.
 
 ## Goals of the project
@@ -44,6 +41,11 @@ In a multi-kernel architecture we would obviously have the need to pass variable
 ## Plotting
 
 A key goal of the Ruby notebook is improved plotting. You should expect to focus heavily on getting some kind of plotting software working in the notebook — whether that means gnuplot, Rubyvis, Plotrb, or even R. Check out the projects on the main Ideas page that relate to plotting for some more information.
+
+* https://github.com/clbustos/rubyvis
+* https://github.com/zuhao/plotrb
+* http://www.gnuplot.info/
+* http://www.r-project.org/
 
 ## Brainstorming by @minad
 
