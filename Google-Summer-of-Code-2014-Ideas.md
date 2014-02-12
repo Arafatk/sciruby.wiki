@@ -16,7 +16,7 @@ Our number-one priority right now as an organization is **NMatrix**. Our number-
 
 ## NMatrix projects
 NMatrix is SciRuby's numerical matrix core, implementing dense matrices as well as two types of sparse (linked-list-based and Yale/CSR). NMatrix is a fairly new but well-established project which has received Summer-of-Code-like grants from both Brighter Planet and the Ruby Association (in other words, from Matz, who created Ruby). Those who contribute to NMatrix will likely eventually become authors of a jointly-published peer-reviewed science article on the library. Additionally, NMatrix is a good place to gain practical C and C++ experience, while also working to improve Ruby.
-- Mentors: John Woods (@mohawkjohn), Anna Belak, Colin Fuller (@cjfuller)
+- Mentors: John Woods (@mohawkjohn), Anna Belak (@aabelak), Colin Fuller (@cjfuller)
 
 NMatrix currently relies on ATLAS/CBLAS/CLAPACK and standard LAPACK for several of its linear algebra operations. In some cases, native versions of the functions are implemented, so that the libraries are not required. There are quite a number of areas for growth in terms of the capabilities of NMatrix here.
 
@@ -47,7 +47,7 @@ This project requires some design and research (what solutions have already been
 It may be that generating Ruby-Fortran foreign function interfaces (FFIs, not to be confused with the FFI above) is hard and takes the whole summer. If so, so be it; but if in proposing the project you find that it's relatively easy, the following is suggested: create an autogenerator. Does this require use of `f2c`, which translates Fortran code to C? Or can it be as simple as `require_fortran "source.f"`? If you apply for GSoC with this project idea, please expect to write some sample code in your application and explain in detail how you plan to make it work.
 
 ## SciRuby::Dataframe (provisional name)
-- Mentors: Carlos Agarie (@agarie), Claudio Bustos(@clbustos), John Prince (@jtprince)
+- Mentors: Carlos Agarie (@agarie), Claudio Bustos (@clbustos), John Prince (@jtprince)
 - SciRuby::Dataframe will be an implementation of a concept similar to Pandas
 (http://pandas.pydata.org/pandas-docs/dev/), which provides data structures usable by more powerful data analysis packages, like Dataframes (similar to R).
 - Some requirements:
@@ -66,15 +66,14 @@ It may be that generating Ruby-Fortran foreign function interfaces (FFIs, not to
 - Inspired by Pandas and [Statsample::Dataset](https://github.com/SciRuby/statsample/blob/master/lib/statsample/dataset.rb).
 
 ## Plotting with D3
-- Mentors: Pjotr Prins, Rob Syme, John Woods
-- D3 is an interactive plotting system for the browser. GSoC 2013 delivered static plotting through VEGA, a JSON style description of a figure. Having learnt from that project we want to create a more advanced system where Ruby generates JavaScript and JavaScript can be mixed with Ruby. The main challenge is to get from SciRuby data structures to D3 plots in the nicest possible way and still allow for the flexibility and interactivity that D3 allows.
-- Requirements: This is an advanced project that requires use of powerful Ruby paradigms and a deep understanding of D3
-- See also plotrb 
+- Mentors: Pjotr Prins (@pjotrp), Rob Syme, John Woods (@mohawkjohn), Anna Belak (@aabelak)
+- D3 is an interactive plotting system for the browser. GSoC 2013 delivered static plotting through VEGA, a JSON style description of a figure. Having learnt from that project we want to create a more advanced system where Ruby generates JavaScript and JavaScript can be mixed with Ruby. The main challenge is to get from SciRuby data structures to D3 plots in the nicest possible way and still allow for the flexibility and interactivity that D3 allows. Last year, a student created Plotrb, which uses D3 via the Vega plotting language; this year, we want to take it a step farther.
+- Requirements: You should be comfortable with Ruby metaprogramming concepts, or should be prepared to learn them during the application process. You should also teach yourself Protovis and D3 during the application process, and expect to understand how other pieces of plotting software work.
   
 ## User Interface: Ruby notebook
 - Mentors: John Woods (@mohawkjohn), Wan Zuhao, Carlos Agarie (@agarie)
 
-Ruby needs a science notebook and instant plotting solution. Two examples of such pieces of software are [IPython notebook](http://ipython.org/notebook.html) and [Mathematica](http://reference.wolfram.com/mathematica/tutorial/UsingANotebookInterface.html). Ruby already has useful plotting tools, including Plotrb and Rubyvis, the first of which was a GSoC 2013 project by Wan Zuhao. Both of Plotrb and Rubyvis produce publication-quality graphics. However, sometimes a researcher doesn't need publication quality; she needs a quick-and-dirty prototype. This is where interactive notebooks come in handy. Work on a Ruby notebook might also necessitate development of some additional plotting software, but is primarily a user interface and user experience project. This project is code named "Redbook."
+Ruby needs a science notebook and instant plotting solution. Two examples of such pieces of software are [IPython notebook](http://ipython.org/notebook.html) and [Mathematica](http://reference.wolfram.com/mathematica/tutorial/UsingANotebookInterface.html). Ruby already has useful plotting tools, including Plotrb and Rubyvis, the first of which was a GSoC 2013 project by Wan Zuhao. Both Plotrb and Rubyvis produce publication-quality graphics. However, sometimes a researcher doesn't need publication quality; she needs a quick-and-dirty prototype. This is where interactive notebooks come in handy. Work on a Ruby notebook might also necessitate development of some additional plotting software, but is primarily a user interface and user experience project. This project is code named "Redbook."
 
 See [[GSOC 2014: Proposal for a Ruby Notebook]] by @minad for a more detailed description of this idea.
 
