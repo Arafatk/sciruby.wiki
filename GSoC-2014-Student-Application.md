@@ -1,0 +1,23 @@
+This document is currently a *proposal*. It has not been finalized.
+
+1. Contact information. Please provide your email address, GitHub username, and approximate physical location.
+
+1. Why do you like Ruby, and why do you want to work on SciRuby?
+
+1. What do you like about science and why? What area do you like best?
+
+1. Describe your experience with the following: Ruby, C, C++, other languages.
+
+1. Describe your educational background (school, degree plan, major, past degrees, research area, etc.).
+
+1. Have you offered any pull requests for SciRuby or contributed in other ways? Please provide links, if possible. Past contributions are not essential, but are highly recommended.
+
+1. What other commitments do you have this summer aside from GSoC? What obstacles do you foresee this summer as far as contributing the full forty hours per week during the GSoC period?
+
+1. Please propose a project you would like to work on. Successful proposals will require advanced planning, communication with the project administrators and mentors, and likely a great deal of research on specific methods for achieving your project goals (e.g., what algorithms will you use? What frameworks?). A good place to start is the [Ideas Page](https://github.com/SciRuby/sciruby/wiki/Google-Summer-of-Code-2014-Ideas). You should also consider lurking on our IRC channel (#sciruby on FreeNode). Participation in the listserv is strongly recommended.
+
+1. Please provide a specific timeline for your project from application period until pencils-down. What benchmarks will you set for yourself? The greater the detail on this question and the previous, the better.
+
+1. What are your hobbies, aside from coding? Tell us a little about yourself that isn't reflected in the rest of the application questions. What do you want to do with your life (if you have any idea)?
+
+1. What else do you think we should have asked but didn't? Propose a question of your own and answer it here.
