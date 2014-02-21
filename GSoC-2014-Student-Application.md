@@ -18,8 +18,10 @@ This document is currently a *proposal*. It has not been finalized.
 
 1. Please provide a **specific timeline** for your project from application period until pencils-down. What benchmarks will you set for yourself? The greater the detail on this question and the previous, the better.
 
+1. What is one long-term vision for something you'd like scientific software to be able to do.  Think big picture, not necessarily short-term realistic.
+
 1. What are your hobbies, aside from coding? **Tell us a little about yourself** that isn't reflected in the rest of your application. What do you want to do with your life (if you have any idea)?
 
 1. What else do you think we should have asked but didn't? **Propose a question of your own and answer it here.**
 
-1. **Bonus question:** How do we get more women interested in open source software development and science?
+1. **Bonus question:** One aim of the SciRuby foundation is to increase diversity in open source science software development.  How do we get more women interested in open source software development and science?
