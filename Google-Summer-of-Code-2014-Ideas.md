@@ -73,7 +73,7 @@ It may be that generating Ruby-Fortran foreign function interfaces (FFIs, not to
 - Requirements: You should be comfortable with Ruby metaprogramming concepts, or should be prepared to learn them during the application process. You should also teach yourself Protovis and D3 during the application process, and expect to understand how other pieces of plotting software work.
   
 ## User Interface: Ruby notebook
-- Mentors: John Woods (@mohawkjohn), Wan Zuhao, Carlos Agarie (@agarie)
+- Mentors: Daniel Mendler (@minad), Anna Belak (@aabelak), Alex Emly
 
 Ruby needs a science notebook and instant plotting solution. Two examples of such pieces of software are [IPython notebook](http://ipython.org/notebook.html) and [Mathematica](http://reference.wolfram.com/mathematica/tutorial/UsingANotebookInterface.html). Ruby already has useful plotting tools, including Plotrb and Rubyvis, the first of which was a GSoC 2013 project by Wan Zuhao. Both Plotrb and Rubyvis produce publication-quality graphics. However, sometimes a researcher doesn't need publication quality; she needs a quick-and-dirty prototype. This is where interactive notebooks come in handy. Work on a Ruby notebook might also necessitate development of some additional plotting software, but is primarily a user interface and user experience project. This project is code named "Redbook."
 
