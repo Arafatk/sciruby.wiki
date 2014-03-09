@@ -1,5 +1,3 @@
-This document is currently a *proposal*. It has not been finalized.
-
 1. **Contact information.** Please provide your email address, GitHub username, and approximate physical location.
 
 1. Why do you like Ruby, and why do you want to work on SciRuby?
