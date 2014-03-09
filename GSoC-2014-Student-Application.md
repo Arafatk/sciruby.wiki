@@ -8,7 +8,7 @@ This document is currently a *proposal*. It has not been finalized.
 
 1. Describe your **experience** with the following: Ruby, C, C++, other languages.
 
-1. Describe your **educational background** (school, degree plan, major, past degrees, research area, etc.).
+1. Describe your **educational background** (school, degree plan, major, past degrees, research area, publications, etc.).
 
 1. Have you offered any pull requests for SciRuby or contributed in other ways? **Please provide links**, if possible. Past contributions are not essential, but are highly recommended.
 
