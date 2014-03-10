@@ -61,10 +61,12 @@ It may be that generating Ruby-Fortran foreign function interfaces (FFIs, not to
  - Use NMatrix for data storage. This also implies that we can use the NMatrix::IO module.
 - As some of the requirements of this project depend on others (visualization, statistics, etc), the most important part is to design and develop it in such a way for its API to be easy to use for new users (e.g. scientists without much programming background) but extensible enough for other projects to use it.
 - Extension: Semantic Web input for SciRuby
-  - Add a facility for attaching semantic annotations to a DataFrame, as well as an interface to extract input from an RDF dataset.
-  - This could be done by one student, in addition to the above, or by a second student working on the Semantic Web project.
-  - Must fully preserve information; should be able to produce the original input data.
-  - Would likely require programmatic generation of SPARQL queries and a deliberate choice of input vocabularies
+  - This extension is intended to make information in a DataFrame object easily shareable shareable and reusable in a range of environments. Adding the ability to read in semantically annotated datasets would open up a range of data sources to the various SciRuby tools. By maintaining semantic information during any operations performed on the DataFrame, the data inside could be easily shared with a variety of libraries, languages, and machine agents.
+  - This project would involve working in collaboration with the student developing the main DataFrame project to implement basic functionality, then branching off to add additional Semantic Web Features.
+  - Requirements:
+    - Add a facility for attaching semantic annotations to a DataFrame, as well as an interface to extract input from an RDF dataset.
+    - Must fully preserve information; should be able to produce the original input data.
+    - Would likely require programmatic generation of SPARQL queries and a deliberate choice of input vocabularies
 - Inspired by Pandas and [Statsample::Dataset](https://github.com/SciRuby/statsample/blob/master/lib/statsample/dataset.rb).
 
 ## Plotting with D3
