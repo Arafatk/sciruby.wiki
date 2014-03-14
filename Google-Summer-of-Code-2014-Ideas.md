@@ -14,7 +14,7 @@ In any case, if you feel your skills aren't enough for some project, please ask 
 
 Our number-one priority right now as an organization is **NMatrix**. Our number-two priority is most likely **Minimization**. We need both of these libraries for some more complicated statistical methods, some of which were actually written in pure Ruby in last year's Summer of Code; we want to speed up those methods, and to do so, we need a framework that can make use of pure C and Java facilities (which Minimization can't currently do).
 
-## Read this before you commit any patches
+## Read this before you commit your first patches
 
 Most of the  main SciRuby’s landing page on Github holds the stable version of SciRuby gems but developers and contributors should work on the very latest (bleeding edge) repositories in order to make sure that changes can be committed without conflict arising. 
 
