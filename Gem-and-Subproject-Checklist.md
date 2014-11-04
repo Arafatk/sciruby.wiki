@@ -7,7 +7,7 @@ Your subproject or gem:
   * 0.1.0 for the initial beta release
   * the suffix `.rc?` for release candidates (e.g., 0.1.0.rc1 for the first beta release candidate)
   * 1.0.0 will be the initial full release
-* Must be licensed under BSD 2-clause, MIT license, public domain, or compatible. *We strongly recommend using BSD 2-clause* for consistency. Other licenses may be considered. GPL is not permissible.
+* Must be licensed under BSD 3-clause, MIT license, public domain, or compatible. *We strongly recommend using BSD 3-clause* for consistency. Other licenses may be considered. GPL is not permissible.
 * Should support RDoc for documentation. YARD is also acceptable, but we note that RDoc is YARD-compatible.
 * The readme ([see example](https://github.com/SciRuby/nmatrix/blob/master/README.rdoc))
  * Should be in RDoc format
