@@ -37,7 +37,7 @@ In addition to the discussion in the previous idea, NMatrix should have the abil
 A related project is the writing of eigen3 and boost interfaces for NMatrix, though these are lower priority than adapting NMatrix to ATLAS. Another option is the Intel Math Kernel Library. Work in these areas would likely depend upon the **F2RB** project discussed further down the page, or perhaps FFI.
 
 
-## Visualization
+## Visualization Projects
 - Mentors: Pjotr Prins (@pjotrp), John Woods (@mohawkjohn)
 - Over the past few Google Summers of Code, a number of prototype visualization libraries have been developed by or contributed to by students — such as Nyaplot and Plotrb, both created by students, and Rubyvis. None of these are complete, but all of them have some nice features. Much work remains to be done in making these plotting tools useful for a wide array of visualization types.
 - Requirements: You should be comfortable with Ruby metaprogramming concepts, or should be prepared to learn them during the application process. You should also teach yourself about how Protovis and D3 work during the application process, and expect to understand how other pieces of plotting software function.
