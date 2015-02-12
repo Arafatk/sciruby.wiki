@@ -36,6 +36,10 @@ In addition to the discussion in the previous idea, NMatrix should have the abil
 
 A related project is the writing of eigen3 and boost interfaces for NMatrix, though these are lower priority than adapting NMatrix to ATLAS. Another option is the Intel Math Kernel Library. Work in these areas would likely depend upon the **F2RB** project discussed further down the page, or perhaps FFI.
 
+### Ruby/GSL gem
+- Mentors: John Woods (@mohawkjohn)
+- SciRuby has its own fork of [GSL](https://github.com/SciRuby/rb-gsl) which provides NMatrix compatibility (in lieu of NArray). Unfortunately, it's in need of some clean-up. While this is not in-and-of-itself an entire GSoC project, it could easily be combined with components of other projects.
+- Requirements: You should be comfortable with C and be willing to learn Ruby, or vice-versa.
 
 ## Visualization projects
 
@@ -47,6 +51,7 @@ A related project is the writing of eigen3 and boost interfaces for NMatrix, tho
 ### Gnuplot gem update
 - Mentors: John Woods (@mohawkjohn)
 - There's a timeless Ruby Gnuplot gem which was written several years ago, but it's fallen behind Gnuplot's innovation curve. It'd be great to provide a more robust Ruby Gnuplot, which among other things produces plots which can be updated in real-time by --- for example --- a pair of ZeroMQ publish–subscribe sockets. While @mohawkjohn has been working on [just such a project](http://github.com/WVU-ASEL/ruby_gnuplot/), his version consists mainly of hacks which make the old Gnuplot gem work with live updates. It'd be better to redesign Ruby Gnuplot from the ground up. This gem is an ideal Summer of Code project because it's only a few hundred lines of code, but does an effective job of leveraging an extremely robust plotting tool.
+- Requirements: You should be comfortable with Ruby, and have some familiarity with meta-programming. Familiarity with Gnuplot is a plus. If you work on this project, you may get to work with @mohawkjohn on some space applications; he's currently writing some basic visualization tools for spacecraft guidance, navigation, and control.
   
 ## User Interface: IRuby notebook and integration with other scientific tools
 - Mentors: Daniel Mendler (@minad)
