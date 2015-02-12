@@ -38,9 +38,15 @@ A related project is the writing of eigen3 and boost interfaces for NMatrix, tho
 
 
 ## Visualization projects
+
+### Ruby native visualization tools
 - Mentors: Pjotr Prins (@pjotrp), John Woods (@mohawkjohn)
 - Over the past few Google Summers of Code, a number of prototype visualization libraries have been developed by or contributed to by students — such as Nyaplot and Plotrb, both created by students, and Rubyvis. None of these are complete, but all of them have some nice features. Much work remains to be done in making these plotting tools useful for a wide array of visualization types.
 - Requirements: You should be comfortable with Ruby metaprogramming concepts, or should be prepared to learn them during the application process. You should also teach yourself about how Protovis and D3 work during the application process, and expect to understand how other pieces of plotting software function.
+
+### Gnuplot gem update
+- Mentors: John Woods (@mohawkjohn)
+- There's a timeless Ruby Gnuplot gem which was written several years ago, but it's fallen behind Gnuplot's innovation curve. It'd be great to provide a more robust Ruby Gnuplot, which among other things produces plots which can be updated in real-time by --- for example --- a pair of ZeroMQ publish–subscribe sockets. While @mohawkjohn has been working on [just such a project](http://github.com/WVU-ASEL/ruby_gnuplot/), his version consists mainly of hacks which make the old Gnuplot gem work with live updates. It'd be better to redesign Ruby Gnuplot from the ground up. This gem is an ideal Summer of Code project because it's only a few hundred lines of code, but does an effective job of leveraging an extremely robust plotting tool.
   
 ## User Interface: IRuby notebook and integration with other scientific tools
 - Mentors: Daniel Mendler (@minad)
