@@ -28,8 +28,12 @@ NMatrix is SciRuby's numerical matrix core, implementing dense matrices as well 
 
 NMatrix currently relies on ATLAS/CBLAS/CLAPACK and standard LAPACK for several of its linear algebra operations. In some cases, native versions of the functions are implemented, so that the libraries are not required. There are quite a number of areas for growth in terms of the capabilities of NMatrix here.
 
-### Abstraction of ATLAS/CBLAS/CLAPACK into a separate gem.
+### Abstraction of ATLAS/CBLAS/CLAPACK or OpenBLAS into a separate gem.
 Right now, NMatrix is able to do some math natively, in C, and some by linking to ATLAS/CBLAS/CLAPACK. This can cause problems because some systems are not ATLAS compatible, or have different flavors of LAPACK. NMatrix core should have as few dependencies as possible, and a separate gem (nmatrix-atlas) should be constructed which enables ATLAS extensions to work.
+
+Another possibility is to have an external gem that interfaces NMatrix with OpenBLAS, an easier to install implementation of BLAS that also includes LAPACK.
+
+- Mentors: Carlos Agarie (@agarie)
 
 ### Ability to interface with external libraries beyond ATLAS.
 In addition to the discussion in the previous idea, NMatrix should have the ability to leverage other libraries that might be installed, such as eigen3, or maybe even boost (`nmatrix-eigen3`, `nmatrix-boost`, and perhaps `nmatrix-gsl`). NMatrix should be able to switch seamlessly between them. One important design question to think about when applying: _How does NMatrix choose which library to use if all three implement a given function?_ For example, if eigen3 and atlas both have matrix multiplication, which one should be used?
