@@ -98,3 +98,12 @@ In our first GSoC year, it was impractical for us to expect applicants to have c
 
 We also encourage potential applicants to participate in Google Group communications _rather than emailing mentors privately_. The goal is to eliminate appearances of favoritism and to allow students to collaborate with one another on their applications. Accepted students have often gotten some of their best ideas from other discussions that have involved other applicants. Students who are unwilling to collaborate with others are generally not seen as a good fit for our community.
 
+### What will you do to encourage your accepted students to stick with the project after Google Summer of Code concludes?
+
+One of the hardest parts of running a volunteer-based project is ensuring continued participation. It is particularly difficult &mdash; psychologically speaking &mdash; to enable students to find intrinsic motivations to participate once they have been provided with an extrinsic motivation (money).
+
+As such, we never treat the money as the carrot, nor the withholding of money as the stick; the reward is the experience. If students enjoy their time with us, they are likely to come back in the future and provide contributions &mdash; or they participate in other projects. If they have negative experiences, we may never see them again. Avoiding misunderstandings on the application (such as with students who have other time commitments) is one way to avoid creating unpleasant experiences.
+
+### Is there anything else we should know or you'd like to tell us that doesn't fit anywhere else on the application?
+
+?
