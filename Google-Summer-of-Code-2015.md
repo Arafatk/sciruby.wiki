@@ -57,3 +57,44 @@ http://sciruby.com/blog
 ### Facebook URL
 
 http://facebook.com/sciruby
+
+### If you chose "veteran" in the checkbox, please summarize your involvement in Google Summer of Code and the successes and challenges of your participation. Please also list your pass/fail rate for each year.
+
+SciRuby has participated for the last two years in Google Summer of Code; each year we have had four students, and none have failed.
+
+Our key challenge has been finding individuals from underrepresented groups (particularly women and gender nonconforming) to participate. Our approach last year was to increase underrepresented student participation by providing role models in the form of female mentors &mdash; and while we found a number of female scientists and engineers who agreed to serve as mentors, none of them stuck around for the whole summer. We had one female student this last year, who represented our organization at the Mentor Summit, but our general approach for encouraging members of underrepresented groups to participate in our project have proved ineffective.
+
+One area where we have had success &mdash; and which we plan to continue &mdash; is in discouraging male contributors from creating a hostile environment. One particularly effective strategy was the inclusion of a [bonus question](https://github.com/SciRuby/sciruby/wiki/GSoC-2014-Student-Application), "One aim of the SciRuby Project is to increase diversity in open source science software development. How do we get more women interested in open source software development and science?" in our student application. (This year, we plan to refine the question to be more inclusive of other gender identities.)
+
+The responses to this question were diverse. A very small number (1 or 2) made sarcastic remarks; and we communicated to these applicants that these remarks were inappropriate, and explained why. A number of applicants provided insightful responses &mdash; and at least two of these were accepted for our project. The question served both as a way of weeding out those who would unapologetically create a hostile atmosphere for other students and as a strategy for evaluating students' ability to answer difficult questions (often in a second language). (Incidentally, we found that the non-native English speakers performed just as well on this question as the native English speakers.)
+
+While we have no miracle approach for improving our outcomes with underrepresented groups, we plan to &mdash; at the very least &mdash; continue to ask questions which help us to gauge the inclusiveness of those we welcome into our community.
+
+### Why is your organization applying to participate in Google Summer of Code 2015? What do you hope to gain by participating?
+
+Our organization consists mostly of working scientists, who are frequently more focused on their own research than on contributing to scientific computing infrastructure. Scientists tend to write one-off code for their research &mdash; code which will never, or can never, be used for any other projects. We don't expect that every community member will contribute code, but we like to provide an outlet for those who want to.
+
+<b>Google Summer of Code acts as a catalyst for both student and non-student contributors.</b> By seeking out occasional contributors and convincing them to commit to mentoring students, we transform our occasional contributors into regular contributors. Most mentors stick around between summers. Interestingly, some of our most promising (likely) applicants for this summer appear to be students who we were not able to accept in the past.
+
+### How many potential mentors do you have for this year's program? What criteria did you use to select them?
+
+We have at least four mentors for this year's program. Our strategy for selecting mentors is simply to ask &mdash; either with emails to our Google Group or by inquiring individually &mdash; and this has proved surprisingly effective. We have never left a student without a mentor, and we haven't had any problematic mentors (mentors who totally dropped the ball). As previously mentioned, we have had difficulties in retaining mentors who were not male; however, we believe this retention problem is the result of asking female scientists who are either not really programmers at all or not Ruby programmers.
+
+### What is your plan for dealing with disappearing students?
+
+So far, disappearing students has not been a problem for our organization. We have had some cases where there was friction between students and mentors, and have worked quickly to limit communication between those. Another problem has been that some students have failed to meet our requirements of weekly blog entries. In general, we've found that rather than having a short checklist of requirements where every item must be met, it is beneficial to expect students to meet *most* of a slightly longer checklist of requirements (coding, of course, is always an absolute requirement). Students may thus work independently and don't feel overly controlled.
+
+The other problem we've had is with students who have said, incorrectly, that they don't have other commitments during the GSoC period. We have handled these on a case-by-case basis, but our plan for this year is to ask more specific questions about time commitments on the application. Instead of writing, "Do you have other commitments?" we might pose it as, "How many classes are you taking?" or "Do you have family vacation planned?" This reformulation enables us to avoid potentially difficult situations and ensure that the playing field is totally level for our applicants.
+
+### What is your plan for dealing with disappearing mentors?
+
+Our plan has always been to ensure that we have more than one mentor lined up for each project. We expect our mentors to provide a minimum level of investment &mdash; such as providing a write-up of a couple of ideas on our ideas page &mdash; and those who do not provide that investment are not assigned students. We would rather accept fewer students than assign students to absentee mentors, and we have given some slots away for both of the last two years. So far, this strategy has proved successful, and we have never lost a primary mentor mid-summer.
+
+### What steps will you take to encourage students to interact with your project's community before and during the program?
+
+Included on our student requirement checklist are (1) Google Group participation, (2) blogging, and (3) IRC participation. This year we will require students to join the Google Group, and ask them to blog every week; but if they do not, we will accept vocal and thoughtful participation in the Google Group and IRC channel as alternatives.
+
+In our first GSoC year, it was impractical for us to expect applicants to have contributed to SciRuby before. **This year, we will require prior contributions &mdash; at least one pull request containing code,** with documentation pull requests as bonuses. Greater consideration will be given to students who participated consistently for many months over those who show up closer to the application period.
+
+We also encourage potential applicants to participate in Google Group communications _rather than emailing mentors privately_. The goal is to eliminate appearances of favoritism and to allow students to collaborate with one another on their applications. Accepted students have often gotten some of their best ideas from other discussions that have involved other applicants. Students who are unwilling to collaborate with others are generally not seen as a good fit for our community.
+
