@@ -59,5 +59,6 @@ A related project is the writing of eigen3 and boost interfaces for NMatrix, tho
   
 ## User Interface: IRuby notebook and integration with other scientific tools
 - Mentors: Daniel Mendler (@minad)
+- The IRuby system needs to be improved in stability, ease of installation and integration with all the other scientific Ruby tools. IPython 3 is coming soon and this will also be a major change for different language kernels like IRuby. There will be protocol changes etc. The integration will also improve which makes other languages first class citizens in IPython.
 
-Needs information filled in.
+Needs more information filled in.
