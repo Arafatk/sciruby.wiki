@@ -23,24 +23,22 @@ Try reading [Finding The SciRuby Development Repositories on Github](https://thi
 # Project ideas
 
 ## NMatrix projects
+
 NMatrix is SciRuby's numerical matrix core, implementing dense matrices as well as two types of sparse (linked-list-based and Yale/CSR). NMatrix is a fairly well-established project which has received Summer-of-Code-like grants from both Brighter Planet and the Ruby Association (in other words, from Matz, who created Ruby). Those who contribute to NMatrix will likely eventually become authors of a jointly-published peer-reviewed science article on the library. Additionally, NMatrix is a good place to gain practical C and C++ experience, while also working to improve Ruby.
-- Mentors: John Woods (@mohawkjohn), Colin Fuller (@cjfuller)
 
 NMatrix currently relies on ATLAS/CBLAS/CLAPACK and standard LAPACK for several of its linear algebra operations. In some cases, native versions of the functions are implemented, so that the libraries are not required. There are quite a number of areas for growth in terms of the capabilities of NMatrix here.
 
 ### Abstraction of ATLAS/CBLAS/CLAPACK or OpenBLAS into a separate gem.
-Right now, NMatrix is able to do some math natively, in C, and some by linking to ATLAS/CBLAS/CLAPACK. This can cause problems because some systems are not ATLAS compatible, or have different flavors of LAPACK. NMatrix core should have as few dependencies as possible, and a separate gem (nmatrix-atlas) should be constructed which enables ATLAS extensions to work.
-
-Another possibility is to have an external gem that interfaces NMatrix with OpenBLAS, an easier to install implementation of BLAS that also includes LAPACK.
-
-- Mentors: Carlos Agarie (@agarie)
+- Mentors: John Woods (@mohawkjohn), Carlos Agarie (@agarie), Colin Fuller (@cjfuller)
+- Right now, NMatrix is able to do some math natively, in C, and some by linking to ATLAS/CBLAS/CLAPACK. This can cause problems because some systems are not ATLAS compatible, or have different flavors of LAPACK. NMatrix core should have as few dependencies as possible, and a separate gem (nmatrix-atlas) should be constructed which enables ATLAS extensions to work.
+- Another possibility is to have an external gem that interfaces NMatrix with OpenBLAS, an easier to install implementation of BLAS that also includes LAPACK.
 
 ### Ability to interface with external libraries beyond ATLAS.
-In addition to the discussion in the previous idea, NMatrix should have the ability to leverage other libraries that might be installed, such as eigen3, or maybe even boost (`nmatrix-eigen3`, `nmatrix-boost`, and perhaps `nmatrix-gsl`). NMatrix should be able to switch seamlessly between them. One important design question to think about when applying: _How does NMatrix choose which library to use if all three implement a given function?_ For example, if eigen3 and atlas both have matrix multiplication, which one should be used?
+- Mentors: John Woods (@mohawkjohn), Colin Fuller (@cjfuller)
+- In addition to the discussion in the previous idea, NMatrix should have the ability to leverage other libraries that might be installed, such as eigen3, or maybe even boost (`nmatrix-eigen3`, `nmatrix-boost`, and perhaps `nmatrix-gsl`). NMatrix should be able to switch seamlessly between them. One important design question to think about when applying: _How does NMatrix choose which library to use if all three implement a given function?_ For example, if eigen3 and atlas both have matrix multiplication, which one should be used?
+- A related project is the writing of eigen3 and boost interfaces for NMatrix, though these are lower priority than adapting NMatrix to ATLAS. Another option is the Intel Math Kernel Library. Work in these areas would likely depend upon the **F2RB** project discussed further down the page, or perhaps FFI.
 
-A related project is the writing of eigen3 and boost interfaces for NMatrix, though these are lower priority than adapting NMatrix to ATLAS. Another option is the Intel Math Kernel Library. Work in these areas would likely depend upon the **F2RB** project discussed further down the page, or perhaps FFI.
-
-### Ruby/GSL gem
+### Ruby/GSL gem updates
 - Mentors: John Woods (@mohawkjohn)
 - SciRuby has its own fork of [GSL](https://github.com/SciRuby/rb-gsl) which provides NMatrix compatibility (in lieu of NArray). Unfortunately, it's in need of some clean-up. While this is not in-and-of-itself an entire GSoC project, it could easily be combined with components of other projects.
 - Requirements: You should be comfortable with C and be willing to learn Ruby, or vice-versa.
@@ -54,11 +52,10 @@ A related project is the writing of eigen3 and boost interfaces for NMatrix, tho
 
 ### Gnuplot gem update
 - Mentors: John Woods (@mohawkjohn)
-- There's a timeless Ruby Gnuplot gem which was written several years ago, but it's fallen behind Gnuplot's innovation curve. It'd be great to provide a more robust Ruby Gnuplot, which among other things produces plots which can be updated in real-time by --- for example --- a pair of ZeroMQ publish–subscribe sockets. While @mohawkjohn has been working on [just such a project](http://github.com/WVU-ASEL/ruby_gnuplot/), his version consists mainly of hacks which make the old Gnuplot gem work with live updates. It'd be better to redesign Ruby Gnuplot from the ground up. This gem is an ideal Summer of Code project because it's only a few hundred lines of code, but does an effective job of leveraging an extremely robust plotting tool.
-- Requirements: You should be comfortable with Ruby, and have some familiarity with meta-programming. Familiarity with Gnuplot is a plus. If you work on this project, you may get to work with @mohawkjohn on some space applications; he's currently writing some basic visualization tools for spacecraft guidance, navigation, and control.
+- There's a timeless Ruby Gnuplot gem which was written several years ago, but it's fallen behind Gnuplot's innovation curve. It'd be great to provide a more robust Ruby Gnuplot, which among other things produces plots which can be updated in real-time by --- for example --- a pair of ZeroMQ publish–subscribe sockets. While @mohawkjohn has been working on [just such a project](http://github.com/WVU-ASEL/ruby_gnuplot/), his version consists mainly of hacks which make the old Gnuplot gem work with live updates. @jtprince has also created [an add-on which supports multiplotting](https://github.com/princelab/gnuplot-multiplot). It'd be better to redesign Ruby Gnuplot from the ground up. This gem is an ideal Summer of Code project because it's only a few hundred lines of code, but does an effective job of leveraging an extremely robust plotting tool.
+- Requirements: You should be comfortable with Ruby and have some familiarity with meta-programming. Familiarity with Gnuplot is a plus, but you can learn it easily during the application period. If you work on this project, you may get to work with @mohawkjohn on some space applications; he's currently writing some basic visualization tools for spacecraft guidance, navigation, and control.
   
 ## User Interface: IRuby notebook and integration with other scientific tools
 - Mentors: Daniel Mendler (@minad)
-- The IRuby system needs to be improved in stability, ease of installation and integration with the other scientific Ruby tools (mainly plotting). IPython 3 is coming soon and this will be a major change for different language kernels like IRuby.  The integration will improve which makes other languages first class citizens in IPython. There will be breaking protocol changes. 
-
-The goal of this project is to get IRuby from the current state to something which is ready for production use! I consider this a very important project since IRuby acts (or can act in the future) as some kind of central component of the sciruby framework which allows you to access all the numerical and plotting functionality in a very beginner friendly way.
+- The IRuby system needs to be improved in stability, ease of installation and integration with the other scientific Ruby tools (mainly plotting). IPython 3 is coming soon and this will be a major change for different language kernels like IRuby.  The integration will improve which makes other languages first-class citizens in IPython. There will be breaking protocol changes. 
+- The goal of this project is to get IRuby from the current state to something which is ready for production use! I consider this a very important project since IRuby acts (or can act in the future) as some kind of central component of the SciRuby framework which allows you to access all the numerical and plotting functionality in a very beginner friendly way.
