@@ -43,6 +43,30 @@ NMatrix currently relies on ATLAS/CBLAS/CLAPACK and standard LAPACK for several 
 - SciRuby has its own fork of [GSL](https://github.com/SciRuby/rb-gsl) which provides NMatrix compatibility (in lieu of NArray). Unfortunately, it's in need of some clean-up. While this is not in-and-of-itself an entire GSoC project, it could easily be combined with components of other projects.
 - Requirements: You should be comfortable with C and be willing to learn Ruby, or vice-versa.
 
+### Fast Ruby to Julia bindings through the LLVM
+- Mentors: Maurice Diamantini, Pjotr Prins
+
+- Julia is a new LLVM-based computer language aimed at statistics on
+large datasets. Julia offers Matlab style linear algebra and libraries
+for optimizations, graphs etc.  It is gaining traction in the
+scientific community and can be used from R and Python using,
+so-called, bindings. Rubinius is a Ruby that also targets the LLVM, see [Rubinius
+design](http://llvm.org/devmtg/2009-10/Phoenix_AcceleratingRuby.pdf). This
+means that, in principle, has the advantage that methods and data can
+be called natively between Ruby and Julia, possibly outperforming
+other bindings.  At this point the binding strategy is not
+decided. One possibility is to generate a wrapper such as was done
+from [Julia to
+Clang](http://nbviewer.ipython.org/github/ihnorton/Clang.jl/blob/master/examples/parsing_c_with_clangjl/notebook.ipynb);
+or in our case from Rubinius to Julia. The output of this project would be a Ruby gem that can bring Julia
+functionality to Rubinius that avoids copying of large data
+structures, possibly providing a more Ruby-style interface. The gem
+does not need to cover all Julia libraries, but it should contain the
+fundamental bindings that other people can use as templates for future
+work.
+
+- Requirements: You should be comfortable with C and be willing to learn Ruby, or vice-versa.
+
 ## Visualization projects
 
 ### Ruby native visualization tools
