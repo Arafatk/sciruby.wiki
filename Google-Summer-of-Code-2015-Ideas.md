@@ -28,6 +28,14 @@ NMatrix is SciRuby's numerical matrix core, implementing dense matrices as well 
 
 NMatrix currently relies on ATLAS/CBLAS/CLAPACK and standard LAPACK for several of its linear algebra operations. In some cases, native versions of the functions are implemented, so that the libraries are not required. There are quite a number of areas for growth in terms of the capabilities of NMatrix here.
 
+
+### Adding Linear Mixed Model (LMM) support to SciRuby
+- Mentors: Pjotr Prins (@pjotrp), Carlos Agarie (@agarie)
+- We would like to add LMM support to SciRuby in a separate gem that uses nmatrix, BLAS
+and friends for the matrix manipulations. The implementation can be derived from
+[Python's statsmodels](https://github.com/statsmodels/statsmodels/blob/master/statsmodels/regression/mixed_linear_model.py) and R's lme4 package.
+- Requirements: Strong in statistics, you should be willing to learn Ruby and read Python and R implementations
+
 ### Abstraction of ATLAS/CBLAS/CLAPACK or OpenBLAS into a separate gem.
 - Mentors: John Woods (@mohawkjohn), Carlos Agarie (@agarie), Colin Fuller (@cjfuller)
 - Right now, NMatrix is able to do some math natively, in C, and some by linking to ATLAS/CBLAS/CLAPACK. This can cause problems because some systems are not ATLAS compatible, or have different flavors of LAPACK. NMatrix core should have as few dependencies as possible, and a separate gem (nmatrix-atlas) should be constructed which enables ATLAS extensions to work.
@@ -38,13 +46,14 @@ NMatrix currently relies on ATLAS/CBLAS/CLAPACK and standard LAPACK for several 
 - In addition to the discussion in the previous idea, NMatrix should have the ability to leverage other libraries that might be installed, such as eigen3, or maybe even boost (`nmatrix-eigen3`, `nmatrix-boost`, and perhaps `nmatrix-gsl`). NMatrix should be able to switch seamlessly between them. One important design question to think about when applying: _How does NMatrix choose which library to use if all three implement a given function?_ For example, if eigen3 and atlas both have matrix multiplication, which one should be used?
 - A related project is the writing of eigen3 and boost interfaces for NMatrix, though these are lower priority than adapting NMatrix to ATLAS. Another option is the Intel Math Kernel Library. Work in these areas would likely depend upon the **F2RB** project discussed further down the page, or perhaps FFI.
 
+
 ### Ruby/GSL gem updates
-- Mentors: John Woods (@mohawkjohn)
+- Mentors: John Woods (@mohawkjohn), Pjotr Prins (@pjotrp)
 - SciRuby has its own fork of [GSL](https://github.com/SciRuby/rb-gsl) which provides NMatrix compatibility (in lieu of NArray). Unfortunately, it's in need of some clean-up. While this is not in-and-of-itself an entire GSoC project, it could easily be combined with components of other projects.
 - Requirements: You should be comfortable with C and be willing to learn Ruby, or vice-versa.
 
 ### Fast Ruby to Julia bindings through the LLVM
-- Mentors: Maurice Diamantini, Pjotr Prins
+- Mentors: Maurice Diamantini, Pjotr Prins (@pjotrp)
 
 - Julia is a new LLVM-based computer language aimed at statistics on
 large datasets. Julia offers Matlab style linear algebra and libraries
