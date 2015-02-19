@@ -93,3 +93,12 @@ have some experience with language bindings.
 - Mentors: Daniel Mendler (@minad)
 - The IRuby system needs to be improved in stability, ease of installation and integration with the other scientific Ruby tools (mainly plotting). IPython 3 is coming soon and this will be a major change for different language kernels like IRuby.  The integration will improve which makes other languages first-class citizens in IPython. There will be breaking protocol changes. 
 - The goal of this project is to get IRuby from the current state to something which is ready for production use! I consider this a very important project since IRuby acts (or can act in the future) as some kind of central component of the SciRuby framework which allows you to access all the numerical and plotting functionality in a very beginner friendly way.
+
+## Math API projects
+
+Ruby need efficient tools in scientific domains aside from linear algebra: graph algorithms, mathematical programming, _etc._ For efficiency, these tools should be either new code written from scratch in C/C++ (with need several years of work) or bind to already existing stable libraries.
+
+### LEMON graph library API
+* Mentors: Pjotr Prins (@pjotrp), Maurice Diamantini
+* The [LEMON C++ graph library](http://lemon.cs.elte.hu/pub/tutorial/) (Library for Efficient Modeling and Optimization in Networks) is a good candidate as a Ruby binding because it has a clean C++ interface. It also provides a general MIP (Mixed Integer Programming) independent interface to various other free or commercial mathematical solvers (Glpk, Clp, CPLEX, Guroby, and so on). It is well maintained and its integration in the COIN-OR set of tools is a gauge of its quality. Such a binding would be a great advance for the operation research and combinatorial optimization Ruby community.
+* Candidates should be comfortable in C++ and familiar with Ruby.
