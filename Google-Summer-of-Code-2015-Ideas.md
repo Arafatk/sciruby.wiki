@@ -65,7 +65,8 @@ does not need to cover all Julia libraries, but it should contain the
 fundamental bindings that other people can use as templates for future
 work.
 
-- Requirements: You should be comfortable with C and be willing to learn Ruby, or vice-versa.
+- Requirements: You should be comfortable with Ruby and be willing to learn Julia and the LLVM. Ideally you 
+have some experience with language bindings.
 
 ## Visualization projects
 
