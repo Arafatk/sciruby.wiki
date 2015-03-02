@@ -26,6 +26,12 @@ Here's a great tutorial: http://www.thinkful.com/learn/github-pull-request-tutor
 
 Have a look and feel free to ask if you have any questions.
 
+## Note about "recommended skills"
+
+We used to say "required skills," but realized that may be cultural as well as gender differences in how people interpret this phrase. We would like you to have at least one of the listed skills. More is better. Remember that GSoC is a learning experience, and we expect that you'll be lacking in some areas of knowledge.
+
+One of the most important skills in science and engineering is knowing how to say, "I don't know." If you don't know something, look it up, try to understand it, and then feel free to ask for help on our listserv or in IRC.
+
 # Project ideas
 
 ## NMatrix projects
@@ -40,7 +46,7 @@ NMatrix currently relies on ATLAS/CBLAS/CLAPACK and standard LAPACK for several 
 - We would like to add LMM support to SciRuby in a separate gem that uses nmatrix, BLAS
 and friends for the matrix manipulations. The implementation can be derived from
 [Python's statsmodels](https://github.com/statsmodels/statsmodels/blob/master/statsmodels/regression/mixed_linear_model.py) and R's lme4 package.
-- Requirements: Strong in statistics, you should be willing to learn Ruby and read Python and R implementations
+- Recommended skills: Strong in statistics, you should be willing to learn Ruby and read Python and R implementations
 
 ### Abstraction of ATLAS/CBLAS/CLAPACK or OpenBLAS into a separate gem.
 - Mentors: John Woods (@mohawkjohn), Carlos Agarie (@agarie), Colin Fuller (@cjfuller)
@@ -56,7 +62,7 @@ and friends for the matrix manipulations. The implementation can be derived from
 ### Ruby/GSL gem updates
 - Mentors: John Woods (@mohawkjohn), Pjotr Prins (@pjotrp)
 - SciRuby has its own fork of [GSL](https://github.com/SciRuby/rb-gsl) which provides NMatrix compatibility (in lieu of NArray). Unfortunately, it's in need of some clean-up. While this is not in-and-of-itself an entire GSoC project, it could easily be combined with components of other projects.
-- Requirements: You should be comfortable with C and be willing to learn Ruby, or vice-versa.
+- Recommended skills: You should be comfortable with C and be willing to learn Ruby, or vice-versa.
 
 ### Fast Ruby to Julia bindings through the LLVM
 - Mentors: Maurice Diamantini, Pjotr Prins (@pjotrp)
@@ -80,7 +86,7 @@ does not need to cover all Julia libraries, but it should contain the
 fundamental bindings that other people can use as templates for future
 work.
 
-- Requirements: You should be comfortable with Ruby and be willing to learn Julia and the LLVM. Ideally you 
+- Recommended skills: You should be comfortable with Ruby and be willing to learn Julia and the LLVM. Ideally you 
 have some experience with language bindings.
 
 ## Visualization projects
@@ -88,12 +94,12 @@ have some experience with language bindings.
 ### Ruby native visualization tools
 - Mentors: Pjotr Prins (@pjotrp), John Woods (@mohawkjohn)
 - Over the past few Google Summers of Code, a number of prototype visualization libraries have been developed by or contributed to by students — such as Nyaplot and Plotrb, both created by students, and Rubyvis. None of these are complete, but all of them have some nice features. Much work remains to be done in making these plotting tools useful for a wide array of visualization types.
-- Requirements: You should be comfortable with Ruby metaprogramming concepts, or should be prepared to learn them during the application process. You should also teach yourself about how Protovis and D3 work during the application process, and expect to understand how other pieces of plotting software function.
+- Recommended skills: You should be comfortable with Ruby metaprogramming concepts, or should be prepared to learn them during the application process. You should also teach yourself about how Protovis and D3 work during the application process, and expect to understand how other pieces of plotting software function.
 
 ### Gnuplot gem update
 - Mentors: John Woods (@mohawkjohn)
 - There's a timeless Ruby Gnuplot gem which was written several years ago, but it's fallen behind Gnuplot's innovation curve. It'd be great to provide a more robust Ruby Gnuplot, which among other things produces plots which can be updated in real-time by --- for example --- a pair of ZeroMQ publish–subscribe sockets. While @mohawkjohn has been working on [just such a project](http://github.com/WVU-ASEL/ruby_gnuplot/), his version consists mainly of hacks which make the old Gnuplot gem work with live updates. @jtprince has also created [an add-on which supports multiplotting](https://github.com/princelab/gnuplot-multiplot). It'd be better to redesign Ruby Gnuplot from the ground up. This gem is an ideal Summer of Code project because it's only a few hundred lines of code, but does an effective job of leveraging an extremely robust plotting tool.
-- Requirements: You should be comfortable with Ruby and have some familiarity with meta-programming. Familiarity with Gnuplot is a plus, but you can learn it easily during the application period. If you work on this project, you may get to work with @mohawkjohn on some space applications; he's currently writing some basic visualization tools for spacecraft guidance, navigation, and control.
+- Recommended skills: You should be comfortable with Ruby and have some familiarity with meta-programming. Familiarity with Gnuplot is a plus, but you can learn it easily during the application period. If you work on this project, you may get to work with @mohawkjohn on some space applications; he's currently writing some basic visualization tools for spacecraft guidance, navigation, and control.
   
 ## User Interface: IRuby notebook and integration with other scientific tools
 - Mentors: Daniel Mendler (@minad)
