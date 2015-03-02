@@ -20,6 +20,12 @@ Most of the  main SciRuby’s landing page on Github holds the stable version of
 
 Try reading [Finding The SciRuby Development Repositories on Github](https://thismagpie.com/finding-the-sciruby-development-repositories-on-github) if you would like a brief introduction on finding the latest development gems to work on from Github.
 
+## How to submit a patch ("pull request")
+
+Here's a great tutorial: http://www.thinkful.com/learn/github-pull-request-tutorial/
+
+Have a look and feel free to ask if you have any questions.
+
 # Project ideas
 
 ## NMatrix projects
