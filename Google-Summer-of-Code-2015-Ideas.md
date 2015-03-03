@@ -18,7 +18,7 @@ Our number-one priority right now as an organization is **NMatrix**. Our number-
 
 Most of the  main SciRuby’s landing page on Github holds the stable version of SciRuby gems but developers and contributors should work on the very latest (bleeding edge) repositories in order to make sure that changes can be committed without conflict arising. 
 
-Try reading [Finding The SciRuby Development Repositories on Github](https://thismagpie.com/finding-the-sciruby-development-repositories-on-github) if you would like a brief introduction on finding the latest development gems to work on from Github.
+Try reading [Finding The SciRuby Development Repositories on Github](http://thismagpie.com/2014/03/find-sciruby-development-repositories-on-github.html) if you would like a brief introduction on finding the latest development gems to work on from Github.
 
 ## How to submit a patch ("pull request")
 
