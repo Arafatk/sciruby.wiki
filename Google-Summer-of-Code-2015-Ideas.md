@@ -103,7 +103,7 @@ have some experience with language bindings.
   
 ## User Interface: IRuby notebook and integration with other scientific tools
 - Mentors: Daniel Mendler (@minad)
-- The IRuby system needs to be improved in stability, ease of installation and integration with the other scientific Ruby tools (e.g. plotting). IPython 3 is coming soon and this will be a major change for different language kernels like IRuby.  The integration will improve which makes other languages first-class citizens in IPython. There will be breaking protocol changes. 
+- The IRuby system needs to be improved in stability, ease of installation and integration with the other scientific Ruby tools (e.g. plotting). IPython 3 has been released recently and this is a major change for different language kernels like IRuby.  The integration for other languages has been greatly improved in IPython. However there are breaking protocol changes. 
 - The goal of this project is to get IRuby from the current state to something which is ready for production use! I consider this a very important project since IRuby acts (or can act in the future) as a central component of the SciRuby framework which allows you to access all the numerical and plotting functionality in a very beginner friendly way.
 - This project will also require a fair amount of communication with the other sciruby projects to help them to integrate better which IRuby and with each other.
 - Recommended skills: You should be comfortable with common Ruby programming concepts. It would be helpful if you are interested in other technologies and languages too, e.g. for digging into the IPython code or the 0mq-protocol.
