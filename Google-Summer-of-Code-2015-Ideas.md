@@ -103,7 +103,8 @@ have some experience with language bindings.
   
 ## User Interface: IRuby notebook and integration with other scientific tools
 - Mentors: Daniel Mendler (@minad)
-- Project page: https://github.com/minad/iruby
+- Project page: https://github.com/SciRuby/iruby
+- Issues/Overview of current development: https://github.com/SciRuby/iruby/issues
 - Most important: IPython 3 (Jupyter) has been released recently and this is a major change for different language kernels like IRuby.  The integration for other languages has been greatly improved in Jupyter, which is also reflected in the name change which underlines that Jupyter is more agnostic to the underlying kernel language. However there are breaking protocol changes. You can start right now to make IRuby compatible for Jupyter. Start with http://ipython.org/ipython-doc/3/whatsnew/version3.html
 - The IRuby system needs to be improved in stability, ease of installation and integration with the other scientific Ruby tools (e.g. plotting).
 - The goal of this project is to get IRuby from the current state to something which is ready for production use! I consider this a very important project since IRuby acts (or can act in the future) as a central component of the SciRuby framework which allows you to access all the numerical and plotting functionality in a very beginner friendly way.
