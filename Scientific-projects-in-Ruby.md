@@ -48,3 +48,18 @@ Bindings to use FANN (Fast Artificial Neural Networks), a C library that impleme
 
 [Official site](http://ruby-fann.rubyforge.org/)
 [FANN official site](http://leenissen.dk/fann/wp/)
+
+## RAtlas
+
+Two versions of Ruby API's to the Atlas BLAS and LAPACK libraries
+
+[Official site]https://github.com/rbur004/ratlas/
+Matrices stored in C structs, exposed as ruby Objects: A parent class Blas, which children classes FloatBlas, DoubleBlas, ComplexBlas, DoubleComplexBlas, GBFloatBlas, GBDoubleBlas, GBComplexBlas, GBDoubleComplexBlas, HEFloatBlas, HBDoubleBlas, ...
+The Ruby interfaces to the cLapack library build on these Blas objects. Hence there are FloatLapack, DoubleLapack, ComplexLapack, ... objects which inherit from the Blas objects of the same date type and matrix storage type.
+
+BSD License (Same License as Atlas).
+Test suite for implemented calls.
+Last check in was 2 years ago. (Not all Atlas calls have been implemented)
+
+[Official site]https://github.com/danielcooper/ratlas
+Haven't looked closely at the implementation. Last check in was 5 years ago.
