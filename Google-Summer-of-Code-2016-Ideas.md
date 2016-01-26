@@ -103,6 +103,7 @@ Ruby need efficient tools in scientific domains aside from linear algebra: graph
 
 ###  Ruby bindings to the CSymPy C++ symbolic library
 * Mentors: Ondřej Čertík (@certik)
+* Issues/Overview of current development: https://github.com/symengine/symengine.rb/issues
 * [CSymPy](https://github.com/sympy/csympy) is a fast C++ library for symbolic manipulation, it has optional Python bindings (that provide seamless interoperation with [SymPy](http://sympy.org). The goal of this project would be to provide Ruby bindings, thus providing a very fast computer algebra system for Ruby. See this sciruby-dev mailinglist [thread](https://groups.google.com/d/topic/sciruby-dev/vIgrXnI5eq8/discussion) for more information and background.
 * Recommended skills: You should be comfortable in C++ and familiar with Ruby.
 
