@@ -12,7 +12,7 @@ You don't need to know a lot about Ruby to work on a project: depending on how m
 
 In any case, if you feel your skills aren't enough for some project, please ask us on our IRC channel (see contact section above) or our Google Group (see sciruby.com to sign up) and we can help you.
 
-Our number-one priority right now as an organization is **NMatrix**. Our number-two priority is most likely visualization. If we write good visualization software, SciRuby will become much more accessible to people.
+Our number-one priority right now as an organization is most likely visualization. If we write good visualization software, SciRuby will become much more accessible to people.
 
 ## Read this before you commit your first patches
 
