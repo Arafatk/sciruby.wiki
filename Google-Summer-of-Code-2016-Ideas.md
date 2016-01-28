@@ -113,3 +113,8 @@ Ruby need efficient tools in scientific domains aside from linear algebra: graph
 * Mentors: John Woods (@mohawkjohn)
 * [The SPICE Toolkit](https://naif.jpl.nasa.gov/naif/toolkit.html) is a NASA library which allows researchers, astrophysicists, and spacecraft navigators to query information on ephemerides (locations, velocities, attitudes, etc.) of planetary bodies and spacecraft. There is at least one Python wrapper, [SpicePy](https://github.com/AndrewAnnex/SpiceyPy), and a [very old Ruby wrapper with extremely limited capabilities](https://github.com/mohawkjohn/naif-spice) (which @mohawkjohn has put on Github, though he's not the original author). It'd be great to either update the existing Ruby wrapper or write a totally new one &mdash; or possibly even write an auto-generator using FFI to produce Ruby API for this important C library.
 * Recommended skills: You should be familiar with both C and Ruby.
+
+### Ruby API for NASA's Trick Simulation Environment
+* Mentors: John Woods (@mohawkjohn)
+* [Trick](https://github.com/nasa/trick/) is a NASA simulation library, which can be &mdash; among other things &mdash; used to test flight software for spacecraft. Think of it as kind of like Kerbal Space Program, but much more realistic. It uses [SWIG](http://www.swig.org/) to generate Python interfaces for simulated devices such as sensors, and for specifying simulation run parameters. This *proposed* project involves the creation of a Ruby interface to parallel the Python interface.
+* Recommended skills: You should be familiar with C, C++, and Ruby. Basic knowledge of Python and SWIG would also be beneficial.
