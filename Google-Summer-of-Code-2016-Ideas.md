@@ -40,14 +40,6 @@ NMatrix is SciRuby's numerical matrix core, implementing dense matrices as well 
 
 NMatrix currently relies on ATLAS/CBLAS/CLAPACK and standard LAPACK for several of its linear algebra operations. In some cases, native versions of the functions are implemented, so that the libraries are not required. There are quite a number of areas for growth in terms of the capabilities of NMatrix here.
 
-
-### Adding Linear Mixed Model (LMM) support to SciRuby
-- Mentors: Pjotr Prins (@pjotrp), Carlos Agarie (@agarie)
-- We would like to add LMM support to SciRuby in a separate gem that uses nmatrix, BLAS
-and friends for the matrix manipulations. The implementation can be derived from
-[Python's statsmodels](https://github.com/statsmodels/statsmodels/blob/master/statsmodels/regression/mixed_linear_model.py) and R's lme4 package.
-- Recommended skills: Strong in statistics, you should be willing to learn Ruby and read Python and R implementations
-
 ## API and Language Projects
 
 ### Fast Ruby to Julia bindings through the LLVM
