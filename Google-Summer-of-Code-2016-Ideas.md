@@ -93,12 +93,6 @@ Ruby need efficient tools in scientific domains aside from linear algebra: graph
 * The [LEMON C++ graph library](http://lemon.cs.elte.hu/pub/tutorial/) (Library for Efficient Modeling and Optimization in Networks) is a good candidate as a Ruby binding because it has a clean C++ interface. It also provides a general MIP (Mixed Integer Programming) independent interface to various other free or commercial mathematical solvers (Glpk, Clp, CPLEX, Guroby, and so on). It is well maintained and its integration in the COIN-OR set of tools is a gauge of its quality. Such a binding would be a great advance for the operation research and combinatorial optimization Ruby community.
 * Recommended skills: You should be comfortable in C++ and familiar with Ruby.
 
-###  Ruby bindings to the CSymPy C++ symbolic library
-* Mentors: Ondřej Čertík (@certik)
-* Issues/Overview of current development: https://github.com/symengine/symengine.rb/issues
-* [CSymPy](https://github.com/sympy/csympy) is a fast C++ library for symbolic manipulation, it has optional Python bindings (that provide seamless interoperation with [SymPy](http://sympy.org). The goal of this project would be to provide Ruby bindings, thus providing a very fast computer algebra system for Ruby. See this sciruby-dev mailinglist [thread](https://groups.google.com/d/topic/sciruby-dev/vIgrXnI5eq8/discussion) for more information and background. Go through [Beginner Contributor Guide - Ruby Extensions](https://github.com/symengine/symengine/wiki/Beginner-Contributor-Guide---Ruby-Extensions) to get started.
-* Recommended skills: You should be comfortable in C++ and familiar with Ruby.
-
 ## Space Projects
 
 ### Ruby SPICE
