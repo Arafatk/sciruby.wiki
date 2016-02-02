@@ -18,7 +18,7 @@ Our number-one priority right now as an organization is most likely visualizatio
 
 Most of the  main SciRuby’s landing page on Github holds the stable version of SciRuby gems but developers and contributors should work on the very latest (bleeding edge) repositories in order to make sure that changes can be committed without conflict arising. 
 
-Try reading [Finding The SciRuby Development Repositories on Github](http://thismagpie.com/2014/03/find-sciruby-development-repositories-on-github.html) if you would like a brief introduction on finding the latest development gems to work on from Github.
+Try reading [Finding The SciRuby Development Repositories on Github](http://thismagpie.com/2014/03/find-sciruby-development-repositories-on-github.html) if you would like a brief introduction on finding the latest development gems to work on from Github. Also go through the [coding guidelines](https://github.com/SciRuby/nmatrix/wiki/General-Coding-Guidelines) before sending your first patch.
 
 ## How to submit a patch ("pull request")
 
@@ -39,6 +39,16 @@ One of the most important skills in science and engineering is knowing how to sa
 NMatrix is SciRuby's numerical matrix core, implementing dense matrices as well as two types of sparse (linked-list-based and Yale/CSR). NMatrix is a fairly well-established project which has received Summer-of-Code-like grants from both Brighter Planet and the Ruby Association (in other words, from Matz, who created Ruby). Those who contribute to NMatrix will likely eventually become authors of a jointly-published peer-reviewed science article on the library. Additionally, NMatrix is a good place to gain practical C and C++ experience, while also working to improve Ruby.
 
 NMatrix currently relies on ATLAS/CBLAS/CLAPACK and standard LAPACK for several of its linear algebra operations. In some cases, native versions of the functions are implemented, so that the libraries are not required. There are quite a number of areas for growth in terms of the capabilities of NMatrix here.
+
+### A new plugin for fast reading/writing of CSV files
+
+Reading of data stored in CSV files happens through the Ruby CSV class currently. Since CSV is a very widely used data storage format, it is important to have fast conversion from CSV to NMatrix. It will also have a positive impact on projects like daru and rb-gsl which use NMatrix internally for storing data.
+
+This project will aim to create a plugin `nmatrix-csv` that will be a Ruby wrapper around the widely used libcsv C library. The API exposed should be as identical to Ruby `CSV` as possible. Data conversion should happen at C level to maintain speed and not waste memory.
+
+- Resources: [GitHub Issue](https://github.com/SciRuby/nmatrix/issues/407) | [Mailing List discussion](https://groups.google.com/forum/#!topic/sciruby-dev/cDwbUQKJNPk) | [Creating NMatrix plugins](https://github.com/SciRuby/nmatrix/blob/master/CONTRIBUTING.md#making-new-nmatrix-extensions)
+
+- Recommended skills: Proficiency with C/C++ and Ruby, knowledge of building good Ruby APIs.
 
 ## API and Language Projects
 
