@@ -40,16 +40,6 @@ NMatrix is SciRuby's numerical matrix core, implementing dense matrices as well 
 
 NMatrix currently relies on ATLAS/CBLAS/CLAPACK and standard LAPACK for several of its linear algebra operations. In some cases, native versions of the functions are implemented, so that the libraries are not required. There are quite a number of areas for growth in terms of the capabilities of NMatrix here.
 
-### A new plugin for fast reading/writing of CSV files
-
-Reading of data stored in CSV files happens through the Ruby CSV class currently. Since CSV is a very widely used data storage format, it is important to have fast conversion from CSV to NMatrix. It will also have a positive impact on projects like daru and rb-gsl which use NMatrix internally for storing data.
-
-This project will aim to create a plugin `nmatrix-csv` that will be a Ruby wrapper around the widely used libcsv C library. The API exposed should be as identical to Ruby `CSV` as possible. Data conversion should happen at C level to maintain speed and not waste memory.
-
-- Resources: [GitHub Issue](https://github.com/SciRuby/nmatrix/issues/407) | [Mailing List discussion](https://groups.google.com/forum/#!topic/sciruby-dev/cDwbUQKJNPk) | [Creating NMatrix plugins](https://github.com/SciRuby/nmatrix/blob/master/CONTRIBUTING.md#making-new-nmatrix-extensions)
-
-- Recommended skills: Proficiency with C/C++ and Ruby, knowledge of building good Ruby APIs.
-
 ## API and Language Projects
 
 ### Fast Ruby to Julia bindings through the LLVM
