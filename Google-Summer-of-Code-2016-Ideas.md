@@ -40,6 +40,30 @@ NMatrix is SciRuby's numerical matrix core, implementing dense matrices as well 
 
 NMatrix currently relies on ATLAS/CBLAS/CLAPACK and standard LAPACK for several of its linear algebra operations. In some cases, native versions of the functions are implemented, so that the libraries are not required. There are quite a number of areas for growth in terms of the capabilities of NMatrix here.
 
+## Data and Statistics Projects
+
+A colossal amount of data is being generated every minute and having good tools to analyse this data is something that has become an essential feature of any modern language. These projects deal with making Ruby a viable language for data analysis and statistics task.
+
+If you choose to contribute to any of these, you will be exposed to the inner workings of some very useful tools. In addition to this, most of the Ruby community as of now is still waking up to the endless possibilities that Ruby might hold for data analysis, so you will feel an immediate impact of any work that you do in this field. Ruby conferences around the world are opening up to [host talks about data tools in Ruby](https://www.youtube.com/watch?v=nebhnjBiZrY&list=PLdBNOee0vmiJM__IYjFuNl7MM0niT8U8c&index=3), which will give you a great platform to showcase your work and derive long term career benefits from it.
+
+Following are the ideas under this domain:
+
+### Categorical data support for [daru](https://github.com/v0dro/daru), [statsample](https://github.com/SciRuby/statsample) and [statsample-glm](https://github.com/SciRuby/statsample-glm)
+
+Mentors - Alexej (@agisga) | Sameer (@v0dro) | Victor (@zverok)
+
+- A categorical variable is currently treated like a nominal/ordinal variable in daru, statsample and statsample-glm and thus calculations involving categorical data are not performed accurately.
+
+- Support for categorical data is very important and is strongly felt in the Ruby community. This [mailing list discussion](https://groups.google.com/forum/#!topic/sciruby-dev/n_VxXYipQI4) and the issues open [here](https://github.com/SciRuby/statsample/issues/38), [here](https://github.com/SciRuby/statsample-glm/issues/11) and [here](https://github.com/v0dro/daru/issues/9) provide more information about the same.
+
+- This sub-project will involve two things - implement a new index called CategoricalIndex for Daru [similar to that in pandas](http://pandas.pydata.org/pandas-docs/stable/generated/pandas.CategoricalIndex.html) for supporting categorical data and change the regression methods in statsample and statsample-glm so that they support categorical data supplied by daru.
+
+- This project can be subdivided into 2 major components:
+  - Support categorical data with a new `:categorical` data type and `CategoricalIndex` index class in daru.
+  - Support operations on categorical data from daru on statsample and statsample-glm.
+
+- Requirements - Proficiency with Ruby, Good understanding of designing Ruby APIs, preferably should have worked with data analysis and statistics in the past.
+
 ## API and Language Projects
 
 ### Fast Ruby to Julia bindings through the LLVM
