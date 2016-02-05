@@ -62,7 +62,7 @@ Mentors - Alexej (@agisga) | Sameer (@v0dro) | Victor (@zverok)
   - Support categorical data with a new `:categorical` data type and `CategoricalIndex` index class in daru.
   - Support operations on categorical data from daru on statsample and statsample-glm.
 
-- Requirements - Proficiency with Ruby, Good understanding of designing Ruby APIs, preferably should have worked with data analysis and statistics in the past.
+- Recommended skills: Proficiency with Ruby, Good understanding of designing Ruby APIs, preferably should have worked with data analysis and statistics in the past.
 
 ## API and Language Projects
 
