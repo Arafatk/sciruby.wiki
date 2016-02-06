@@ -52,7 +52,7 @@ Following are the ideas under this domain:
 
 ### Categorical data support for [daru](https://github.com/v0dro/daru), [statsample](https://github.com/SciRuby/statsample) and [statsample-glm](https://github.com/SciRuby/statsample-glm)
 
-Mentors - Alexej (@agisga) | Sameer (@v0dro) | Victor (@zverok)
+- Mentors - Alexej (@agisga) | Sameer (@v0dro) | Victor (@zverok)
 
 - A categorical variable is currently treated like a nominal/ordinal variable in daru, statsample and statsample-glm and thus calculations involving categorical data are not performed accurately.
 
@@ -66,6 +66,24 @@ Mentors - Alexej (@agisga) | Sameer (@v0dro) | Victor (@zverok)
 
 - Recommended skills: Proficiency with Ruby, Good understanding of designing Ruby APIs, preferably should have worked with data analysis and statistics in the past.
 
+### Improving the capabilities of daru
+
+- Mentors - Sameer (@v0dro)
+
+- [daru](https://github.com/v0dro/daru) is Ruby gem for data analysis, visualization and manipulation. It has a good amount of functionality as of now that makes it a viable framework for data analysis in Ruby, but much remains to be done to make it a robust solution for data analysis.This sub-project will involve equipping daru with various useful tools that are regularly used in many data analysis tasks, or improving existing tools such that more people find daru useful.
+
+- A few of the areas where daru can see improvements are listed below:
+  - Implementing functions for directly importing stock market data from sources like Yahoo Finance and Google Finance and loading into a properly time-indexed DataFrame (or maybe even from multiple remote data sources [like in pandas](http://pandas.pydata.org/pandas-docs/version/0.15.2/remote_data.html)). See more details [here](https://gist.github.com/v0dro/1f7e1b80206f84e34331#optional-deliverables).
+  - Better support for 'wild' data:
+    - Sorting with missing data present in Vector and DataFrame.
+    - More methods for handling missing data: fill_missing, drop_missing, etc.
+  - Support for window functions like Hamming window, Hanning window, etc.
+  - Time series resampling.
+
+- Students are free to suggest their own ideas for improvements and new functionality. Brownie points for something that will help make daru more useful for web developers (who constitute a majority of the Ruby community).
+
+- Recommended skills: Proficiency with Ruby and designing Ruby APIs. Knowledge of data analysis tools like pandas in Python or data.frame in R is a bonus.
+ 
 ## API and Language Projects
 
 ### Port SciRuby to JRuby
