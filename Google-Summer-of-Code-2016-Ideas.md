@@ -66,30 +66,11 @@ Mentors - Alexej (@agisga) | Sameer (@v0dro) | Victor (@zverok)
 
 ## API and Language Projects
 
-### Fast Ruby to Julia bindings through the LLVM
-- Mentors: Maurice Diamantini, Pjotr Prins (@pjotrp)
+### Port SciRuby to JRuby
 
-- Julia is a new LLVM-based computer language aimed at statistics on
-large datasets. Julia offers Matlab style linear algebra and libraries
-for optimizations, graphs etc.  It is gaining traction in the
-scientific community and can be used from R and Python using,
-so-called, bindings. Rubinius is a Ruby that also targets the LLVM, see [Rubinius
-design](http://llvm.org/devmtg/2009-10/Phoenix_AcceleratingRuby.pdf). This
-means that, in principle, has the advantage that methods and data can
-be called natively between Ruby and Julia, possibly outperforming
-other bindings.  At this point the binding strategy is not
-decided. One possibility is to generate a wrapper such as was done
-from [Julia to
-Clang](http://nbviewer.ipython.org/github/ihnorton/Clang.jl/blob/master/examples/parsing_c_with_clangjl/notebook.ipynb);
-or in our case from Rubinius to Julia. The output of this project would be a Ruby gem that can bring Julia
-functionality to Rubinius that avoids copying of large data
-structures, possibly providing a more Ruby-style interface. The gem
-does not need to cover all Julia libraries, but it should contain the
-fundamental bindings that other people can use as templates for future
-work.
-
-- Recommended skills: You should be comfortable with Ruby and be willing to learn Julia and the LLVM. Ideally you 
-have some experience with language bindings.
+- Mentors: Pjotr Prins (@pjotrp), Francesco Strozzi (@fstrozzi)
+- JRuby is getting faster and faster and outperforms MRI 4-10x and is getting faster thanks to work by IBM and Oracle. Unfortunately SciRuby does not run on JRuby because of C-libraries. We are looking for a student who can change C-bindings for JVM libraries (of which there are many good alternatives) and port SciRuby with tests to the JVM. This would also open up true multi-threading for SciRuby.
+- Recommended skills: You should be comfortable with both Ruby and the JVM.
 
 ## Visualization projects
 
