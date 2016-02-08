@@ -85,6 +85,43 @@ Following are the ideas under this domain:
 - JRuby is getting faster and faster and outperforms MRI 4-10x and is getting faster thanks to work by IBM and Oracle. Unfortunately SciRuby does not run on JRuby because of C-libraries. We are looking for a student who can change C-bindings for JVM libraries (of which there are many good alternatives) and port SciRuby with tests to the JVM. This would also open up true multi-threading for SciRuby.
 - Recommended skills: You should be comfortable with both Ruby and the JVM.
 
+### Create a reproducible deployment system for Ruby/JRuby
+
+- Mentors: Pjotr Prins (@pjotrp), David Thompson (Ruby enthusiast and GNU Guix dev)
+
+- In the following FOSDEM presentation I present GNU Guix support for
+Ruby and gems: https://fosdem.org/2016/schedule/event/guixmodules/
+ 
+In all, GNU Guix has become a viable alternative for RVM, rbenv and bundler with full reproducibility built-in (unlike mentioned Ruby tools). At this point we have support in GNU Guix for three versions of MRI (1.8.7, 2.1.8, 2.3.0) which is already great for testing. Now, the promise for GNU Guix is that it can support JRuby, and Rubinius too at the press of a button.
+
+The project idea for GSoC is:
+
+* Add JRuby support to GNU Guix
+* Add rbx support to Guix
+* Add all important Ruby testing frameworks to Guix (e.g. cucumber)
+* Add all important web development frameworks to Guix (e.g. RoR)
+* Add Sciruby and related modules to Guix
+* Provide support to Travis-CI (probably through Docker)
+* Provide general Docker support
+* Integrate with IRuby notebook and nyaplot
+
+In all, this could mean that if one wanted to deploy SciRuby
+with Rails, IRuby and nyaplot on jruby, all one has to do is
+
+    guix package -i jruby sciruby ruby-rails iruby nyaplot
+
+and on MRI 2.1.8
+
+    guix package -i ruby-2.1.8 sciruby ruby-rails iruby nyaplot
+
+and it would run anywhere, including Travis-CI. Or install ruby
+latest with sciruby-openblas:
+
+    guix package -i ruby sciruby-openblas ruby-rails iruby nyaplot
+
+Guix, btw, has support for containers built-in, so we can even live without Docker. Finally we get a handle on complex deployments!
+- Recommended skills: interest in reproducible deployment systems
+
 ## Visualization projects
 
 ### Ruby matplotlib
