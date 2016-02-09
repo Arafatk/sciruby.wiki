@@ -154,6 +154,17 @@ Ruby need efficient tools in scientific domains aside from linear algebra: graph
 * The [LEMON C++ graph library](http://lemon.cs.elte.hu/pub/tutorial/) (Library for Efficient Modeling and Optimization in Networks) is a good candidate as a Ruby binding because it has a clean C++ interface. It also provides a general MIP (Mixed Integer Programming) independent interface to various other free or commercial mathematical solvers (Glpk, Clp, CPLEX, Guroby, and so on). It is well maintained and its integration in the COIN-OR set of tools is a gauge of its quality. Such a binding would be a great advance for the operation research and combinatorial optimization Ruby community.
 * Recommended skills: You should be comfortable in C++ and familiar with Ruby.
 
+### Ruby Wrappers for SymEngine
+* Mentors: Ondřej Čertík (@certik), Abinash Meher (@abinashmeher999)
+* A project started by the [SymPy](www.sympy.org/en/index.html) organisation, [SymEngine](https://github.com/symengine/symengine) is a standalone fast C++ [symbolic manipulation](https://en.wikipedia.org/wiki/Symbolic_computation) library. It solves mathematical problems the same way a human does, but way more quickly and precisely. The motivation for SymEngine is to develop the [Computer Algebra System](https://en.wikipedia.org/wiki/Computer_algebra_system) once in C++ and then use it from other languages rather than doing the same thing all over again for each language that it is required in. The project for Ruby bindings has already been setup at [symengine.rb](https://github.com/symengine/symengine.rb). Few things that the project involves are:
+    - Extending the C interface of SymEngine library.
+    - Wrapping up the C interface for Ruby using Ruby C API, including error handling.
+    - Designing the Ruby interface.
+    - Integrating IRuby with symengine gem for better printing and writing IRuby notebooks.
+    - Integrating the gem with existing gems like `gmp`, `mpfr` and `mpc`.
+    - Making the installation of symengine gem easier.
+* Recommended skills: You should be comfortable with C/C++ and familiar with Ruby. Refer to the [wiki](https://github.com/symengine/symengine.rb/wiki) to get started.
+
 ## Space Projects
 
 ### Ruby SPICE
