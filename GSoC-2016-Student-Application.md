@@ -30,4 +30,4 @@
 
 1. What else do you think we should have asked but didn't? **Propose a question of your own and answer it here.**
 
-1. **Bonus question:** One aim of the Ruby Science Foundation (SciRuby) is to increase diversity in open source science software development. How do we get more women interested in open source software development and science? How do we get more people from underrepresented groups involved?
+##### **Bonus question:** One aim of the Ruby Science Foundation (SciRuby) is to increase diversity in open source science software development. How do we get more women interested in open source software development and science? How do we get more people from underrepresented groups involved?
