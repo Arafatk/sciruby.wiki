@@ -76,6 +76,27 @@ Following are the ideas under this domain:
   - Time series resampling.
 - Students are free to suggest their own ideas for improvements and new functionality. Brownie points for something that will help make daru more useful for web developers (who constitute a majority of the Ruby community).
 - Recommended skills: Proficiency with Ruby and designing Ruby APIs. Knowledge of data analysis tools like pandas in Python or data.frame in R is a bonus.
+
+### Supervised machine learning
+
+- Mentors - Alexej (@agisga) 
+- We live in a time of obsession over so-called "big data". Many classical statistical methods are not well applicable today. For that reason, novel methods have emerged, but they are not well available for Rubyists yet.
+- Build a supervised machine learning gem on top of NMatrix and daru. For example, the gem can be called *slearn* (for supervised learning). It should use NMatrix for computation, daru for data handling, and possibly
+one of the SciRuby visualization gems for visualization of results.
+- Some methods of statistical learning that can be included are (this list is neither obligatory nor exhaustive):
+    - LASSO and variants (such as Group LASSO or logistic regression LASSO)
+    - Ridge regression
+    - Elastic Net
+    - Cross-validation and other model assessment methods
+    - Smoothing Splines
+    - Kernel Smoothing Methods
+    - Neural Networks
+    - Support Vector Machines
+    - K-means, K-nearest-neighbor algorithms
+- References: There are many books and other publications, for example [The Elements of Statistical Learning](http://statweb.stanford.edu/~tibs/ElemStatLearn/).
+- Recommended skills: Strong in statistics and/or optimization, proficiency with
+Ruby. Knowledge of statistics or machine learning libraries with similar
+functionality is a plus.
  
 ## API and Language Projects
 
