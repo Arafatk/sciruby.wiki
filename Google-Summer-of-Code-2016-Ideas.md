@@ -64,7 +64,7 @@ Following are the ideas under this domain:
 
 ### Improving the capabilities of daru
 
-- Mentors - Sameer (@v0dro)
+- Mentors - Sameer (@v0dro) | Victor (@zverok)
 
 - [daru](https://github.com/v0dro/daru) is Ruby gem for data analysis, visualization and manipulation. It has a good amount of functionality as of now that makes it a viable framework for data analysis in Ruby, but much remains to be done to make it a robust solution for data analysis.This sub-project will involve equipping daru with various useful tools that are regularly used in many data analysis tasks, or improving existing tools such that more people find daru useful.
 - A few of the areas where daru can see improvements are listed below:
