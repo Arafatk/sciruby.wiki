@@ -11,23 +11,25 @@ If you want to know more about why we're developing SciRuby, read the [[The SciR
 SciRuby is an umbrella for various other projects. Most of the work is done in the underlying libraries:
 
 ### Number Crunching
-* [Minimization](https://github.com/sciruby/minimization)
-* [Integration](https://github.com/sciruby/integration)
-
-#### Statistics
-* [Statsample](https://github.com/sciruby/statsample)
-** [Statsample TimeSeries](https://github.com/sciruby/statsample-timeseries)
-** [Statsample Bivariate Extension](https://github.com/sciruby/statsample-bivariate-extension)
-** [Statsample GLM](https://github.com/sciruby/statsample-glm)
-* [Distribution](https://github.com/sciruby/distribution)
 
 #### Linear Algebra
 * [NMatrix](https://github.com/sciruby/nmatrix) (for the standard version of Ruby)
 * [MDArray](https://github.com/sciruby/mdarray) (for JRuby)
 
+#### Statistics
+* [Statsample](https://github.com/sciruby/statsample)
+ * [Statsample TimeSeries](https://github.com/sciruby/statsample-timeseries)
+ * [Statsample Bivariate Extension](https://github.com/sciruby/statsample-bivariate-extension)
+ * [Statsample GLM](https://github.com/sciruby/statsample-glm)
+* [Distribution](https://github.com/sciruby/distribution)
+
+#### Miscellaneous Numerical Algorithms
+* [Minimization](https://github.com/sciruby/minimization)
+* [Integration](https://github.com/sciruby/integration)
+
 ### Plotting, Visualization, and UI
 * [IRuby](https://github.com/sciruby/iruby), based on IPython
-** [sciruby-notebooks](https://github.com/sciruby/sciruby-notebooks)
+ * [sciruby-notebooks](https://github.com/sciruby/sciruby-notebooks)
 * [Rubyvis](https://github.com/clbustos/rubyvis)
 * [Plotrb](https://github.com/zuhao/plotrb/)
 * [Gnuplotrb](https://github.com/sciruby/gnuplotrb/)
