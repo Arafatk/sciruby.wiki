@@ -1,4 +1,6 @@
-# Attention! This is the old page! You want 2016!
+# Attention! This is the old page!
+
+Check the year. =)
 
 # Contact
 
