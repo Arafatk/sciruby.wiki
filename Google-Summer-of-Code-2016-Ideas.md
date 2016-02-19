@@ -102,7 +102,7 @@ functionality is a plus.
 
 ### TensorFlow API
 
-- Mentors: John Woods (@mohawkjohn)
+- Mentors: John Woods (@mohawkjohn) | Assistant Mentors: Khor (@neth_6)
 - [TensorFlow](https://www.tensorflow.org/), an excellent new library for machine learning, has [Python and C++ APIs](https://www.tensorflow.org/versions/0.6.0/api_docs/index.html), but no Ruby API. This project involves investigating the best design for a Ruby API, executing on the design plan, and demonstrating use of TensorFlow in Ruby.
 - Recommended skills: TensorFlow is written in C++, and its developers recommend SWIG; but you should be comfortable, at the very least, with Ruby and C++. You need not use SWIG, but that may be a viable solution.
 
