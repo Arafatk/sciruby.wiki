@@ -23,6 +23,10 @@ SciRuby is an umbrella for various other projects. Most of the work is done in t
  * [Statsample GLM](https://github.com/sciruby/statsample-glm)
 * [Distribution](https://github.com/sciruby/distribution)
 
+#### Data Analysis and Manipulation
+
+* [daru](https://github.com/v0dro/daru)
+
 #### Miscellaneous Numerical Algorithms
 * [Minimization](https://github.com/sciruby/minimization)
 * [Integration](https://github.com/sciruby/integration)
