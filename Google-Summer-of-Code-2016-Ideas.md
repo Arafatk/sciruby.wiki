@@ -158,7 +158,7 @@ Guix, btw, has support for containers built-in, so we can even live without Dock
 ### MXNet binding
 
 - Mentors: Kenta Murata (@mrkn)
-- [MXNet](https://github.com/dmlc/mxnet) is another deep learning library. It is designed for both efficiency and flexibility.  
+- [MXNet](https://github.com/dmlc/mxnet) is another deep learning library. It is designed for both efficiency and flexibility by mixing symbolic and imperative programming styles.
 - Recommended skills:
     - C/C++ for reading MXNet and writing Ruby binding.
     - Python, R, and Julia for reading existing bindings.
