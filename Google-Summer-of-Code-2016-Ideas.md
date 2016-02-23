@@ -79,7 +79,7 @@ Following are the ideas under this domain:
 
 ### Supervised machine learning
 
-- Mentors - Alexej (@agisga) 
+- Mentors - Alexej (@agisga), Will (@wlevine)
 - We live in a time of obsession over so-called "big data". Many classical statistical methods are not well applicable today. For that reason, novel methods have emerged, but they are not well available for Rubyists yet.
 - Build a supervised machine learning gem on top of NMatrix and daru. For example, the gem can be called *slearn* (for supervised learning). It should use NMatrix for computation, daru for data handling, and possibly
 one of the SciRuby visualization gems for visualization of results.
