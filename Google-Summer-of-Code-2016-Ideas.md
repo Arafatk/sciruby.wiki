@@ -152,7 +152,9 @@ Guix, btw, has support for containers built-in, so we can even live without Dock
 ### Xgboost binding
 
 - Mentors: Kenta Murata (@mrkn)
-- [XGBoost](https://github.com/dmlc/xgboost) is an optimized distributed gradient boosting library.  Many users used this library for the Kaggle Higgs Challenge competition, [including the winner](https://no2147483647.wordpress.com/2014/09/17/winning-solution-of-kaggle-higgs-competition-what-a-single-model-can-do/), last year.  This project involves investigating the best design for a Ruby API, executing on the design plan, and demonstrating XGBoost in Ruby.
+- [XGBoost](https://github.com/dmlc/xgboost) is an optimized distributed gradient boosting library. Gradient boosting is the one of boosting methods to use gradient descend for parameter optimization. Boosting is the one of ensemble machine learning methods to create weak learning machines one by one.
+- Many users used this library for the Kaggle Higgs Challenge competition, [including the winner](https://no2147483647.wordpress.com/2014/09/17/winning-solution-of-kaggle-higgs-competition-what-a-single-model-can-do/), last year.  The problem in this competition is to classify observed events into two categories (1) "tau tau decay of a Higgs boson" v.s. "background noise".
+- This project involves investigating the best design for a Ruby API, executing on the design plan, and demonstrating XGBoost in Ruby.
 - Recommended skills: You need C and C++ skills for reading XGBoost implementation and writing Ruby binding.  As XGBoost has Python, R, Java, and Julia bindings, reading skill of either of them is helpful to refer the existing bindings.
 
 ### MXNet binding
