@@ -42,6 +42,15 @@ NMatrix is SciRuby's numerical matrix core, implementing dense matrices as well 
 
 NMatrix currently relies on ATLAS/CBLAS/CLAPACK and standard LAPACK for several of its linear algebra operations. In some cases, native versions of the functions are implemented, so that the libraries are not required. There are quite a number of areas for growth in terms of the capabilities of NMatrix here.
 
+### Create a test harness for NMatrix C extensions
+
+* Currently the only way of testing NMatrix is by writing Ruby RSpecs and calling C functions exposed through Ruby. The NMatrix C API doesn't have tests at all. The problem with this approach is that it becomes immensely hard to debug something in the C extensions. Especially segmentation faults.
+* Broadly, this project will involve:
+  - Conceptualizing and writing an automated test suite for the [NMatrix C API](https://github.com/SciRuby/nmatrix/blob/master/ext/nmatrix/nmatrix.h).
+  - Creating infrastructure for making it easier to debug C extensions for NMatrix and plugins. Ideally we should be able to get at least a stack trace of C functions with a few commands.
+  - Making infrastructure for checking possible memory leaks.
+* Recommended skills - Knowledge of debugging and profiling tools for C/C++, task automation in Ruby, knowledge of C/C++ and Ruby (rspec) testing frameworks.
+
 ## Data and Statistics Projects
 
 A colossal amount of data is being generated every minute and having good tools to analyse this data is something that has become an essential feature of any modern language. These projects deal with making Ruby a viable language for data analysis and statistics task.
