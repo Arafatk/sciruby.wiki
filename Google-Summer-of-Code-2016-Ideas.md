@@ -51,6 +51,12 @@ NMatrix currently relies on ATLAS/CBLAS/CLAPACK and standard LAPACK for several 
   - Making infrastructure for checking possible memory leaks.
 * Recommended skills - Knowledge of debugging and profiling tools for C/C++, task automation in Ruby, knowledge of C/C++ and Ruby (rspec) testing frameworks.
 
+### Port NMatrix to JRuby
+
+- Mentors: Pjotr Prins (@pjotrp), Francesco Strozzi (@fstrozzi)
+- JRuby is getting faster and faster and outperforms MRI 4-10x and is getting faster thanks to work by IBM and Oracle. Unfortunately NMatrix does not run on JRuby because of C-libraries. We are looking for a student who can change C-bindings for JVM libraries (of which there are many good alternatives) and port NMatrix with tests to the JVM. This would also open up true multi-threading for NMatrix.
+- Recommended skills: You should be comfortable with both Ruby and the JVM.
+
 ## Data and Statistics Projects
 
 A colossal amount of data is being generated every minute and having good tools to analyse this data is something that has become an essential feature of any modern language. These projects deal with making Ruby a viable language for data analysis and statistics task.
@@ -114,12 +120,6 @@ functionality is a plus.
 - Mentors: John Woods (@mohawkjohn) | Assistant Mentors: Khor (@neth_6)
 - [TensorFlow](https://www.tensorflow.org/), an excellent new library for machine learning, has [Python and C++ APIs](https://www.tensorflow.org/versions/0.6.0/api_docs/index.html), but no Ruby API. This project involves investigating the best design for a Ruby API, executing on the design plan, and demonstrating use of TensorFlow in Ruby.
 - Recommended skills: TensorFlow is written in C++, and its developers recommend SWIG; but you should be comfortable, at the very least, with Ruby and C++. You need not use SWIG, but that may be a viable solution.
-
-### Port SciRuby to JRuby
-
-- Mentors: Pjotr Prins (@pjotrp), Francesco Strozzi (@fstrozzi)
-- JRuby is getting faster and faster and outperforms MRI 4-10x and is getting faster thanks to work by IBM and Oracle. Unfortunately SciRuby does not run on JRuby because of C-libraries. We are looking for a student who can change C-bindings for JVM libraries (of which there are many good alternatives) and port SciRuby with tests to the JVM. This would also open up true multi-threading for SciRuby.
-- Recommended skills: You should be comfortable with both Ruby and the JVM.
 
 ### Create a reproducible deployment system for Ruby/JRuby
 
