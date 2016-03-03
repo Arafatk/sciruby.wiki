@@ -18,12 +18,6 @@ Here's a great tutorial: http://www.thinkful.com/learn/github-pull-request-tutor
 
 Have a look and feel free to ask if you have any questions.
 
-## Note about "recommended skills"
-
-We used to say "required skills," but realized there may exist cultural as well as gender differences in how people interpret this phrase. We would like you to have at least one of the listed skills. More is better. Remember that GSoC is a learning experience, and we expect that you'll be lacking in some areas of knowledge.
-
-One of the most important skills in science and engineering is knowing how to say, "I don't know." If you don't know something, look it up, try to understand it, and then feel free to ask for help on our listserv or in IRC.
-
 # Project ideas
 
 ## NMatrix projects
@@ -40,12 +34,6 @@ NMatrix currently relies on ATLAS/CBLAS/CLAPACK and standard LAPACK for several 
   - Creating infrastructure for making it easier to debug C extensions for NMatrix and plugins. Ideally we should be able to get at least a stack trace of C functions with a few commands.
   - Making infrastructure for checking possible memory leaks.
 * Recommended skills - Knowledge of debugging and profiling tools for C/C++, task automation in Ruby, knowledge of C/C++ and Ruby (rspec) testing frameworks.
-
-### Port NMatrix to JRuby
-
-- Mentors: Pjotr Prins (@pjotrp), Francesco Strozzi (@fstrozzi)
-- JRuby is getting faster and faster and outperforms MRI 4-10x and is getting faster thanks to work by IBM and Oracle. Unfortunately NMatrix does not run on JRuby because of C-libraries. We are looking for a student who can change C-bindings for JVM libraries (of which there are many good alternatives) and port NMatrix with tests to the JVM. This would also open up true multi-threading for NMatrix.
-- Recommended skills: You should be comfortable with both Ruby and the JVM.
 
 ## Data and Statistics Projects
 
@@ -104,12 +92,6 @@ Ruby. Knowledge of statistics or machine learning libraries with similar
 functionality is a plus.
  
 ## API and Language Projects
-
-### TensorFlow API
-
-- Mentors: John Woods (@mohawkjohn) | Assistant Mentors: Khor (@neth_6)
-- [TensorFlow](https://www.tensorflow.org/), an excellent new library for machine learning, has [Python and C++ APIs](https://www.tensorflow.org/versions/0.6.0/api_docs/index.html), but no Ruby API. This project involves investigating the best design for a Ruby API, executing on the design plan, and demonstrating use of TensorFlow in Ruby.
-- Recommended skills: TensorFlow is written in C++, and its developers recommend SWIG; but you should be comfortable, at the very least, with Ruby and C++. You need not use SWIG, but that may be a viable solution.
 
 ### Create a reproducible deployment system for Ruby/JRuby
 
@@ -195,17 +177,6 @@ Ruby need efficient tools in scientific domains aside from linear algebra: graph
 * Mentors: Pjotr Prins (@pjotrp), Maurice Diamantini
 * The [LEMON C++ graph library](http://lemon.cs.elte.hu/pub/tutorial/) (Library for Efficient Modeling and Optimization in Networks) is a good candidate as a Ruby binding because it has a clean C++ interface. It also provides a general MIP (Mixed Integer Programming) independent interface to various other free or commercial mathematical solvers (Glpk, Clp, CPLEX, Guroby, and so on). It is well maintained and its integration in the COIN-OR set of tools is a gauge of its quality. Such a binding would be a great advance for the operation research and combinatorial optimization Ruby community.
 * Recommended skills: You should be comfortable in C++ and familiar with Ruby.
-
-### Ruby Wrappers for SymEngine
-* Mentors: Ondřej Čertík (@certik), Abinash Meher (@abinashmeher999)
-* A project started by the [SymPy](www.sympy.org/en/index.html) organisation, [SymEngine](https://github.com/symengine/symengine) is a standalone fast C++ [symbolic manipulation](https://en.wikipedia.org/wiki/Symbolic_computation) library. It solves mathematical problems the same way a human does, but way more quickly and precisely. The motivation for SymEngine is to develop the [Computer Algebra System](https://en.wikipedia.org/wiki/Computer_algebra_system) once in C++ and then use it from other languages rather than doing the same thing all over again for each language that it is required in. The project for Ruby bindings has already been setup at [symengine.rb](https://github.com/symengine/symengine.rb). Few things that the project involves are:
-    - Extending the C interface of SymEngine library.
-    - Wrapping up the C interface for Ruby using Ruby C API, including error handling.
-    - Designing the Ruby interface.
-    - Integrating IRuby with symengine gem for better printing and writing IRuby notebooks.
-    - Integrating the gem with existing gems like `gmp`, `mpfr` and `mpc`.
-    - Making the installation of symengine gem easier.
-* Recommended skills: You should be comfortable with C/C++ and familiar with Ruby. Refer to the [wiki](https://github.com/symengine/symengine.rb/wiki) to get started.
 
 ## Space Projects
 
