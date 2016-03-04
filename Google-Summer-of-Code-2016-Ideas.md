@@ -1,22 +1,6 @@
-# Contact
-
-Feel free to reach us by joining `#sciruby` on chat.freenode.net or [via our mailing list](https://groups.google.com/forum/?fromgroups#!forum/sciruby-dev).
-
-# Instructions for students
-
-See also: [GSoC Student Application](https://github.com/SciRuby/sciruby/wiki/GSoC-2016-Student-Application)
-
-## Read this before you commit your first patches
-
-Most of the  main SciRuby’s landing page on Github holds the stable version of SciRuby gems but developers and contributors should work on the very latest (bleeding edge) repositories in order to make sure that changes can be committed without conflict arising. 
-
-Try reading [Finding The SciRuby Development Repositories on Github](http://thismagpie.com/2014/03/find-sciruby-development-repositories-on-github.html) if you would like a brief introduction on finding the latest development gems to work on from Github. Also go through the [coding guidelines](https://github.com/SciRuby/nmatrix/wiki/General-Coding-Guidelines) before sending your first patch.
-
-## How to submit a patch ("pull request")
+[GSoC Student Application](https://github.com/SciRuby/sciruby/wiki/GSoC-2016-Student-Application)
 
 Here's a great tutorial: http://www.thinkful.com/learn/github-pull-request-tutorial/
-
-Have a look and feel free to ask if you have any questions.
 
 # Project ideas
 
