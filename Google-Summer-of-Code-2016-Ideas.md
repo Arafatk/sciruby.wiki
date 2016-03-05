@@ -138,11 +138,6 @@ Guix, btw, has support for containers built-in, so we can even live without Dock
 - Matplotlib is the Python tool of choice for plotting. While it's not the most robust, it's easy to use, and based on MATLAB plotting &mdash; such that it's incredibly easy to port code from MATLAB (or from Python). It'd probably be better not to reinvent the wheel and write a whole new Matplotlib, but perhaps there could be a Ruby API for Matplotlib. Some research would need to be done to demonstrate that the concept is viable, but this would be an outstanding project to get working.
 - Recommended skills: You should be comfortable with Ruby metaprogramming concepts, or should be prepared to learn them during the application process. Some familiarity with Python or MATLAB might be helpful, but isn't necessary.
 
-### Improvements on Nyaplot
-- Mentors: Naoki Nishida (@domitry)
-- Nyaplot is a new plotting library for Ruby language. It allows users to make many types of interactive plots on IRuby notebook. Nyaplot is young and there is much space for improvements. (e.g. It doesn't have any native interface like GTK back-end of matplotlib.) Any proposal is welcome so just try it first.
-- Recommended skills: You should have knowledge or experiences about Ruby and JavaScript. It is good if you have used modern Web development tools like npm or gulp.
-
 ## User Interface: IRuby notebook and integration with other scientific tools
 - Mentors: Daniel Mendler (@minad)
 - Project page: https://github.com/SciRuby/iruby
